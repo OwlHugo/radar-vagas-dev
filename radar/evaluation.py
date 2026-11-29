@@ -27,7 +27,7 @@ from datetime import UTC, date, datetime
 from pathlib import Path
 from typing import Any
 
-from radar.ai import classify_jobs, providers_from_env, text_hash
+from radar.ai import DEFAULT_AI_FIELDS, classify_jobs, providers_from_env, text_hash
 from radar.models import AiStats, Job, RawJob
 
 FIELDS = ("contract", "level", "area", "workplace", "english", "origin")
@@ -83,13 +83,15 @@ def score(gold: list[dict[str, Any]], predicted: dict[str, dict[str, Any]]) -> d
     hits: Counter[str] = Counter()
     tp = fp = fn = exact_techs = 0
     unknown: Counter[str] = Counter()
+    answered: Counter[str] = Counter()
     for g in gold:
         p = predicted.get(g["id"])
         if p is None or not g.get("dev", True) or not g.get("brazil_eligible", True):
             continue
         n += 1
         for f in FIELDS:
-            want, got = str(g[f]), str(p.get(f, "unknown"))
+            want, got = str(g[f]), str(p.get(f) or "unknown")
+            answered[f] += got != "unknown"
             if f == "english":
                 want, got = _norm_english(want), _norm_english(got)
             elif got == "unknown":
@@ -108,6 +110,7 @@ def score(gold: list[dict[str, Any]], predicted: dict[str, dict[str, Any]]) -> d
     return {
         "n": n,
         "accuracy": acc,
+        "coverage": {f: round(answered[f] / n, 3) if n else None for f in FIELDS},
         "unknown_share": {f: round(unknown[f] / n, 3) if n else None for f in FIELDS},
         "techs": {
             "precision": round(precision, 3),
@@ -167,6 +170,10 @@ def _pct(value: float | None) -> str:
     return "—" if value is None else f"{value * 100:.0f}%"
 
 
+def _cell(sc: dict[str, Any] | None, kind: str, field: str) -> str:
+    return _pct(sc[kind][field]) if sc else "—"
+
+
 def render_report(summary: dict[str, Any], gold: list[dict[str, Any]], conf: str) -> str:
     rules, ai = summary["rules"], summary.get("ai")
     lines = [
@@ -179,16 +186,36 @@ def render_report(summary: dict[str, Any], gold: list[dict[str, Any]], conf: str
         f"Encontradas na última coleta: {summary['found']}; medidas (vaga de dev aberta no "
         f"Brasil segundo o gabarito): {rules['n']}.",
         "",
-        "| campo | regras | regras + IA | só a resposta da IA |",
-        "|---|---|---|---|",
+        "Todas as colunas medem as mesmas vagas: as que têm resposta da IA no cache "
+        f"(`data/ai-eval-cache.json`), {ai['n'] if ai else rules['n']} vagas. Regras + IA usa o "
+        f"limite padrão: a IA só preenche {', '.join(LABELS[f] for f in summary['ai_fields'])} "
+        'quando as regras deixaram "desconhecido".',
+        "",
+        'Acerto = respostas certas ÷ todas as vagas medidas (um "desconhecido" conta como '
+        'erro; no inglês, como "não pedido"). '
+        'Cobertura = vagas com resposta diferente de "desconhecido".',
+        "",
+        "| campo | regras: acerto | regras: cobertura | regras + IA: acerto "
+        "| regras + IA: cobertura | só IA: acerto | só IA: cobertura |",
+        "|---|---|---|---|---|---|---|",
     ]
     alone = summary.get("ai_alone")
+    base = summary.get("rules_same") or rules
     for f in FIELDS:
-        lines.append(
-            f"| {LABELS[f]} | {_pct(rules['accuracy'][f])} | "
-            f"{_pct(ai['accuracy'][f]) if ai else '—'} | "
-            f"{_pct(alone['accuracy'][f]) if alone else '—'} |"
-        )
+        accs = [_cell(sc, "accuracy", f) for sc in (base, ai, alone)]
+        covs = [_cell(sc, "coverage", f) for sc in (base, ai, alone)]
+        cells = " | ".join(f"{a} | {c}" for a, c in zip(accs, covs, strict=True))
+        lines.append(f"| {LABELS[f]} | {cells} |")
+    lines += [
+        "",
+        f"Regras sobre todas as {rules['n']} vagas medidas (inclui as sem resposta da IA): "
+        + ", ".join(f"{LABELS[f]} {_pct(rules['accuracy'][f])}" for f in FIELDS)
+        + ".",
+        "",
+        "| campo | regras | regras + IA | só IA |",
+        "|---|---|---|---|",
+    ]
+    rules = base
     t = rules["techs"]
     ta = ai["techs"] if ai else None
     tl = alone["techs"] if alone else None
@@ -214,6 +241,10 @@ def render_report(summary: dict[str, Any], gold: list[dict[str, Any]], conf: str
         + ".",
         "",
         f"IA: {summary['ai_status']}.",
+        "",
+        "Na coleta semanal do GitHub a IA não roda: o GitHub Models respondeu HTTP 200 com "
+        'texto "OK" em vez de JSON, então lá a classificação é só por regras. Os números de '
+        "IA acima vêm do cache de respostas do qwen2.5:7b (Ollama local), sem chamar modelo.",
         "",
         "## Como ler",
         "",
@@ -265,8 +296,11 @@ def run_eval(
         "ai": None,
         "ai_alone": None,
         "ai_status": "não rodou (sem provedor de IA configurado)",
+        "ai_fields": sorted(DEFAULT_AI_FIELDS),
+        "rules_same": None,
     }
-    env = dict(os.environ)
+    # always the default limit: a RADAR_AI_FIELDS left in the shell changed the old report
+    env = {k: v for k, v in os.environ.items() if k != "RADAR_AI_FIELDS"}
     cache_path = root / "data" / "ai-eval-cache.json"
     # answers already in the cache count even without a provider in this run
     if use_ai and found and (providers_from_env(env) or cache_path.exists()):
@@ -279,6 +313,7 @@ def run_eval(
         if merged:
             summary["ai"] = score(gold, merged)
             summary["ai_alone"] = score(gold, alone)
+            summary["rules_same"] = score(gold, {g: rule_pred[g] for g in merged})
     elif not use_ai:
         summary["ai_status"] = "não rodou (--no-ai)"
     report = render_report(summary, gold, _confusion_md(gold, rule_pred))

@@ -80,6 +80,13 @@ and `data/eval.json`. `--no-ai` measures the rules only; `--raw FILE` uses anoth
 `uv run radar collect --only himalayas remoteok` runs a subset (handy while developing; it
 rewrites `data/jobs-latest.json` with that subset only).
 
+**The weekly collect on GitHub runs with rules only.** GitHub Models stopped answering (HTTP
+200 with the text "OK"), and no other provider secret is set, so the published data is
+rule-classified. The AI columns in `eval/report.md` come from a local run with Ollama
+(`qwen2.5:7b`), replayed from `data/ai-eval-cache.json` without calling a model. The report
+shows accuracy and coverage (share answered) per field, all columns over the same jobs; by
+default the AI only fills area and company origin when the rules left them unknown.
+
 AI providers (first one available wins; none = rules only, the run never fails because of
 the AI):
 

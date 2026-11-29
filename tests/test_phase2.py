@@ -270,6 +270,7 @@ def test_score_per_field_and_techs_f1() -> None:
     assert s["accuracy"]["workplace"] == 0.5
     assert s["techs"] == {"precision": 0.5, "recall": 0.5, "f1": 0.5, "exact": 0.5}
     assert s["unknown_share"]["level"] == 0.5
+    assert s["coverage"]["level"] == 0.5 and s["coverage"]["contract"] == 0.5
 
 
 def test_gold_file_is_well_formed() -> None:
@@ -282,3 +283,60 @@ def test_gold_file_is_well_formed() -> None:
     for r in rows:
         assert set(r) == allowed  # ids, urls and fields only: never the posting text
         assert r["url"].startswith("http")
+
+
+def test_eval_columns_share_the_same_jobs_and_ignore_radar_ai_fields(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """Regression: the old report measured rules on 190 jobs and rules + AI on 182, and a
+    RADAR_AI_FIELDS=all left in the shell let the AI overwrite the contract."""
+    import gzip
+
+    from radar.ai import text_hash
+    from radar.evaluation import run_eval
+    from radar.normalize import job_key
+
+    raws = [
+        raw("lever", "Dev Backend", "Acme", description="Contrato CLT. Remoto. Python."),
+        raw("lever", "Dev Frontend", "Beta", description="Contrato CLT. Remoto. React."),
+    ]
+    gold = []
+    items = {}
+    for r in raws:
+        gid = job_key(r.company, r.title)
+        gold.append(
+            {
+                "id": gid,
+                "contract": "clt",
+                "level": "unknown",
+                "area": "backend",
+                "workplace": "remote",
+                "english": "no",
+                "origin": "br",
+                "techs": [],
+            }
+        )
+        items[gid] = {"h": text_hash(r), "m": "m", "f": {"contract": "pj", "area": "backend"}}
+    del items[gold[1]["id"]]  # the AI answered only one job
+    (tmp_path / "eval").mkdir()
+    (tmp_path / "data").mkdir()
+    (tmp_path / "eval" / "gold.jsonl").write_text(
+        "\n".join(json.dumps(g) for g in gold), encoding="utf-8"
+    )
+    dump = tmp_path / "raw.jsonl.gz"
+    with gzip.open(dump, "wt", encoding="utf-8") as fh:
+        fh.write("\n".join(r.model_dump_json() for r in raws))
+    (tmp_path / "data" / "ai-eval-cache.json").write_text(
+        json.dumps({"items": items}), encoding="utf-8"
+    )
+    monkeypatch.setenv("RADAR_AI_FIELDS", "all")
+    for k in ("GITHUB_TOKEN", "RADAR_LLM_BASE_URL", "DEEPSEEK_API_KEY", "RADAR_AI"):
+        monkeypatch.delenv(k, raising=False)
+    s = run_eval(tmp_path, raw_path=dump, today=TODAY)
+    assert s["rules"]["n"] == 2
+    assert s["rules_same"]["n"] == s["ai"]["n"] == s["ai_alone"]["n"] == 1
+    assert s["ai"]["accuracy"]["contract"] == s["rules_same"]["accuracy"]["contract"] == 1.0
+    assert s["ai_alone"]["accuracy"]["contract"] == 0.0
+    assert s["ai"]["coverage"]["contract"] == 1.0
+    report = (tmp_path / "eval" / "report.md").read_text(encoding="utf-8")
+    assert "cobertura" in report and "mesmas vagas" in report

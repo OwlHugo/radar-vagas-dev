@@ -366,18 +366,23 @@ function evalBlock(ev) {
   const box = $("eval");
   if (!ev || !ev.rules || !ev.rules.n) { box.hidden = true; return; }
   const pct = (v) => (v == null ? "—" : Math.round(v * 100) + "%");
-  const ai = ev.ai;
+  const ai = ev.ai, base = ev.rules_same || ev.rules, alone = ev.ai_alone;
+  const cell = (sc, k) => (sc ? `${pct(sc.accuracy[k])} · ${pct(sc.coverage ? sc.coverage[k] : null)}` : "—");
   const rows = EVAL_FIELDS.map(([k, label]) =>
-    el("tr", {}, el("td", { text: label }), el("td", { text: pct(ev.rules.accuracy[k]) }),
-      el("td", { text: ai ? pct(ai.accuracy[k]) : "—" })));
-  rows.push(el("tr", {}, el("td", { text: "Tecnologias (F1)" }), el("td", { text: pct(ev.rules.techs.f1) }),
-    el("td", { text: ai ? pct(ai.techs.f1) : "—" })));
+    el("tr", {}, el("td", { text: label }), el("td", { text: cell(base, k) }),
+      el("td", { text: cell(ai, k) }), el("td", { text: cell(alone, k) })));
+  const f1 = (sc) => (sc ? pct(sc.techs.f1) : "—");
+  rows.push(el("tr", {}, el("td", { text: "Tecnologias (F1)" }), el("td", { text: f1(base) }),
+    el("td", { text: f1(ai) }), el("td", { text: f1(alone) })));
   $("eval-table").replaceChildren(
-    el("thead", {}, el("tr", {}, el("th", { text: "campo" }), el("th", { text: "regras" }), el("th", { text: "regras + IA" }))),
+    el("thead", {}, el("tr", {}, el("th", { text: "campo" }), el("th", { text: "regras" }),
+      el("th", { text: "regras + IA" }), el("th", { text: "só IA" }))),
     el("tbody", {}, ...rows));
   $("eval-note").textContent =
-    `Medido em ${ev.rules.n} vagas reais de um gabarito de ${ev.gold_total}, rotulado por um agente de IA vaga a vaga (não por uma pessoa). ` +
-    `Atualizado em ${new Date(ev.generated_at).toLocaleDateString("pt-BR")}. IA: ${ev.ai_status}.`;
+    `Cada célula: acerto · cobertura (% respondido, sem "desconhecido"). Todas as colunas sobre as mesmas ${base.n} vagas reais ` +
+    `de um gabarito de ${ev.gold_total}, rotulado por um agente de IA vaga a vaga (não por uma pessoa). ` +
+    `A coleta semanal no GitHub roda só com regras (o GitHub Models não responde mais); os números de IA vêm de um teste local com qwen2.5:7b. ` +
+    `Atualizado em ${new Date(ev.generated_at).toLocaleDateString("pt-BR")}.`;
   box.hidden = false;
 }
 

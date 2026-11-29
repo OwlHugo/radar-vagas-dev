@@ -1,81 +1,142 @@
 {
- "generated_at": "2026-11-29T18:05:44+00:00",
+ "generated_at": "2026-11-29T18:24:40+00:00",
  "gold_total": 200,
  "found": 200,
  "rules": {
   "n": 190,
   "accuracy": {
-   "contract": 0.958,
-   "level": 0.884,
+   "contract": 0.942,
+   "level": 0.879,
    "area": 0.721,
    "workplace": 0.958,
    "english": 0.821,
    "origin": 0.753
   },
+  "coverage": {
+   "contract": 0.437,
+   "level": 0.795,
+   "area": 0.763,
+   "workplace": 0.932,
+   "english": 0.511,
+   "origin": 0.847
+  },
   "unknown_share": {
-   "contract": 0.579,
-   "level": 0.2,
+   "contract": 0.563,
+   "level": 0.205,
    "area": 0.237,
    "workplace": 0.068,
    "english": 0.0,
    "origin": 0.153
   },
   "techs": {
-   "precision": 0.797,
+   "precision": 0.799,
    "recall": 0.902,
-   "f1": 0.846,
+   "f1": 0.847,
    "exact": 0.532
   }
  },
  "ai": {
-  "n": 182,
+  "n": 125,
   "accuracy": {
-   "contract": 0.709,
-   "level": 0.808,
-   "area": 0.709,
-   "workplace": 0.918,
-   "english": 0.819,
-   "origin": 0.835
+   "contract": 0.976,
+   "level": 0.888,
+   "area": 0.712,
+   "workplace": 0.952,
+   "english": 0.88,
+   "origin": 0.856
+  },
+  "coverage": {
+   "contract": 0.52,
+   "level": 0.768,
+   "area": 0.968,
+   "workplace": 0.928,
+   "english": 0.408,
+   "origin": 0.992
   },
   "unknown_share": {
-   "contract": 0.319,
-   "level": 0.088,
-   "area": 0.038,
-   "workplace": 0.016,
+   "contract": 0.48,
+   "level": 0.232,
+   "area": 0.032,
+   "workplace": 0.072,
    "english": 0.0,
-   "origin": 0.055
+   "origin": 0.008
   },
   "techs": {
-   "precision": 0.805,
-   "recall": 0.607,
-   "f1": 0.692,
-   "exact": 0.302
+   "precision": 0.822,
+   "recall": 0.922,
+   "f1": 0.869,
+   "exact": 0.512
   }
  },
  "ai_alone": {
-  "n": 182,
+  "n": 125,
   "accuracy": {
-   "contract": 0.681,
-   "level": 0.698,
-   "area": 0.676,
-   "workplace": 0.901,
-   "english": 0.637,
-   "origin": 0.582
+   "contract": 0.584,
+   "level": 0.68,
+   "area": 0.656,
+   "workplace": 0.864,
+   "english": 0.68,
+   "origin": 0.584
+  },
+  "coverage": {
+   "contract": 0.864,
+   "level": 0.808,
+   "area": 0.944,
+   "workplace": 0.992,
+   "english": 0.136,
+   "origin": 0.768
   },
   "unknown_share": {
-   "contract": 0.33,
-   "level": 0.148,
-   "area": 0.077,
-   "workplace": 0.022,
+   "contract": 0.136,
+   "level": 0.192,
+   "area": 0.056,
+   "workplace": 0.008,
    "english": 0.0,
-   "origin": 0.258
+   "origin": 0.232
   },
   "techs": {
-   "precision": 0.805,
-   "recall": 0.607,
-   "f1": 0.692,
-   "exact": 0.302
+   "precision": 0.832,
+   "recall": 0.64,
+   "f1": 0.724,
+   "exact": 0.32
   }
  },
- "ai_status": "ok (cache:qwen2.5:7b; 0 classificadas agora, 192 do cache, 0 sem resposta); no AI provider configured: rules only"
+ "ai_status": "ok (cache:qwen2.5:7b; 0 classificadas agora, 132 do cache, 0 sem resposta); no AI provider configured: rules only",
+ "ai_fields": [
+  "area",
+  "origin"
+ ],
+ "rules_same": {
+  "n": 125,
+  "accuracy": {
+   "contract": 0.976,
+   "level": 0.888,
+   "area": 0.712,
+   "workplace": 0.952,
+   "english": 0.88,
+   "origin": 0.848
+  },
+  "coverage": {
+   "contract": 0.52,
+   "level": 0.768,
+   "area": 0.736,
+   "workplace": 0.928,
+   "english": 0.408,
+   "origin": 0.976
+  },
+  "unknown_share": {
+   "contract": 0.48,
+   "level": 0.232,
+   "area": 0.264,
+   "workplace": 0.072,
+   "english": 0.0,
+   "origin": 0.024
+  },
+  "techs": {
+   "precision": 0.822,
+   "recall": 0.922,
+   "f1": 0.869,
+   "exact": 0.512
+  }
+ }
 }
