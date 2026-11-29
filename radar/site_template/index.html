@@ -102,6 +102,34 @@
       <table id="eval-table"></table>
       <p class="hint" id="eval-note"></p>
     </section>
+    <div class="insights">
+      <section class="card insight" id="trend" hidden aria-labelledby="trend-h">
+        <h2 id="trend-h">Tendência semana a semana</h2>
+        <label class="hint" for="trend-tech">tecnologia</label>
+        <select id="trend-tech"></select>
+        <div id="trend-chart"></div>
+        <div class="movers" id="trend-movers"></div>
+        <p class="hint" id="trend-note"></p>
+      </section>
+      <section class="card insight" id="fx" hidden aria-labelledby="fx-h">
+        <h2 id="fx-h">Brasil × dólar</h2>
+        <table id="fx-table"></table>
+        <p class="hint" id="fx-note"></p>
+      </section>
+      <section class="card insight" id="companies" hidden aria-labelledby="co-h">
+        <h2 id="co-h">Quem mais contrata</h2>
+        <div class="co-cols">
+          <div><h3>mais vagas abertas</h3><ol id="co-open"></ol></div>
+          <div><h3>mais semanas seguidas com vaga</h3><ol id="co-streak"></ol></div>
+        </div>
+        <p class="hint" id="co-note"></p>
+      </section>
+      <section class="card insight" id="download" hidden aria-labelledby="dl-h">
+        <h2 id="dl-h">Base aberta para baixar</h2>
+        <ul id="dl-list"></ul>
+        <p class="hint" id="dl-note"></p>
+      </section>
+    </div>
   </section>
 </main>
 
@@ -113,5 +141,6 @@
 </footer>
 <script src="logic.js"></script>
 <script src="app.js"></script>
+<script src="insights.js"></script>
 </body>
 </html>

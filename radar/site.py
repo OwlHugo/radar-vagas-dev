@@ -18,7 +18,14 @@ LABELS = {
     "remoteok": "Remote OK",
     "programathor": "ProgramaThor",
 }
-PUBLISHED = ("jobs-latest.json", "last-run.json", "eval.json")
+PUBLISHED = (
+    "jobs-latest.json",
+    "last-run.json",
+    "eval.json",
+    "trends.json",
+    "currency.json",
+    "companies.json",
+)
 
 
 def sources_meta(last_run: dict[str, Any] | None) -> dict[str, dict[str, Any]]:
@@ -47,7 +54,7 @@ def build_site(root: Path) -> Path:
     # cache-busting: a new build always loads the new JS/CSS
     index = out / "index.html"
     html = index.read_text("utf-8")
-    for asset in ("logic.js", "app.js", "style.css"):
+    for asset in ("logic.js", "app.js", "insights.js", "style.css"):
         digest = hashlib.sha1((out / asset).read_bytes()).hexdigest()[:8]
         html = html.replace(f'"{asset}"', f'"{asset}?v={digest}"')
     index.write_text(html, "utf-8")
@@ -56,6 +63,9 @@ def build_site(root: Path) -> Path:
         src = data_dir / name
         if src.exists():
             shutil.copy2(src, out / "data" / name)
+    export = data_dir / "export"
+    if export.is_dir():
+        shutil.copytree(export, out / "data" / "export")
     last_run_path = data_dir / "last-run.json"
     last_run = json.loads(last_run_path.read_text("utf-8")) if last_run_path.exists() else None
     (out / "data" / "sources.json").write_text(

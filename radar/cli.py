@@ -31,6 +31,7 @@ def main(argv: list[str] | None = None) -> int:
         "--raw", type=Path, help="raw postings (.jsonl/.jsonl.gz); default: the last collect"
     )
     p_eval.add_argument("--no-ai", action="store_true", help="measure the rules only")
+    sub.add_parser("analyze", help="rewrite trends, currency, companies and open data from data/")
     sub.add_parser("ai-check", help="one real call per configured AI provider")
     args = parser.parse_args(argv)
 
@@ -44,6 +45,14 @@ def main(argv: list[str] | None = None) -> int:
         report = asyncio.run(collect(args.root, only=args.only))
         print(format_report(report))
         return 0 if any(r.ok and not r.skipped_reason for r in report.sources) else 1
+    if args.command == "analyze":
+        from datetime import UTC, datetime
+
+        from radar.analysis.publish import publish
+
+        for path in publish(args.root / "data", datetime.now(UTC).date()):
+            print(f"wrote {path}")
+        return 0
     if args.command == "ai-check":
         lines = asyncio.run(check_providers())
         print("\n".join(lines))

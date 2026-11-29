@@ -1,0 +1,132 @@
+{
+ "weeks": [
+  "2026-48"
+ ],
+ "first_date": "2026-11-29",
+ "totals": [
+  2128
+ ],
+ "series": {
+  "Python": [
+   617
+  ],
+  "AWS": [
+   535
+  ],
+  "Java": [
+   436
+  ],
+  "SQL": [
+   435
+  ],
+  "TypeScript": [
+   348
+  ],
+  "React": [
+   322
+  ],
+  "Kubernetes": [
+   307
+  ],
+  "PostgreSQL": [
+   299
+  ],
+  "Azure": [
+   287
+  ],
+  "JavaScript": [
+   265
+  ],
+  "Docker": [
+   255
+  ],
+  "LLM": [
+   217
+  ],
+  "GCP": [
+   210
+  ],
+  ".NET": [
+   204
+  ],
+  "Node.js": [
+   204
+  ],
+  "Go": [
+   196
+  ],
+  "C#": [
+   168
+  ],
+  "Spring": [
+   167
+  ],
+  "Kafka": [
+   163
+  ],
+  "Angular": [
+   161
+  ],
+  "Terraform": [
+   159
+  ],
+  "Linux": [
+   131
+  ],
+  "MySQL": [
+   129
+  ],
+  "SQL Server": [
+   121
+  ],
+  "MongoDB": [
+   101
+  ],
+  "Spark": [
+   101
+  ],
+  "RabbitMQ": [
+   94
+  ],
+  "Kotlin": [
+   90
+  ],
+  "Redis": [
+   88
+  ],
+  "Oracle": [
+   78
+  ],
+  "Android": [
+   77
+  ],
+  "Databricks": [
+   73
+  ],
+  "React Native": [
+   66
+  ],
+  "Vue.js": [
+   65
+  ],
+  "iOS": [
+   62
+  ],
+  "PHP": [
+   61
+  ],
+  "Playwright": [
+   58
+  ],
+  "C++": [
+   57
+  ],
+  "GraphQL": [
+   56
+  ],
+  "LangChain": [
+   53
+  ]
+ },
+ "movers": null
+}

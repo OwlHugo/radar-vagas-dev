@@ -154,3 +154,30 @@ figcaption { font-size: 12px; color: var(--muted); margin-bottom: 10px; font-wei
 .eval th, .eval td { padding: 4px 18px 4px 0; text-align: left; font-variant-numeric: tabular-nums; }
 .eval th { color: var(--muted); font-weight: 500; }
 .eval .hint { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+
+/* phase 3 sections */
+.insights { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 12px; margin-top: 18px; align-items: start; }
+.insight[hidden] { display: none; }
+.insight h2 { margin: 0 0 10px; font-size: 14px; }
+.insight h3 { margin: 0 0 6px; font-size: 12px; color: var(--muted); font-weight: 600; }
+.insight select { background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; font: inherit; margin-left: 6px; }
+.insight ol, .insight ul { margin: 0; padding-left: 18px; font-size: 13px; }
+.insight li { margin: 2px 0; }
+.insight .hint { margin-top: 10px; }
+.insight a { color: var(--accent); }
+.spark { width: 100%; height: auto; margin-top: 8px; }
+.spark .axis { stroke: var(--line); }
+.spark .ln { fill: none; stroke: var(--accent); stroke-width: 2; }
+.spark .pt { fill: var(--accent); }
+.spark .lbl { fill: var(--text); font-size: 11px; text-anchor: middle; }
+.spark .wk { fill: var(--muted); font-size: 10px; text-anchor: middle; }
+.movers { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin-top: 6px; }
+.movers .hint { grid-column: 1 / -1; }
+.notice { grid-column: 1 / -1; margin: 0; padding: 8px 10px; border-radius: 8px; border: 1px solid rgba(245,181,68,.35); color: var(--alert); font-size: 12px; }
+#fx-table { border-collapse: collapse; font-size: 13px; width: 100%; }
+#fx-table th, #fx-table td { padding: 4px 10px 4px 0; text-align: left; vertical-align: top; font-variant-numeric: tabular-nums; }
+#fx-table th { color: var(--muted); font-weight: 500; }
+.co-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.co-cols li { display: flex; justify-content: space-between; gap: 8px; }
+.co-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.co-v { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }

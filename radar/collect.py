@@ -252,6 +252,12 @@ async def collect(
     write_json(data_dir / "last-run.json", report.model_dump(mode="json"))
     week = iso_week(today)
     write_json(data_dir / "history" / f"{week}.json", aggregate(unique, week, today))
+    try:
+        from radar.analysis.publish import publish
+
+        publish(data_dir, today)
+    except Exception as exc:  # derived files: never lose the collected data because of them
+        log.warning("analysis files failed: %r", exc)
     state.pop("ats_failures", None)
     write_json(data_dir / "state.json", state)
     try:

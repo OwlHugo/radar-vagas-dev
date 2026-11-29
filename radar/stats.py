@@ -28,6 +28,21 @@ def monthly_brl(job: Job) -> float | None:
     return mid
 
 
+def yearly_usd(job: Job) -> float | None:
+    """Midpoint of the USD salary per year, or None."""
+    if job.salary_currency != "USD":
+        return None
+    values = [v for v in (job.salary_min, job.salary_max) if v]
+    if not values:
+        return None
+    mid = sum(values) / len(values)
+    if job.salary_period == "month":
+        mid *= 12
+    elif job.salary_period == "hour":
+        mid *= 168 * 12
+    return mid
+
+
 def band(value: float, edges: list[int]) -> str:
     for low, high in itertools.pairwise(edges):
         if low <= value < high:
@@ -47,6 +62,9 @@ def aggregate(jobs: list[Job], week: str, generated: date) -> dict[str, Any]:
         brl = monthly_brl(j)
         if brl:
             salary[f"BRL/month {band(brl, SALARY_BANDS_BRL_MONTH)}"] += 1
+        usd = yearly_usd(j)
+        if usd:
+            salary[f"USD/year {band(usd, SALARY_BANDS_USD_YEAR)}"] += 1
     return {
         "week": week,
         "generated": generated.isoformat(),
@@ -61,4 +79,12 @@ def aggregate(jobs: list[Job], week: str, generated: date) -> dict[str, Any]:
         "by_english": dict(Counter(j.english.value for j in jobs).most_common()),
         "by_salary_band": dict(salary.most_common()),
         "with_salary": sum(1 for j in jobs if j.salary_min or j.salary_max),
+        "by_currency": dict(
+            Counter(
+                j.salary_currency
+                for j in jobs
+                if j.salary_currency and (j.salary_min or j.salary_max)
+            ).most_common()
+        ),
+        "by_company": dict(Counter(j.company for j in jobs).most_common()),
     }

@@ -23,6 +23,27 @@ Os dados de entrada:
 
 ## 1. Tendência semana a semana por tecnologia (`radar/analysis/trends.py`)
 
+> **Já implementado na fase 3.** Reescreva do zero sem olhar a implementação e compare com
+> `radar/analysis/trends.py`. Os testes que você deve fazer passar (eram `xfail`):
+>
+> ```python
+> def test_load_history(tmp_path: Path) -> None:
+>     write_week(tmp_path, "2026-47", {"Python": 10})
+>     write_week(tmp_path, "2026-48", {"Python": 12, "Go": 3})
+>     assert load_history(tmp_path) == {"2026-47": {"Python": 10}, "2026-48": {"Python": 12, "Go": 3}}
+>
+> def test_weekly_trend_by_tech(tmp_path: Path) -> None:
+>     write_week(tmp_path, "2026-47", {"Python": 10, "Go": 4})
+>     write_week(tmp_path, "2026-48", {"Python": 12, "Go": 2, "Rust": 1})
+>     trend = weekly_trend_by_tech(tmp_path, top=2)
+>     assert [t["tech"] for t in trend] == ["Python", "Go"]
+>     assert trend[0]["counts"] == [10, 12]
+>     assert trend[0]["change_pct"] == 20.0
+>     assert trend[1]["change_pct"] == -50.0
+> ```
+>
+> Eles continuam (sem `xfail`) em `tests/test_phase3.py`.
+
 - `load_history(history_dir)` → `{semana: {tecnologia: contagem}}`.
 - `weekly_trend_by_tech(history_dir, top=15)` → as `top` tecnologias da semana mais recente, com
   a série de contagens por semana e a variação da última semana sobre a anterior, em %.

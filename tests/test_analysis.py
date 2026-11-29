@@ -10,7 +10,6 @@ import pytest
 
 from radar.analysis.currency import compare_brl_usd, monthly_midpoint
 from radar.analysis.monthly import monthly_report, weeks_of_month
-from radar.analysis.trends import load_history, weekly_trend_by_tech
 from radar.models import Job, Tri
 
 pytestmark = pytest.mark.xfail(raises=NotImplementedError, reason="exercise for the author")
@@ -19,22 +18,6 @@ pytestmark = pytest.mark.xfail(raises=NotImplementedError, reason="exercise for 
 def write_week(d: Path, week: str, by_tech: dict[str, int], **extra: object) -> None:
     d.mkdir(parents=True, exist_ok=True)
     (d / f"{week}.json").write_text(json.dumps({"week": week, "by_tech": by_tech, **extra}))
-
-
-def test_load_history(tmp_path: Path) -> None:
-    write_week(tmp_path, "2026-47", {"Python": 10})
-    write_week(tmp_path, "2026-48", {"Python": 12, "Go": 3})
-    assert load_history(tmp_path) == {"2026-47": {"Python": 10}, "2026-48": {"Python": 12, "Go": 3}}
-
-
-def test_weekly_trend_by_tech(tmp_path: Path) -> None:
-    write_week(tmp_path, "2026-47", {"Python": 10, "Go": 4})
-    write_week(tmp_path, "2026-48", {"Python": 12, "Go": 2, "Rust": 1})
-    trend = weekly_trend_by_tech(tmp_path, top=2)
-    assert [t["tech"] for t in trend] == ["Python", "Go"]
-    assert trend[0]["counts"] == [10, 12]
-    assert trend[0]["change_pct"] == 20.0
-    assert trend[1]["change_pct"] == -50.0
 
 
 def _job(i: int, cur: str, smin: float, period: str, techs: list[str], en: Tri) -> Job:
