@@ -33,3 +33,9 @@ async def http() -> AsyncIterator[Http]:
 @pytest.fixture
 def ctx() -> RunContext:
     return RunContext(today=TODAY)
+
+
+@pytest.fixture(autouse=True)
+def _no_fx_network(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Tests never ask the Central Bank for the dollar rate."""
+    monkeypatch.setenv("RADAR_FX", "off")

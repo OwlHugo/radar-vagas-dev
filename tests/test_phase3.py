@@ -7,7 +7,17 @@ from datetime import date
 from pathlib import Path
 from typing import Any
 
+import httpx
+
+from radar.analysis.currency import (
+    build_currency,
+    compare_brl_usd,
+    fetch_ptax,
+    monthly_midpoint,
+    parse_ptax,
+)
 from radar.analysis.trends import build_trends, load_history, movers, weekly_trend_by_tech
+from radar.models import Job, Tri
 
 TODAY = date(2026, 11, 29)
 
@@ -60,3 +70,76 @@ def test_movers_use_share_and_need_two_weeks(tmp_path: Path) -> None:
     t = build_trends(tmp_path)
     assert t["weeks"] == ["2026-48", "2026-49"] and t["totals"] == [100, 50]
     assert t["series"]["Go"] == [20, 30]
+
+
+# ---------------------------------------------------------------- BRL x USD
+def _job(i: int, cur: str, smin: float, period: str, techs: list[str], en: Tri) -> Job:
+    return Job(
+        id=str(i),
+        sources=["t"],
+        urls={"t": "u"},
+        url="u",
+        title="Dev",
+        company="c",
+        first_seen=date(2026, 11, 29),
+        salary_min=smin,
+        salary_max=smin,
+        salary_currency=cur,
+        salary_period=period,
+        techs=techs,
+        english=en,
+    )
+
+
+def test_monthly_midpoint() -> None:
+    assert monthly_midpoint(_job(1, "USD", 120000, "year", [], Tri.YES)) == 10000
+    assert monthly_midpoint(_job(2, "BRL", 50, "hour", [], Tri.NO)) == 8400
+
+
+def test_compare_brl_usd() -> None:
+    jobs = [
+        _job(1, "BRL", 8000, "month", ["Java"], Tri.NO),
+        _job(2, "BRL", 12000, "month", ["Java", "AWS"], Tri.UNKNOWN),
+        _job(3, "USD", 96000, "year", ["Python"], Tri.YES),
+    ]
+    brl, usd = compare_brl_usd(jobs)
+    assert (brl["currency"], brl["jobs"], brl["median_monthly"]) == ("BRL", 2, 10000)
+    assert brl["top_techs"][0] == ("Java", 2)
+    assert usd["english_required_pct"] == 100.0
+
+
+PTAX = {"value": [
+    {"cotacaoCompra": 5.5, "cotacaoVenda": 5.6, "dataHoraCotacao": "2026-11-26 13:11:27.9"},
+    {"cotacaoCompra": 5.54, "cotacaoVenda": 5.543, "dataHoraCotacao": "2026-11-27 13:21:50.5"},
+]}  # fmt: skip
+
+
+def test_ptax_takes_the_latest_quote_and_survives_an_outage() -> None:
+    fx = parse_ptax(PTAX)
+    assert fx is not None and (fx["rate"], fx["date"]) == (5.543, "2026-11-27")
+    seen: list[str] = []
+
+    def ok(request: httpx.Request) -> httpx.Response:
+        seen.append(str(request.url))
+        return httpx.Response(200, json=PTAX)
+
+    with httpx.Client(transport=httpx.MockTransport(ok)) as c:
+        assert fetch_ptax(TODAY, c) == fx
+    assert "11-19-2026" in seen[0] and "11-29-2026" in seen[0]
+    with httpx.Client(transport=httpx.MockTransport(lambda _r: httpx.Response(503))) as c:
+        assert fetch_ptax(TODAY, c) is None
+
+
+def test_build_currency_converts_usd_with_the_dated_rate() -> None:
+    jobs = [
+        _job(1, "BRL", 10000, "month", ["Java"], Tri.NO),
+        _job(2, "USD", 60000, "year", ["Go"], Tri.YES),
+        _job(3, "MXN", 1, "month", [], Tri.NO),
+    ]
+    fx = parse_ptax(PTAX)
+    out = build_currency(jobs, fx)
+    brl, usd = out["groups"]
+    assert usd["median_monthly"] == 5000 and usd["median_monthly_brl"] == 27715.0
+    assert brl["median_monthly_brl"] == 10000
+    assert out["fx"]["date"] == "2026-11-27" and out["with_salary"] == 3
+    assert build_currency(jobs, None)["groups"][1]["median_monthly_brl"] is None

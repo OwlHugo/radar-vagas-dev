@@ -53,6 +53,28 @@ Os dados de entrada:
 
 ## 2. Brasil × vaga em dólar (`radar/analysis/currency.py`)
 
+> **Já implementado na fase 3** (com câmbio PTAX do Banco Central). Reescreva do zero sem
+> olhar a implementação e compare com `radar/analysis/currency.py`. Os testes que eram `xfail`:
+>
+> ```python
+> def test_monthly_midpoint() -> None:
+>     assert monthly_midpoint(_job(1, "USD", 120000, "year", [], Tri.YES)) == 10000
+>     assert monthly_midpoint(_job(2, "BRL", 50, "hour", [], Tri.NO)) == 8400
+>
+> def test_compare_brl_usd() -> None:
+>     jobs = [
+>         _job(1, "BRL", 8000, "month", ["Java"], Tri.NO),
+>         _job(2, "BRL", 12000, "month", ["Java", "AWS"], Tri.UNKNOWN),
+>         _job(3, "USD", 96000, "year", ["Python"], Tri.YES),
+>     ]
+>     brl, usd = compare_brl_usd(jobs)
+>     assert (brl["currency"], brl["jobs"], brl["median_monthly"]) == ("BRL", 2, 10000)
+>     assert brl["top_techs"][0] == ("Java", 2)
+>     assert usd["english_required_pct"] == 100.0
+> ```
+>
+> Eles continuam (sem `xfail`) em `tests/test_phase3.py`.
+
 - `monthly_midpoint(job)` → ponto médio do salário por mês (ano ÷ 12, hora × 168).
 - `compare_brl_usd(jobs)` → para BRL e para USD: quantas vagas informam salário, mediana mensal,
   top 10 tecnologias e % que pede inglês.

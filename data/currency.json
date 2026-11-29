@@ -1,0 +1,129 @@
+{
+ "fx": {
+  "rate": 5.543,
+  "date": "2026-11-27",
+  "source": "Banco Central do Brasil, PTAX (cotação de venda)",
+  "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/aplicacao"
+ },
+ "total_jobs": 2128,
+ "with_salary": 178,
+ "groups": [
+  {
+   "currency": "BRL",
+   "jobs": 110,
+   "median_monthly": 8625.0,
+   "top_techs": [
+    [
+     "Python",
+     32
+    ],
+    [
+     "SQL",
+     31
+    ],
+    [
+     "AWS",
+     31
+    ],
+    [
+     "JavaScript",
+     21
+    ],
+    [
+     "Azure",
+     20
+    ],
+    [
+     "Java",
+     20
+    ],
+    [
+     "TypeScript",
+     18
+    ],
+    [
+     "React",
+     17
+    ],
+    [
+     "Docker",
+     16
+    ],
+    [
+     "MySQL",
+     15
+    ]
+   ],
+   "english_required_pct": 25.5,
+   "p25_monthly": 5125.0,
+   "p75_monthly": 10875.0,
+   "levels": {
+    "unknown": 33,
+    "senior": 27,
+    "mid": 22,
+    "lead": 13,
+    "junior": 10,
+    "intern": 5
+   },
+   "median_monthly_brl": 8625.0
+  },
+  {
+   "currency": "USD",
+   "jobs": 67,
+   "median_monthly": 12028.8,
+   "top_techs": [
+    [
+     "Python",
+     33
+    ],
+    [
+     "TypeScript",
+     21
+    ],
+    [
+     "React",
+     16
+    ],
+    [
+     "Go",
+     14
+    ],
+    [
+     "AWS",
+     14
+    ],
+    [
+     "Kubernetes",
+     11
+    ],
+    [
+     "PostgreSQL",
+     11
+    ],
+    [
+     "JavaScript",
+     11
+    ],
+    [
+     "Docker",
+     9
+    ],
+    [
+     "Java",
+     9
+    ]
+   ],
+   "english_required_pct": 95.5,
+   "p25_monthly": 4391.67,
+   "p75_monthly": 15120.0,
+   "levels": {
+    "senior": 29,
+    "mid": 25,
+    "lead": 8,
+    "unknown": 3,
+    "junior": 2
+   },
+   "median_monthly_brl": 66675.64
+  }
+ ]
+}
