@@ -1,6 +1,6 @@
 {
- "started_at": "2026-11-29T13:02:24+00:00",
- "finished_at": "2026-11-29T13:09:31+00:00",
+ "started_at": "2026-11-29T13:13:01+00:00",
+ "finished_at": "2026-11-29T13:19:48+00:00",
  "sources": [
   {
    "source": "gupy",
@@ -26,7 +26,7 @@
    "raw": 67,
    "kept": 67,
    "error": null,
-   "seconds": 398.2,
+   "seconds": 377.2,
    "skipped_reason": null
   },
   {
@@ -35,7 +35,7 @@
    "raw": 950,
    "kept": 950,
    "error": null,
-   "seconds": 230.2,
+   "seconds": 229.9,
    "skipped_reason": null
   },
   {
@@ -44,7 +44,7 @@
    "raw": 69,
    "kept": 69,
    "error": null,
-   "seconds": 25.0,
+   "seconds": 24.8,
    "skipped_reason": null
   },
   {
@@ -53,7 +53,7 @@
    "raw": 246,
    "kept": 246,
    "error": null,
-   "seconds": 16.3,
+   "seconds": 16.2,
    "skipped_reason": null
   },
   {
@@ -62,7 +62,7 @@
    "raw": 66,
    "kept": 66,
    "error": null,
-   "seconds": 7.8,
+   "seconds": 2.4,
    "skipped_reason": null
   },
   {
@@ -71,7 +71,7 @@
    "raw": 82,
    "kept": 82,
    "error": null,
-   "seconds": 10.9,
+   "seconds": 10.8,
    "skipped_reason": null
   },
   {
@@ -80,7 +80,7 @@
    "raw": 665,
    "kept": 445,
    "error": null,
-   "seconds": 61.4,
+   "seconds": 181.2,
    "skipped_reason": null
   },
   {
@@ -89,7 +89,7 @@
    "raw": 3,
    "kept": 3,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 0.7,
    "skipped_reason": null
   },
   {
@@ -98,7 +98,7 @@
    "raw": 9,
    "kept": 4,
    "error": null,
-   "seconds": 6.1,
+   "seconds": 6.0,
    "skipped_reason": null
   },
   {
@@ -116,7 +116,7 @@
    "raw": 40,
    "kept": 36,
    "error": null,
-   "seconds": 1.4,
+   "seconds": 1.2,
    "skipped_reason": null
   },
   {
@@ -125,7 +125,7 @@
    "raw": 33,
    "kept": 33,
    "error": null,
-   "seconds": 111.4,
+   "seconds": 111.2,
    "skipped_reason": null
   },
   {
