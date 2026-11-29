@@ -3,10 +3,29 @@
 from __future__ import annotations
 
 from collections import Counter
+from collections.abc import Iterable
 from datetime import date, timedelta
+from pathlib import Path
 from typing import Any
 
+import yaml
+
 from radar.models import Job
+
+AGGREGATORS_FILE = Path(__file__).resolve().parents[2] / "config" / "aggregators.yaml"
+
+
+def load_aggregators(path: Path = AGGREGATORS_FILE) -> list[str]:
+    if not path.exists():
+        return []
+    data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return [str(t).strip().lower() for t in data.get("aggregators") or [] if str(t).strip()]
+
+
+def is_aggregator(company: str, terms: Iterable[str]) -> bool:
+    """Job board / agency reposting other companies' jobs (``config/aggregators.yaml``)."""
+    name = company.lower()
+    return any(t in name for t in terms)
 
 
 def week_start(week: str) -> date:
@@ -34,14 +53,20 @@ def streaks(weeks: dict[str, dict[str, Any]]) -> dict[str, int]:
 
 
 def build_companies(
-    jobs: list[Job], weeks: dict[str, dict[str, Any]], top: int = 25
+    jobs: list[Job],
+    weeks: dict[str, dict[str, Any]],
+    top: int = 25,
+    aggregators: list[str] | None = None,
 ) -> dict[str, Any]:
+    terms = load_aggregators() if aggregators is None else aggregators
+    skipped = Counter(j.company for j in jobs if is_aggregator(j.company, terms))
+    jobs = [j for j in jobs if not is_aggregator(j.company, terms)]
     open_now = Counter(j.company for j in jobs)
     origin: dict[str, str] = {}
     for j in jobs:
         if j.origin != "unknown":
             origin.setdefault(j.company, j.origin.value)
-    runs = streaks(weeks)
+    runs = {c: w for c, w in streaks(weeks).items() if not is_aggregator(c, terms)}
     by_open = [
         {"company": c, "jobs": n, "origin": origin.get(c, "unknown"), "weeks": runs.get(c, 1)}
         for c, n in sorted(open_now.items(), key=lambda kv: (-kv[1], kv[0].lower()))[:top]
@@ -58,4 +83,5 @@ def build_companies(
         "companies_with_jobs": len(open_now),
         "by_open": by_open,
         "by_streak": by_streak,
+        "aggregators_excluded": dict(skipped.most_common()),
     }

@@ -154,6 +154,8 @@ class SourceResult(BaseModel):
     kept: int = 0
     error: str | None = None
     seconds: float = 0.0
+    #: jobs kept from an earlier run of the same ISO week because this source failed now
+    carried: int = 0
     skipped_reason: str | None = None
 
 

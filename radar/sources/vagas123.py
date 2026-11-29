@@ -64,6 +64,17 @@ class Vagas123Source(Source):
         data = await self.http.get_json(API, params={"q": term, "limit": 50})
         return list(data.get("jobs") or [])
 
+    async def _searches(self) -> list[list[dict[str, Any]]]:
+        """Every search term; one slow term is dropped, all of them failing is a failure."""
+        results = await asyncio.gather(
+            *(self._search(t) for t in DEV_TERMS_PT), return_exceptions=True
+        )
+        batches = [r for r in results if not isinstance(r, BaseException)]
+        if not batches:
+            first = next(r for r in results if isinstance(r, BaseException))
+            raise first
+        return batches
+
     async def _markdown(self, item: dict[str, Any]) -> str | None:
         url = item.get("markdownUrl")
         if not url:
@@ -73,7 +84,7 @@ class Vagas123Source(Source):
 
     async def fetch(self) -> list[RawJob]:
         items: dict[str, dict[str, Any]] = {}
-        for batch in await asyncio.gather(*(self._search(t) for t in DEV_TERMS_PT)):
+        for batch in await self._searches():
             for item in batch:
                 if is_dev_job(str(item.get("title") or "")):
                     items.setdefault(str(item["id"]), item)

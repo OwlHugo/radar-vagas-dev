@@ -38,6 +38,9 @@ HOST_RATES: dict[str, float] = {
     "www.geekhunter.com": 2.0,
 }
 DEFAULT_RATE = 4.0
+# Slow hosts: longer read timeout (seconds) and more attempts than the defaults.
+HOST_TIMEOUTS: dict[str, float] = {"www.123vagas.com.br": 90.0}
+HOST_ATTEMPTS: dict[str, int] = {"www.123vagas.com.br": 5}
 
 
 class RetryableStatus(Exception):
@@ -98,8 +101,11 @@ class Http:
         return self._limiters[host]
 
     async def request(self, method: str, url: str, **kwargs: Any) -> httpx.Response:
+        host = urlsplit(url).hostname or ""
+        if host in HOST_TIMEOUTS and "timeout" not in kwargs:
+            kwargs["timeout"] = httpx.Timeout(HOST_TIMEOUTS[host], connect=30.0)
         retrying = AsyncRetrying(
-            stop=stop_after_attempt(self.attempts),
+            stop=stop_after_attempt(max(self.attempts, HOST_ATTEMPTS.get(host, 0))),
             wait=_WaitRetryAfter(),
             retry=retry_if_exception(_is_retryable),
             reraise=True,

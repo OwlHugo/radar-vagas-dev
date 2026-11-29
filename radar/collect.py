@@ -84,6 +84,30 @@ def is_blocked(job: Job, pattern: re.Pattern[str] | None) -> bool:
     return bool(pattern.search(haystack))
 
 
+def carry_over(previous: dict[str, Any], failed: set[str], week: str) -> list[Job]:
+    """Jobs a failed source brought earlier in the same ISO week, so a failure never erases them.
+
+    Only the previous run of the same week counts: older jobs may have closed since then.
+    """
+    generated = str(previous.get("generated_at") or "")[:10]
+    if not failed or not generated:
+        return []
+    try:
+        if iso_week(date.fromisoformat(generated)) != week:
+            return []
+    except ValueError:
+        return []
+    out: list[Job] = []
+    for row in previous.get("jobs") or []:
+        if not failed & set(row.get("sources") or []):
+            continue
+        try:
+            out.append(Job(**row))
+        except Exception:  # an old, incompatible row is simply not carried
+            continue
+    return out
+
+
 async def _run_source(name: str, ctx: RunContext, http: Any) -> tuple[SourceResult, list[RawJob]]:
     cls = ALL_SOURCES[name]
     source = cls(http, ctx)
@@ -207,8 +231,14 @@ async def collect(
         jobs.append(job)
         raw_by_url[raw.url] = raw
         kept[raw.source] += 1
+    failed = {r.source for r in results if not r.ok}
+    seen_ids = {j.id for j in jobs}
+    carried = [j for j in carry_over(previous, failed, iso_week(today)) if j.id not in seen_ids]
+    jobs.extend(carried)
+    carried_by: Counter[str] = Counter(s for j in carried for s in j.sources if s in failed)
     for res in results:
         res.kept = kept.get(res.source, 0)
+        res.carried = carried_by.get(res.source, 0)
 
     unique = dedupe(jobs, load_aliases(root / "config" / "company_aliases.yaml"))
     dump_path = os.environ.get("RADAR_DUMP_PREDEDUPE")
@@ -279,6 +309,8 @@ def format_report(report: RunReport) -> str:
             status, note = "ok", ""
         else:
             status, note = "FAILED", r.error or ""
+            if r.carried:
+                note += f" (kept {r.carried} jobs from this week's earlier run)"
         lines.append(f"{r.source:<14}{status:<9}{r.raw:>6}{r.kept:>6}{r.seconds:>8.1f}  {note}")
     lines.append(f"total before dedupe: {report.total_before_dedupe}")
     lines.append(f"total after dedupe:  {report.total_after_dedupe}")

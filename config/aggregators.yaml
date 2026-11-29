@@ -1,0 +1,19 @@
+# Job boards, aggregators and staffing agencies that repost jobs of other companies.
+# They are not counted as hiring companies in the "who hires the most" ranking nor in leads.
+# Matching is case-insensitive on the normalized company name (substring).
+aggregators:
+  - jobgether
+  - toptal
+  - turing
+  - crossover
+  - lemon.io
+  - micro1
+  - braintrust
+  - andela
+  - workana
+  - remotely works
+  - jobot
+  - recruitment
+  - recrutamento
+  - staffing
+  - headhunter
