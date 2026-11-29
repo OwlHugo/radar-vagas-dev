@@ -4,56 +4,56 @@
  ],
  "first_date": "2026-11-29",
  "totals": [
-  1469
+  1541
  ],
  "series": {
   "Python": [
-   500
+   505
   ],
   "AWS": [
-   452
+   454
   ],
   "SQL": [
-   361
+   362
   ],
   "Java": [
-   322
+   326
   ],
   "TypeScript": [
-   280
+   281
   ],
   "Kubernetes": [
-   265
+   266
   ],
   "React": [
-   245
+   249
   ],
   "PostgreSQL": [
-   244
+   243
   ],
   "Azure": [
-   240
+   241
   ],
   "Docker": [
-   207
+   209
   ],
   "JavaScript": [
-   204
+   208
   ],
   "GCP": [
-   186
+   187
+  ],
+  "Go": [
+   185
   ],
   "LLM": [
    182
   ],
-  "Go": [
-   170
-  ],
   "Node.js": [
-   143
+   147
   ],
   "Kafka": [
-   141
+   142
   ],
   ".NET": [
    136
@@ -65,55 +65,58 @@
    131
   ],
   "C#": [
-   123
+   127
   ],
   "Linux": [
-   116
+   117
   ],
   "Angular": [
-   114
+   116
   ],
   "MySQL": [
-   104
+   106
   ],
   "SQL Server": [
-   94
+   95
   ],
   "Spark": [
    86
   ],
   "MongoDB": [
-   80
+   82
   ],
   "RabbitMQ": [
-   79
+   80
   ],
   "Kotlin": [
-   77
+   78
   ],
   "Redis": [
-   76
+   77
+  ],
+  "Android": [
+   66
   ],
   "Databricks": [
    65
   ],
-  "Android": [
-   63
+  "React Native": [
+   62
   ],
   "Oracle": [
    59
   ],
-  "React Native": [
-   56
+  "iOS": [
+   58
   ],
   "C++": [
    53
   ],
-  "Vue.js": [
-   51
+  "PHP": [
+   52
   ],
-  "iOS": [
-   50
+  "Vue.js": [
+   52
   ],
   "LangChain": [
    49
@@ -121,11 +124,8 @@
   "Playwright": [
    49
   ],
-  "GraphQL": [
-   45
-  ],
-  "PHP": [
-   45
+  "Elasticsearch": [
+   44
   ]
  },
  "movers": null

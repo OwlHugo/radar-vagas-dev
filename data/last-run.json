@@ -1,6 +1,6 @@
 {
- "started_at": "2026-11-29T18:39:20+00:00",
- "finished_at": "2026-11-29T18:48:58+00:00",
+ "started_at": "2026-11-29T19:04:46+00:00",
+ "finished_at": "2026-11-29T19:18:27+00:00",
  "sources": [
   {
    "source": "gupy",
@@ -9,6 +9,7 @@
    "kept": 0,
    "error": null,
    "seconds": 0.0,
+   "carried": 0,
    "skipped_reason": "disabled: terms of use forbid aggregating/duplicating the platform (see docs/sources.md)"
   },
   {
@@ -18,6 +19,7 @@
    "kept": 0,
    "error": null,
    "seconds": 0.0,
+   "carried": 0,
    "skipped_reason": "disabled: terms of use expressly forbid robot/crawler copies (see docs/sources.md)"
   },
   {
@@ -26,16 +28,18 @@
    "raw": 67,
    "kept": 67,
    "error": null,
-   "seconds": 543.2,
+   "seconds": 777.1,
+   "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "vagas123",
-   "ok": false,
-   "raw": 0,
-   "kept": 0,
-   "error": "ReadTimeout:",
-   "seconds": 104.9,
+   "ok": true,
+   "raw": 104,
+   "kept": 104,
+   "error": null,
+   "seconds": 411.8,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -44,16 +48,18 @@
    "raw": 69,
    "kept": 69,
    "error": null,
-   "seconds": 38.8,
+   "seconds": 78.0,
+   "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "geekhunter",
    "ok": true,
-   "raw": 262,
-   "kept": 257,
+   "raw": 258,
+   "kept": 253,
    "error": null,
-   "seconds": 224.4,
+   "seconds": 397.3,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -62,7 +68,8 @@
    "raw": 655,
    "kept": 655,
    "error": null,
-   "seconds": 55.3,
+   "seconds": 80.2,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -71,7 +78,8 @@
    "raw": 163,
    "kept": 163,
    "error": null,
-   "seconds": 11.3,
+   "seconds": 16.4,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -80,16 +88,18 @@
    "raw": 98,
    "kept": 98,
    "error": null,
-   "seconds": 40.6,
+   "seconds": 79.5,
+   "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "himalayas",
    "ok": true,
-   "raw": 663,
-   "kept": 444,
+   "raw": 665,
+   "kept": 445,
    "error": null,
-   "seconds": 109.8,
+   "seconds": 99.0,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -98,7 +108,8 @@
    "raw": 3,
    "kept": 3,
    "error": null,
-   "seconds": 0.8,
+   "seconds": 0.6,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -107,7 +118,8 @@
    "raw": 9,
    "kept": 4,
    "error": null,
-   "seconds": 6.1,
+   "seconds": 6.6,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -116,7 +128,8 @@
    "raw": 10,
    "kept": 10,
    "error": null,
-   "seconds": 1.2,
+   "seconds": 1.3,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -125,7 +138,8 @@
    "raw": 41,
    "kept": 37,
    "error": null,
-   "seconds": 1.5,
+   "seconds": 1.3,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -134,7 +148,8 @@
    "raw": 33,
    "kept": 33,
    "error": null,
-   "seconds": 136.6,
+   "seconds": 129.3,
+   "carried": 0,
    "skipped_reason": null
   },
   {
@@ -144,6 +159,7 @@
    "kept": 0,
    "error": null,
    "seconds": 0.0,
+   "carried": 0,
    "skipped_reason": "missing env: ADZUNA_APP_ID, ADZUNA_APP_KEY"
   },
   {
@@ -153,11 +169,12 @@
    "kept": 0,
    "error": null,
    "seconds": 0.0,
+   "carried": 0,
    "skipped_reason": "missing env: JOOBLE_KEY"
   }
  ],
- "total_before_dedupe": 1840,
- "total_after_dedupe": 1469,
+ "total_before_dedupe": 1941,
+ "total_after_dedupe": 1541,
  "ai": {
   "provider": null,
   "model": null,
@@ -165,8 +182,8 @@
   "note": "github-models:openai/gpt-4.1-mini: not an API answer: text/plain 'OK\\r\\n'",
   "cached": 0,
   "classified": 0,
-  "failed": 1466,
+  "failed": 1473,
   "calls": 0,
-  "seconds": 0.2
+  "seconds": 0.1
  }
 }

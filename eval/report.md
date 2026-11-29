@@ -1,8 +1,8 @@
 # Acerto da classificação
 
-Gerado em 2026-11-29T18:49:00+00:00 por `uv run radar eval`.
+Gerado em 2026-11-29T19:18:29+00:00 por `uv run radar eval`.
 
-Gabarito: 200 vagas reais em `eval/gold.jsonl`, estratificadas por fonte e rotuladas por um agente de IA lendo vaga a vaga (não por uma pessoa). Encontradas na última coleta: 159; medidas (vaga de dev aberta no Brasil segundo o gabarito): 152.
+Gabarito: 200 vagas reais em `eval/gold.jsonl`, estratificadas por fonte e rotuladas por um agente de IA lendo vaga a vaga (não por uma pessoa). Encontradas na última coleta: 163; medidas (vaga de dev aberta no Brasil segundo o gabarito): 155.
 
 Todas as colunas medem as mesmas vagas: as que têm resposta da IA no cache (`data/ai-eval-cache.json`), 79 vagas. Regras + IA usa o limite padrão: a IA só preenche área, empresa BR/fora quando as regras deixaram "desconhecido".
 
@@ -17,7 +17,7 @@ Acerto = respostas certas ÷ todas as vagas medidas (um "desconhecido" conta com
 | inglês pedido | 86% | 47% | 86% | 47% | 66% | 15% |
 | empresa BR/fora | 86% | 96% | 87% | 99% | 63% | 82% |
 
-Regras sobre todas as 152 vagas medidas (inclui as sem resposta da IA): contrato 92%, nível 86%, área 72%, modelo de trabalho 95%, inglês pedido 82%, empresa BR/fora 70%.
+Regras sobre todas as 155 vagas medidas (inclui as sem resposta da IA): contrato 92%, nível 85%, área 73%, modelo de trabalho 95%, inglês pedido 81%, empresa BR/fora 72%.
 
 | campo | regras | regras + IA | só IA |
 |---|---|---|---|
@@ -41,7 +41,7 @@ Na coleta semanal do GitHub a IA não roda: o GitHub Models respondeu HTTP 200 c
 ## Erros mais comuns das regras
 
 - contrato: gabarito unknown → regra clt (5×); gabarito clt → regra unknown (3×); gabarito clt → regra contractor (2×); gabarito unknown → regra contractor (1×)
-- nível: gabarito senior → regra unknown (11×); gabarito mid → regra unknown (5×); gabarito senior → regra lead (3×); gabarito junior → regra unknown (2×)
+- nível: gabarito senior → regra unknown (11×); gabarito mid → regra unknown (5×); gabarito senior → regra lead (4×); gabarito junior → regra unknown (2×)
 - área: gabarito backend → regra unknown (17×); gabarito fullstack → regra unknown (9×); gabarito fullstack → regra frontend (3×); gabarito fullstack → regra backend (2×)
-- modelo de trabalho: gabarito hybrid → regra onsite (3×); gabarito onsite → regra remote (2×); gabarito remote → regra hybrid (1×); gabarito remote → regra unknown (1×)
-- empresa BR/fora: gabarito br → regra unknown (23×); gabarito foreign → regra unknown (14×); gabarito br → regra foreign (4×); gabarito foreign → regra br (4×)
+- modelo de trabalho: gabarito hybrid → regra onsite (3×); gabarito onsite → regra remote (2×); gabarito hybrid → regra remote (1×); gabarito remote → regra hybrid (1×)
+- empresa BR/fora: gabarito br → regra unknown (22×); gabarito foreign → regra unknown (14×); gabarito br → regra foreign (4×); gabarito foreign → regra br (4×)

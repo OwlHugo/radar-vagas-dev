@@ -1,11 +1,11 @@
 {
  "week": "2026-48",
  "weeks_known": 1,
- "companies_with_jobs": 405,
+ "companies_with_jobs": 444,
  "by_open": [
   {
    "company": "NTT DATA",
-   "jobs": 82,
+   "jobs": 79,
    "origin": "unknown",
    "weeks": 1
   },
@@ -29,7 +29,7 @@
   },
   {
    "company": "Inter",
-   "jobs": 32,
+   "jobs": 33,
    "origin": "br",
    "weeks": 1
   },
@@ -53,8 +53,14 @@
   },
   {
    "company": "Sezzle",
+   "jobs": 20,
+   "origin": "br",
+   "weeks": 1
+  },
+  {
+   "company": "Stefanini",
    "jobs": 19,
-   "origin": "foreign",
+   "origin": "br",
    "weeks": 1
   },
   {
@@ -70,13 +76,13 @@
    "weeks": 1
   },
   {
-   "company": "Dock",
-   "jobs": 16,
+   "company": "iFood",
+   "jobs": 17,
    "origin": "br",
    "weeks": 1
   },
   {
-   "company": "iFood",
+   "company": "Dock",
    "jobs": 16,
    "origin": "br",
    "weeks": 1
@@ -85,12 +91,6 @@
    "company": "QuintoAndar",
    "jobs": 16,
    "origin": "br",
-   "weeks": 1
-  },
-  {
-   "company": "Artium Soluções",
-   "jobs": 15,
-   "origin": "unknown",
    "weeks": 1
   },
   {
@@ -112,6 +112,12 @@
    "weeks": 1
   },
   {
+   "company": "Artium Soluções",
+   "jobs": 14,
+   "origin": "unknown",
+   "weeks": 1
+  },
+  {
    "company": "Xperteez Technology",
    "jobs": 14,
    "origin": "foreign",
@@ -121,6 +127,18 @@
    "company": "AB InBev",
    "jobs": 13,
    "origin": "foreign",
+   "weeks": 1
+  },
+  {
+   "company": "Compass UOL",
+   "jobs": 13,
+   "origin": "br",
+   "weeks": 1
+  },
+  {
+   "company": "DB1 Group",
+   "jobs": 13,
+   "origin": "br",
    "weeks": 1
   },
   {
@@ -134,31 +152,13 @@
    "jobs": 13,
    "origin": "foreign",
    "weeks": 1
-  },
-  {
-   "company": "Encora",
-   "jobs": 13,
-   "origin": "foreign",
-   "weeks": 1
-  },
-  {
-   "company": "Stefanini",
-   "jobs": 13,
-   "origin": "unknown",
-   "weeks": 1
-  },
-  {
-   "company": "Clara",
-   "jobs": 12,
-   "origin": "foreign",
-   "weeks": 1
   }
  ],
  "by_streak": [
   {
    "company": "NTT DATA",
    "weeks": 1,
-   "jobs_now": 82
+   "jobs_now": 79
   },
   {
    "company": "CI&T",
@@ -178,7 +178,7 @@
   {
    "company": "Inter",
    "weeks": 1,
-   "jobs_now": 32
+   "jobs_now": 33
   },
   {
    "company": "Alpaca",
@@ -198,6 +198,11 @@
   {
    "company": "Sezzle",
    "weeks": 1,
+   "jobs_now": 20
+  },
+  {
+   "company": "Stefanini",
+   "weeks": 1,
    "jobs_now": 19
   },
   {
@@ -211,6 +216,11 @@
    "jobs_now": 18
   },
   {
+   "company": "iFood",
+   "weeks": 1,
+   "jobs_now": 17
+  },
+  {
    "company": "Dock",
    "weeks": 1,
    "jobs_now": 16
@@ -219,16 +229,6 @@
    "company": "QuintoAndar",
    "weeks": 1,
    "jobs_now": 16
-  },
-  {
-   "company": "iFood",
-   "weeks": 1,
-   "jobs_now": 16
-  },
-  {
-   "company": "Artium Soluções",
-   "weeks": 1,
-   "jobs_now": 15
   },
   {
    "company": "BEES",
@@ -246,12 +246,27 @@
    "jobs_now": 15
   },
   {
+   "company": "Artium Soluções",
+   "weeks": 1,
+   "jobs_now": 14
+  },
+  {
    "company": "Xperteez Technology",
    "weeks": 1,
    "jobs_now": 14
   },
   {
    "company": "AB InBev",
+   "weeks": 1,
+   "jobs_now": 13
+  },
+  {
+   "company": "Compass UOL",
+   "weeks": 1,
+   "jobs_now": 13
+  },
+  {
+   "company": "DB1 Group",
    "weeks": 1,
    "jobs_now": 13
   },
@@ -264,21 +279,15 @@
    "company": "DoorDash",
    "weeks": 1,
    "jobs_now": 13
-  },
-  {
-   "company": "Encora",
-   "weeks": 1,
-   "jobs_now": 13
-  },
-  {
-   "company": "Stefanini",
-   "weeks": 1,
-   "jobs_now": 13
-  },
-  {
-   "company": "Clara",
-   "weeks": 1,
-   "jobs_now": 12
   }
- ]
+ ],
+ "aggregators_excluded": {
+  "micro1": 11,
+  "Lemon.io": 4,
+  "jobgether": 3,
+  "Turing": 3,
+  "Combine Global Recruitment": 2,
+  "Micro1": 2,
+  "lemon.io": 1
+ }
 }

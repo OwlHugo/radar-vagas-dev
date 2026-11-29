@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-29T18:48:58+00:00",
- "count": 1469,
+ "generated_at": "2026-11-29T19:18:27+00:00",
+ "count": 1541,
  "jobs": [
   {
    "id": "fedc7d9ca14f",
@@ -162,6 +162,41 @@
    "salary_max": null,
    "salary_currency": null,
    "salary_period": null,
+   "english": "yes",
+   "origin": "unknown",
+   "classified_by": "rules"
+  },
+  {
+   "id": "191af0ccf45d",
+   "sources": [
+    "himalayas"
+   ],
+   "urls": {
+    "himalayas": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-brazil?utm_source=api"
+   },
+   "url": "https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-brazil?utm_source=api",
+   "title": "Full-Stack Developer (Brazil)",
+   "company": "Anyone AI",
+   "posted_at": "2026-11-29",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "",
+   "workplace": "remote",
+   "contract": "contractor",
+   "level": "mid",
+   "area": "fullstack",
+   "techs": [
+    "C#",
+    "Java",
+    "JavaScript",
+    "Python",
+    "TypeScript"
+   ],
+   "salary_min": 45.0,
+   "salary_max": 80.0,
+   "salary_currency": "USD",
+   "salary_period": "hour",
    "english": "yes",
    "origin": "unknown",
    "classified_by": "rules"
@@ -817,44 +852,6 @@
    "classified_by": "rules"
   },
   {
-   "id": "a837edecfa1d",
-   "sources": [
-    "himalayas"
-   ],
-   "urls": {
-    "himalayas": "https://himalayas.app/companies/clicksign/jobs/desenvolvedor-a-fullstack-senior?utm_source=api"
-   },
-   "url": "https://himalayas.app/companies/clicksign/jobs/desenvolvedor-a-fullstack-senior?utm_source=api",
-   "title": "Desenvolvedor(a) Fullstack Sênior",
-   "company": "Clicksign",
-   "posted_at": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "contract": "unknown",
-   "level": "senior",
-   "area": "fullstack",
-   "techs": [
-    "Cypress",
-    "Go",
-    "Linux",
-    "MySQL",
-    "PostgreSQL",
-    "Rails",
-    "Ruby",
-    "TypeScript"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
-   "classified_by": "rules"
-  },
-  {
    "id": "a5f6863a0154",
    "sources": [
     "himalayas"
@@ -888,41 +885,6 @@
    "salary_period": "hour",
    "english": "yes",
    "origin": "foreign",
-   "classified_by": "rules"
-  },
-  {
-   "id": "a31ed7856c8f",
-   "sources": [
-    "himalayas"
-   ],
-   "urls": {
-    "himalayas": "https://himalayas.app/companies/vexpenses/jobs/desenvolvedor-a-back-end-laravel-junior-remoto?utm_source=api"
-   },
-   "url": "https://himalayas.app/companies/vexpenses/jobs/desenvolvedor-a-back-end-laravel-junior-remoto?utm_source=api",
-   "title": "Desenvolvedor(a) Back-End Laravel - Júnior (Remoto)",
-   "company": "VExpenses",
-   "posted_at": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "contract": "unknown",
-   "level": "junior",
-   "area": "backend",
-   "techs": [
-    "AWS",
-    "Azure",
-    "GCP",
-    "Laravel",
-    "PHP"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
    "classified_by": "rules"
   },
   {
@@ -2345,6 +2307,92 @@
    "classified_by": "rules"
   },
   {
+   "id": "a837edecfa1d",
+   "sources": [
+    "vagas123",
+    "himalayas"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-fullstack-senior-remoto-1795806046731-138177",
+    "himalayas": "https://himalayas.app/companies/clicksign/jobs/desenvolvedor-a-fullstack-senior?utm_source=api"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-fullstack-senior-remoto-1795806046731-138177",
+   "title": "Desenvolvedor(a) Fullstack Sênior",
+   "company": "Clicksign",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "fullstack",
+   "techs": [
+    "Cypress",
+    "Go",
+    "Linux",
+    "MySQL",
+    "PostgreSQL",
+    "Rails",
+    "Ruby",
+    "TypeScript"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "a31ed7856c8f",
+   "sources": [
+    "vagas123",
+    "himalayas"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-back-end-laravel-junior-remoto-137813",
+    "himalayas": "https://himalayas.app/companies/vexpenses/jobs/desenvolvedor-a-back-end-laravel-junior-remoto?utm_source=api"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-back-end-laravel-junior-remoto-137813",
+   "title": "Desenvolvedor(a) Back-End Laravel - Júnior (Remoto)",
+   "company": "VExpenses",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "junior",
+   "area": "backend",
+   "techs": [
+    "AWS",
+    "Azure",
+    "Docker",
+    "GCP",
+    "Kafka",
+    "Laravel",
+    "MongoDB",
+    "MySQL",
+    "NestJS",
+    "Node.js",
+    "PHP",
+    "Python",
+    "RabbitMQ",
+    "Redis"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "a2b1cb04e15a",
    "sources": [
     "geekhunter"
@@ -2440,6 +2488,35 @@
     "C#",
     "SQL Server"
    ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "773f99882c4b",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-mobile-belo-horizonte-mg-1795817552991-138368"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-mobile-belo-horizonte-mg-1795817552991-138368",
+   "title": "Desenvolvedor Mobile",
+   "company": "DR. TECH RECRUITER LTDA",
+   "posted_at": "2026-11-27",
+   "first_seen": "2026-11-29",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "unknown",
+   "area": "mobile",
+   "techs": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -3118,38 +3195,6 @@
    "classified_by": "rules"
   },
   {
-   "id": "f12f3d43c879",
-   "sources": [
-    "himalayas"
-   ],
-   "urls": {
-    "himalayas": "https://himalayas.app/companies/memed/jobs/backend-software-engineer-senior?utm_source=api"
-   },
-   "url": "https://himalayas.app/companies/memed/jobs/backend-software-engineer-senior?utm_source=api",
-   "title": "Backend Software Engineer Sênior",
-   "company": "Memed",
-   "posted_at": "2026-11-26",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "contract": "unknown",
-   "level": "senior",
-   "area": "backend",
-   "techs": [
-    "Go",
-    "PHP"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
-   "classified_by": "rules"
-  },
-  {
    "id": "ef5098e489be",
    "sources": [
     "geekhunter"
@@ -3529,6 +3574,44 @@
    "classified_by": "rules"
   },
   {
+   "id": "c9afb6be2d41",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-full-stack-anapolis-go-136786"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-full-stack-anapolis-go-136786",
+   "title": "Desenvolvedor Full Stack (Anápolis - GO)",
+   "company": "Araguaia",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-11-29",
+   "city": "Anápolis",
+   "state": "GO",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "unknown",
+   "area": "fullstack",
+   "techs": [
+    "Android",
+    "Go",
+    "iOS",
+    "JavaScript",
+    "Node.js",
+    "React",
+    "React Native",
+    "TypeScript"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "c63ff4a5f5e4",
    "sources": [
     "ashby"
@@ -3637,12 +3720,43 @@
    "classified_by": "rules"
   },
   {
-   "id": "bc2f140d8c8d",
+   "id": "be89d096402f",
    "sources": [
-    "inhire"
+    "vagas123"
    ],
    "urls": {
-    "inhire": "https://dock.inhire.app/vagas/22b71f01-87d2-42fa-bef9-385d0a399665"
+    "vagas123": "https://www.123vagas.com.br/vaga/tecnico-de-desenvolvimento-de-software-recife-pe-137018"
+   },
+   "url": "https://www.123vagas.com.br/vaga/tecnico-de-desenvolvimento-de-software-recife-pe-137018",
+   "title": "Técnico de Desenvolvimento de Software",
+   "company": "Um Telecom",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-11-29",
+   "city": "Recife",
+   "state": "PE",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "unknown",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "bc2f140d8c8d",
+   "sources": [
+    "inhire",
+    "vagas123"
+   ],
+   "urls": {
+    "inhire": "https://dock.inhire.app/vagas/22b71f01-87d2-42fa-bef9-385d0a399665",
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineer-junior-barueri-sp-137155"
    },
    "url": "https://dock.inhire.app/vagas/22b71f01-87d2-42fa-bef9-385d0a399665",
    "title": "Software Engineer Junior",
@@ -4286,10 +4400,12 @@
   {
    "id": "683a5dbb9e07",
    "sources": [
-    "ashby"
+    "ashby",
+    "vagas123"
    ],
    "urls": {
-    "ashby": "https://jobs.ashbyhq.com/truelogic/24984c80-8b1e-4d67-9b6f-d2f8a5b7881d"
+    "ashby": "https://jobs.ashbyhq.com/truelogic/24984c80-8b1e-4d67-9b6f-d2f8a5b7881d",
+    "vagas123": "https://www.123vagas.com.br/vaga/sr-mobile-engineer-remoto-137104"
    },
    "url": "https://jobs.ashbyhq.com/truelogic/24984c80-8b1e-4d67-9b6f-d2f8a5b7881d",
    "title": "Sr. Mobile Engineer (iOS and Android) - Travel Industry",
@@ -4300,7 +4416,7 @@
    "state": "",
    "country": "BR",
    "workplace": "remote",
-   "contract": "unknown",
+   "contract": "clt",
    "level": "senior",
    "area": "mobile",
    "techs": [
@@ -4510,10 +4626,12 @@
   {
    "id": "43d33ac41595",
    "sources": [
-    "inhire"
+    "inhire",
+    "vagas123"
    ],
    "urls": {
-    "inhire": "https://dock.inhire.app/vagas/cf79e329-b6d0-492f-9722-5f045cad5c82"
+    "inhire": "https://dock.inhire.app/vagas/cf79e329-b6d0-492f-9722-5f045cad5c82",
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineer-i-barueri-sp-137154"
    },
    "url": "https://dock.inhire.app/vagas/cf79e329-b6d0-492f-9722-5f045cad5c82",
    "title": "Software Engineer I (Authorization) - Java/Golang",
@@ -4529,6 +4647,7 @@
    "area": "backend",
    "techs": [
     "AWS",
+    "Docker",
     "Go",
     "Java",
     "Kafka",
@@ -4647,10 +4766,12 @@
   {
    "id": "2df2dd9df6b4",
    "sources": [
-    "inhire"
+    "inhire",
+    "vagas123"
    ],
    "urls": {
-    "inhire": "https://dock.inhire.app/vagas/b137e5e3-3975-44b4-85bb-d9b29242a273"
+    "inhire": "https://dock.inhire.app/vagas/b137e5e3-3975-44b4-85bb-d9b29242a273",
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineering-specialist-barueri-sp-137452"
    },
    "url": "https://dock.inhire.app/vagas/b137e5e3-3975-44b4-85bb-d9b29242a273",
    "title": "Software Engineering Specialist",
@@ -4669,6 +4790,42 @@
     "Go",
     "Kafka",
     "Kubernetes"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "2b9a236aba4d",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/analista-de-sistemas-senior-fortaleza-ce-137289"
+   },
+   "url": "https://www.123vagas.com.br/vaga/analista-de-sistemas-senior-fortaleza-ce-137289",
+   "title": "Analista de Sistemas Sênior",
+   "company": "EMAPE TERCEIRA GERACAO AVICOLA LTDA",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-11-29",
+   "city": "Fortaleza",
+   "state": "CE",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "unknown",
+   "techs": [
+    "C#",
+    "Java",
+    "PHP",
+    "Power BI",
+    "Python",
+    "SQL"
    ],
    "salary_min": null,
    "salary_max": null,
@@ -4779,6 +4936,41 @@
    "salary_period": null,
    "english": "unknown",
    "origin": "unknown",
+   "classified_by": "rules"
+  },
+  {
+   "id": "062d4c1ba6e1",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineer-php-junior-137129"
+   },
+   "url": "https://www.123vagas.com.br/vaga/software-engineer-php-junior-137129",
+   "title": "Software Engineer PHP - Júnior",
+   "company": "Celcoin",
+   "posted_at": "2026-11-26",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "junior",
+   "area": "backend",
+   "techs": [
+    "C#",
+    "MongoDB",
+    "PHP",
+    "Python",
+    "SQL Server"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -4933,40 +5125,6 @@
    "salary_currency": null,
    "salary_period": null,
    "english": "yes",
-   "origin": "br",
-   "classified_by": "rules"
-  },
-  {
-   "id": "db2ca2635fb6",
-   "sources": [
-    "greenhouse"
-   ],
-   "urls": {
-    "greenhouse": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8962512002"
-   },
-   "url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8962512002",
-   "title": "iOS Software Engineer Sênior",
-   "company": "iFood",
-   "posted_at": "2026-11-25",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "unknown",
-   "contract": "clt",
-   "level": "senior",
-   "area": "mobile",
-   "techs": [
-    "Go",
-    "iOS",
-    "Kotlin",
-    "Swift"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
    "origin": "br",
    "classified_by": "rules"
   },
@@ -5974,10 +6132,12 @@
   {
    "id": "3a9ddd6d0bf9",
    "sources": [
-    "inhire"
+    "inhire",
+    "vagas123"
    ],
    "urls": {
-    "inhire": "https://extremegroup.inhire.app/vagas/457414fa-c546-44c8-b466-38c3eac3870a"
+    "inhire": "https://extremegroup.inhire.app/vagas/457414fa-c546-44c8-b466-38c3eac3870a",
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-fullstack-iii-pj-135577"
    },
    "url": "https://extremegroup.inhire.app/vagas/457414fa-c546-44c8-b466-38c3eac3870a",
    "title": "Desenvolvedor Fullstack III",
@@ -6083,6 +6243,42 @@
    "salary_period": null,
    "english": "unknown",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "2d9c92726faf",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/front-end-web-developer-ciudad-de-buenos-aires-136044"
+   },
+   "url": "https://www.123vagas.com.br/vaga/front-end-web-developer-ciudad-de-buenos-aires-136044",
+   "title": "Front End WEB Developer",
+   "company": "Stefanini",
+   "posted_at": "2026-11-25",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "unknown",
+   "area": "frontend",
+   "techs": [
+    "Angular",
+    "JavaScript",
+    "Node.js",
+    "PHP",
+    "React",
+    "Vue.js"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -6489,6 +6685,37 @@
     "Kubernetes",
     "Terraform",
     "TypeScript"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "c942d321d0b0",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/go-lang-backend-developer-senior-remoto-135330"
+   },
+   "url": "https://www.123vagas.com.br/vaga/go-lang-backend-developer-senior-remoto-135330",
+   "title": "Go Lang Backend Developer Sênior - REMOTO",
+   "company": "#sejaveriter",
+   "posted_at": "2026-11-24",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Go"
    ],
    "salary_min": null,
    "salary_max": null,
@@ -7596,6 +7823,40 @@
    "classified_by": "rules"
   },
   {
+   "id": "1391258f25aa",
+   "sources": [
+    "vagas123",
+    "himalayas"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/backend-software-engineer-senior-134760",
+    "himalayas": "https://himalayas.app/companies/memed/jobs/backend-software-engineer-senior?utm_source=api"
+   },
+   "url": "https://www.123vagas.com.br/vaga/backend-software-engineer-senior-134760",
+   "title": "Backend Software Engineer Sênior",
+   "company": "Memed ativo",
+   "posted_at": "2026-11-24",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Go",
+    "PHP"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "ee49570ca1a9",
    "sources": [
     "inhire"
@@ -7617,6 +7878,40 @@
    "area": "data",
    "techs": [
     "SQL Server"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "eaf7a70ec829",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-front-end-senior-home-office-133817"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-front-end-senior-home-office-133817",
+   "title": "Desenvolvedor Front end - Sênior",
+   "company": "Global System",
+   "posted_at": "2026-11-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "pj",
+   "level": "senior",
+   "area": "frontend",
+   "techs": [
+    "Android",
+    "iOS",
+    "React",
+    "React Native"
    ],
    "salary_min": null,
    "salary_max": null,
@@ -8108,10 +8403,12 @@
    "id": "a5435ab8eae0",
    "sources": [
     "greenhouse",
+    "vagas123",
     "himalayas"
    ],
    "urls": {
     "greenhouse": "https://job-boards.greenhouse.io/gympass/jobs/8939365002",
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-backend-software-engineer-brazil-1795430749278-133634",
     "himalayas": "https://himalayas.app/companies/wellhub/jobs/senior-backend-software-engineer-identity-foundations?utm_source=api"
    },
    "url": "https://job-boards.greenhouse.io/gympass/jobs/8939365002",
@@ -8121,7 +8418,7 @@
    "first_seen": "2026-11-29",
    "city": "",
    "state": "",
-   "country": "",
+   "country": "BR",
    "workplace": "remote",
    "contract": "unknown",
    "level": "senior",
@@ -8452,10 +8749,12 @@
   {
    "id": "6c5665f0f85a",
    "sources": [
-    "inhire"
+    "inhire",
+    "vagas123"
    ],
    "urls": {
-    "inhire": "https://dock.inhire.app/vagas/7264d345-a2a9-426d-a38f-110f8f0f1698"
+    "inhire": "https://dock.inhire.app/vagas/7264d345-a2a9-426d-a38f-110f8f0f1698",
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineering-lead-barueri-sp-133811"
    },
    "url": "https://dock.inhire.app/vagas/7264d345-a2a9-426d-a38f-110f8f0f1698",
    "title": "Tech Lead Software Engineering",
@@ -9339,41 +9638,6 @@
    "salary_period": null,
    "english": "unknown",
    "origin": "br",
-   "classified_by": "rules"
-  },
-  {
-   "id": "ec905da0e1c7",
-   "sources": [
-    "himalayas"
-   ],
-   "urls": {
-    "himalayas": "https://himalayas.app/companies/experian/jobs/analista-de-desenvolvimento-de-software-pleno-go-python?utm_source=api"
-   },
-   "url": "https://himalayas.app/companies/experian/jobs/analista-de-desenvolvimento-de-software-pleno-go-python?utm_source=api",
-   "title": "Analista de Desenvolvimento de Software Pleno (Go/Python)",
-   "company": "Experian",
-   "posted_at": "2026-11-21",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "contract": "unknown",
-   "level": "mid",
-   "area": "backend",
-   "techs": [
-    "AWS",
-    "Docker",
-    "Go",
-    "Kubernetes",
-    "Python"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
    "classified_by": "rules"
   },
   {
@@ -10610,6 +10874,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "879eb7459218",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-mobile-react-native-especialista-i-133443"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-mobile-react-native-especialista-i-133443",
+   "title": "Pessoa Desenvolvedora Mobile React Native Especialista I (App do Consumidor) - Diretoria de E-comm & Marketplace",
+   "company": "Grupo Boticário",
+   "posted_at": "2026-11-20",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "lead",
+   "area": "mobile",
+   "techs": [
+    "React Native"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "85afc40b64af",
    "sources": [
     "himalayas"
@@ -11516,38 +11811,6 @@
    "classified_by": "rules"
   },
   {
-   "id": "eddf8bf0725f",
-   "sources": [
-    "himalayas"
-   ],
-   "urls": {
-    "himalayas": "https://himalayas.app/companies/experian/jobs/especialista-de-desenvolvimento-de-software-ii-ios-security-sdk?utm_source=api"
-   },
-   "url": "https://himalayas.app/companies/experian/jobs/especialista-de-desenvolvimento-de-software-ii-ios-security-sdk?utm_source=api",
-   "title": "Especialista de Desenvolvimento de Software II - (iOS Security SDK)",
-   "company": "Experian",
-   "posted_at": "2026-11-19",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "contract": "unknown",
-   "level": "senior",
-   "area": "mobile",
-   "techs": [
-    "iOS",
-    "Swift"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
-   "classified_by": "rules"
-  },
-  {
    "id": "ed7cf841e96e",
    "sources": [
     "himalayas"
@@ -11576,6 +11839,43 @@
    "salary_period": null,
    "english": "unknown",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "ec905da0e1c7",
+   "sources": [
+    "vagas123",
+    "himalayas"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/analista-desenvolvimento-software-pleno-sao-paulo-sp-133875",
+    "himalayas": "https://himalayas.app/companies/experian/jobs/analista-de-desenvolvimento-de-software-pleno-go-python?utm_source=api"
+   },
+   "url": "https://www.123vagas.com.br/vaga/analista-desenvolvimento-software-pleno-sao-paulo-sp-133875",
+   "title": "Analista de Desenvolvimento de Software Pleno (Go/Python)",
+   "company": "Experian",
+   "posted_at": "2026-11-19",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "mid",
+   "area": "backend",
+   "techs": [
+    "AWS",
+    "Docker",
+    "Go",
+    "Kubernetes",
+    "Python"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -13506,6 +13806,45 @@
    "classified_by": "rules"
   },
   {
+   "id": "98375926b85c",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/developer-analyst-bogota-dc-1795117246329-132713"
+   },
+   "url": "https://www.123vagas.com.br/vaga/developer-analyst-bogota-dc-1795117246329-132713",
+   "title": "Developer Analyst",
+   "company": "topazlatam",
+   "posted_at": "2026-11-19",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "unknown",
+   "level": "unknown",
+   "area": "unknown",
+   "techs": [
+    "Android",
+    "Angular",
+    "C#",
+    "iOS",
+    "Java",
+    "Linux",
+    "Oracle",
+    "PHP",
+    "SQL Server"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "97df085bbc74",
    "sources": [
     "himalayas"
@@ -13999,6 +14338,39 @@
    "salary_period": null,
    "english": "unknown",
    "origin": "unknown",
+   "classified_by": "rules"
+  },
+  {
+   "id": "8759ac0fe292",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/engenharia-de-software-backend-sr-sao-paulo-sp-132716"
+   },
+   "url": "https://www.123vagas.com.br/vaga/engenharia-de-software-backend-sr-sao-paulo-sp-132716",
+   "title": "Engenharia de Software Backend Sr (GO) - PJ Vender meus Produtos e Serviços (REDE)",
+   "company": "Itaú Unibanco",
+   "posted_at": "2026-11-19",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "pj",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "AWS",
+    "Go",
+    "Kubernetes"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -14749,38 +15121,6 @@
    "classified_by": "rules"
   },
   {
-   "id": "4f1126a54e70",
-   "sources": [
-    "ashby"
-   ],
-   "urls": {
-    "ashby": "https://jobs.ashbyhq.com/nubank/47e37d88-4ac7-441a-a3b0-a80c0e38db66"
-   },
-   "url": "https://jobs.ashbyhq.com/nubank/47e37d88-4ac7-441a-a3b0-a80c0e38db66",
-   "title": "Mobile Security Manager",
-   "company": "Nubank",
-   "posted_at": "2026-11-19",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "BR",
-   "workplace": "hybrid",
-   "contract": "clt",
-   "level": "lead",
-   "area": "mobile",
-   "techs": [
-    "Android",
-    "iOS"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "yes",
-   "origin": "br",
-   "classified_by": "rules"
-  },
-  {
    "id": "4d1db9aa938f",
    "sources": [
     "himalayas"
@@ -14954,6 +15294,39 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "440be3b3a282",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-wordpress-pleno-remoto-brasil-1795097101293-132276"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-wordpress-pleno-remoto-brasil-1795097101293-132276",
+   "title": "Desenvolvedor(a) WordPress Pleno [Remoto - Brasil]",
+   "company": "DBServices",
+   "posted_at": "2026-11-19",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "mid",
+   "area": "unknown",
+   "techs": [
+    "JavaScript",
+    "MySQL",
+    "PHP"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -15949,6 +16322,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "23aca8de693f",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/developer-flutter-sao-paulo-132605"
+   },
+   "url": "https://www.123vagas.com.br/vaga/developer-flutter-sao-paulo-132605",
+   "title": "Developer Flutter",
+   "company": "MATH",
+   "posted_at": "2026-11-19",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "unknown",
+   "area": "mobile",
+   "techs": [
+    "Flutter"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "22d1c9b6228b",
    "sources": [
     "himalayas"
@@ -16131,10 +16535,12 @@
   {
    "id": "1eb8b27ce02a",
    "sources": [
-    "inhire"
+    "inhire",
+    "vagas123"
    ],
    "urls": {
-    "inhire": "https://dock.inhire.app/vagas/7050ef69-b0cf-4863-9e44-72ef34c448fd"
+    "inhire": "https://dock.inhire.app/vagas/7050ef69-b0cf-4863-9e44-72ef34c448fd",
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineer-iii-barueri-sp-132647"
    },
    "url": "https://dock.inhire.app/vagas/7050ef69-b0cf-4863-9e44-72ef34c448fd",
    "title": "Software Engineer III",
@@ -16903,51 +17309,6 @@
    "classified_by": "rules"
   },
   {
-   "id": "00232829f0d9",
-   "sources": [
-    "himalayas"
-   ],
-   "urls": {
-    "himalayas": "https://himalayas.app/companies/quality-digital/jobs/12879633-pessoa-desenvolvedora-senior-vtex-back-end?utm_source=api"
-   },
-   "url": "https://himalayas.app/companies/quality-digital/jobs/12879633-pessoa-desenvolvedora-senior-vtex-back-end?utm_source=api",
-   "title": "Pessoa Desenvolvedora Sênior VTEX (Back-End)",
-   "company": "Quality Digital",
-   "posted_at": "2026-11-19",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "remote",
-   "contract": "unknown",
-   "level": "senior",
-   "area": "backend",
-   "techs": [
-    ".NET",
-    "Azure",
-    "C#",
-    "Docker",
-    "FastAPI",
-    "Go",
-    "Java",
-    "JavaScript",
-    "LLM",
-    "Oracle",
-    "PostgreSQL",
-    "Python",
-    "Redis",
-    "SQL",
-    "SQL Server"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
-   "classified_by": "rules"
-  },
-  {
    "id": "f5da03f53078",
    "sources": [
     "recrutei"
@@ -17010,6 +17371,37 @@
    "salary_currency": null,
    "salary_period": null,
    "english": "yes",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "e5c3f76cd1e3",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/engenharia-de-software-backend-pl-sao-paulo-sp-131769"
+   },
+   "url": "https://www.123vagas.com.br/vaga/engenharia-de-software-backend-pl-sao-paulo-sp-131769",
+   "title": "Engenharia de Software Backend PL (GO) - PJ Vender meus Produtos e Serviços (REDE)",
+   "company": "Itaú Unibanco",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "pj",
+   "level": "mid",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
    "origin": "br",
    "classified_by": "rules"
   },
@@ -17079,6 +17471,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "ae945aae5e6e",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/analista-desenvolvedor-sr-goiania-go-131438"
+   },
+   "url": "https://www.123vagas.com.br/vaga/analista-desenvolvedor-sr-goiania-go-131438",
+   "title": "Analista Desenvolvedor SR",
+   "company": "Globalweb",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-11-29",
+   "city": "Goiânia",
+   "state": "GO",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "a8f5136155de",
    "sources": [
     "himalayas"
@@ -17107,6 +17528,37 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "a3a78d14777f",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desarrollador-mobile-remoto-131768"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desarrollador-mobile-remoto-131768",
+   "title": "Developer Mobile",
+   "company": "Stefanini",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "React Native"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -17208,6 +17660,66 @@
    "salary_max": null,
    "salary_currency": null,
    "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "8a2d102acc0c",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/profissional-backend-golang-senior-remoto-1794960494665-130655"
+   },
+   "url": "https://www.123vagas.com.br/vaga/profissional-backend-golang-senior-remoto-1794960494665-130655",
+   "title": "Profissional Backend (Golang) Sênior - Remoto",
+   "company": "Luby",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "7a27399b986d",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/estagio-desenvolvimento-software-curitiba-pr-131734"
+   },
+   "url": "https://www.123vagas.com.br/vaga/estagio-desenvolvimento-software-curitiba-pr-131734",
+   "title": "Pessoa Estagiaria de Desenvolvimento de Software",
+   "company": "Programa de Estágio da PUCPR",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "internship",
+   "level": "intern",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": 2000.0,
+   "salary_max": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
    "english": "unknown",
    "origin": "br",
    "classified_by": "rules"
@@ -17623,6 +18135,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "31d0030b5c7f",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/profissional-backend-golang-pleno-remoto-130654"
+   },
+   "url": "https://www.123vagas.com.br/vaga/profissional-backend-golang-pleno-remoto-130654",
+   "title": "Profissional Backend (Golang) Pleno - Remoto",
+   "company": "Luby",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "mid",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "215ea2b6bff3",
    "sources": [
     "ashby"
@@ -17715,6 +18258,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "09a757975216",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/designer-ui-sao-paulo-1795730180187-137361"
+   },
+   "url": "https://www.123vagas.com.br/vaga/designer-ui-sao-paulo-1795730180187-137361",
+   "title": "Diseñador UI (Design System & Aplicaciones Mobile) - Proyecto de 3 meses",
+   "company": "Stefanini",
+   "posted_at": "2026-11-18",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "f83a938b40cd",
    "sources": [
     "recrutei"
@@ -17782,10 +18354,12 @@
   {
    "id": "f088e551dd73",
    "sources": [
-    "greenhouse"
+    "greenhouse",
+    "vagas123"
    ],
    "urls": {
-    "greenhouse": "https://job-boards.greenhouse.io/gympass/jobs/8939349002"
+    "greenhouse": "https://job-boards.greenhouse.io/gympass/jobs/8939349002",
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-backend-software-engineer-brazil-1794945582513-130428"
    },
    "url": "https://job-boards.greenhouse.io/gympass/jobs/8939349002",
    "title": "Senior Backend Software Engineer | Identity Experience",
@@ -17794,7 +18368,7 @@
    "first_seen": "2026-11-29",
    "city": "",
    "state": "",
-   "country": "",
+   "country": "BR",
    "workplace": "remote",
    "contract": "unknown",
    "level": "senior",
@@ -17919,6 +18493,37 @@
    "salary_period": "month",
    "english": "unknown",
    "origin": "unknown",
+   "classified_by": "rules"
+  },
+  {
+   "id": "b480b97ce1c1",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-java-pleno-sao-paulo-sp-1794919953919-130022"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-java-pleno-sao-paulo-sp-1794919953919-130022",
+   "title": "Desenvolvedor Java - Pleno",
+   "company": "Brasilprev",
+   "posted_at": "2026-11-17",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "mid",
+   "area": "backend",
+   "techs": [
+    "Java"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -18127,6 +18732,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "5805605f28bb",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-java-senior-sao-paulo-sp-1794919948417-130021"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-java-senior-sao-paulo-sp-1794919948417-130021",
+   "title": "Desenvolvedor Java - Sênior",
+   "company": "Brasilprev",
+   "posted_at": "2026-11-17",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Java"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "4d851702dfe2",
    "sources": [
     "ashby"
@@ -18232,6 +18868,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "44d21f9c83bb",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-backend-senior-porto-alegre-rs-130627"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-backend-senior-porto-alegre-rs-130627",
+   "title": "Desenvolvedor(a) Backend Sênior | Adobe Commerce (Magento)",
+   "company": "Dentsu World Services Brazil",
+   "posted_at": "2026-11-17",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "backend",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "3e73ef91da84",
    "sources": [
     "greenhouse"
@@ -18254,6 +18919,35 @@
    "techs": [
     "LLM"
    ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "311206394629",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-software-engineer-sao-paulo-sp-1794945613185-130431"
+   },
+   "url": "https://www.123vagas.com.br/vaga/senior-software-engineer-sao-paulo-sp-1794945613185-130431",
+   "title": "Senior Software Engineer (Lending Team)",
+   "company": "sumup",
+   "posted_at": "2026-11-17",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "unknown",
+   "techs": [],
    "salary_min": null,
    "salary_max": null,
    "salary_currency": null,
@@ -18430,6 +19124,35 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "d8de1baf81b0",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/estagio-desenvolvimento-software-santa-rita-do-sapucai-mg-129229"
+   },
+   "url": "https://www.123vagas.com.br/vaga/estagio-desenvolvimento-software-santa-rita-do-sapucai-mg-129229",
+   "title": "CIDC - Estágio em Desenvolvimento de Software",
+   "company": "Inatel",
+   "posted_at": "2026-11-16",
+   "first_seen": "2026-11-29",
+   "city": "Santa Rita do Sapucaí",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "internship",
+   "level": "intern",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -19094,6 +19817,64 @@
    "classified_by": "rules"
   },
   {
+   "id": "84b37d3a6645",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/estagio-em-ti-desenvolvedor-teresina-pi-128485"
+   },
+   "url": "https://www.123vagas.com.br/vaga/estagio-em-ti-desenvolvedor-teresina-pi-128485",
+   "title": "Estágio em TI - Desenvolvedor",
+   "company": "Grupo CEV",
+   "posted_at": "2026-11-14",
+   "first_seen": "2026-11-29",
+   "city": "Teresina",
+   "state": "PI",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "internship",
+   "level": "intern",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": 900.0,
+   "salary_max": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "137a7842657f",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-full-stack-1794658121262-128484"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-full-stack-1794658121262-128484",
+   "title": "Desenvolvedor Full Stack",
+   "company": "EMPRESA CONFIDENCIAL",
+   "posted_at": "2026-11-14",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "mid",
+   "area": "fullstack",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "f868c4bf1c5f",
    "sources": [
     "greenhouse"
@@ -19265,6 +20046,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "dbf688bec670",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineer-pleno-golang-remoto-127284"
+   },
+   "url": "https://www.123vagas.com.br/vaga/software-engineer-pleno-golang-remoto-127284",
+   "title": "[Bankinkg/Investimentos] Software Engineer Pleno - Golang",
+   "company": "jobgether",
+   "posted_at": "2026-11-13",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "mid",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "81a2bc4973ed",
    "sources": [
     "greenhouse"
@@ -19367,6 +20179,115 @@
    "salary_currency": null,
    "salary_period": null,
    "english": "yes",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "220781a5c533",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-backend-senior-sao-paulo-sp-1794597872457-127812"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-backend-senior-sao-paulo-sp-1794597872457-127812",
+   "title": "Desenvolvedor(a) Backend Sênior (Golang) | Sistemas de Pagamentos",
+   "company": "GRUPO H&W PUBLISHING",
+   "posted_at": "2026-11-13",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "pj",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "1ad380bc386d",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/seniors-software-engineer-golang-remoto-127283"
+   },
+   "url": "https://www.123vagas.com.br/vaga/seniors-software-engineer-golang-remoto-127283",
+   "title": "[Banking/Gerir] Sênior Software Engineer - Golang",
+   "company": "jobgether",
+   "posted_at": "2026-11-13",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "00232829f0d9",
+   "sources": [
+    "vagas123",
+    "himalayas"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-senior-vtex-remoto-127628",
+    "himalayas": "https://himalayas.app/companies/quality-digital/jobs/12879633-pessoa-desenvolvedora-senior-vtex-back-end?utm_source=api"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-senior-vtex-remoto-127628",
+   "title": "Pessoa Desenvolvedora Sênior VTEX (Back-End)",
+   "company": "Quality Digital",
+   "posted_at": "2026-11-13",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    ".NET",
+    "Azure",
+    "C#",
+    "Docker",
+    "FastAPI",
+    "Go",
+    "Java",
+    "JavaScript",
+    "LLM",
+    "Oracle",
+    "PostgreSQL",
+    "Python",
+    "Redis",
+    "SQL",
+    "SQL Server"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
    "origin": "br",
    "classified_by": "rules"
   },
@@ -20310,6 +21231,38 @@
    "classified_by": "rules"
   },
   {
+   "id": "e34fe9437cf2",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-ruby-on-rails-pleno-125133"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-ruby-on-rails-pleno-125133",
+   "title": "Pessoa Desenvolvedora Ruby on Rails Pleno",
+   "company": "Gogroup",
+   "posted_at": "2026-11-11",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "mid",
+   "area": "backend",
+   "techs": [
+    "Rails",
+    "Ruby"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "d80dc6ebd913",
    "sources": [
     "greenhouse"
@@ -21094,6 +22047,38 @@
    "classified_by": "rules"
   },
   {
+   "id": "177a06c2535a",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-rpa-pleno-betim-mg-125857"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-rpa-pleno-betim-mg-125857",
+   "title": "Desenvolvedor Fullstack Pleno - Python, Node.js e IA",
+   "company": "MAXTRACK TECNOLOGIA E SERVICOS LTDA.",
+   "posted_at": "2026-11-11",
+   "first_seen": "2026-11-29",
+   "city": "Betim",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "unknown",
+   "level": "mid",
+   "area": "fullstack",
+   "techs": [
+    "Node.js",
+    "Python"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "10971223bb1f",
    "sources": [
     "inhire"
@@ -21354,6 +22339,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "b158bda2f7b0",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-full-stack-pleno-sao-paulo-sp-1794273767101-124515"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-full-stack-pleno-sao-paulo-sp-1794273767101-124515",
+   "title": "Desenvolvedor Full Stack Pleno - Freelancer",
+   "company": "NEWTON INTELIGENCIA DIGITAL LTDA",
+   "posted_at": "2026-11-10",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "contractor",
+   "level": "mid",
+   "area": "fullstack",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "ae4d169d9c24",
    "sources": [
     "greenhouse"
@@ -21550,6 +22564,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "5f80cbdacd06",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/assistente-de-performance-corporativa-patos-de-minas-mg-124517"
+   },
+   "url": "https://www.123vagas.com.br/vaga/assistente-de-performance-corporativa-patos-de-minas-mg-124517",
+   "title": "Assistente de Performance Corporativa (Desenvolvedor Jr)",
+   "company": "SICOOB CREDICOPA",
+   "posted_at": "2026-11-10",
+   "first_seen": "2026-11-29",
+   "city": "Patos de Minas",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "junior",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": 607.07,
+   "salary_max": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "3b6931efb09a",
    "sources": [
     "greenhouse"
@@ -21646,6 +22689,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "24eb37a8606f",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineer-ii-brasilia-df-124686"
+   },
+   "url": "https://www.123vagas.com.br/vaga/software-engineer-ii-brasilia-df-124686",
+   "title": "Software Engineer II (Brazil)",
+   "company": "Sezzle",
+   "posted_at": "2026-11-10",
+   "first_seen": "2026-11-29",
+   "city": "Brasília",
+   "state": "DF",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "mid",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": 2800.0,
+   "salary_max": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "15d03eae8f17",
    "sources": [
     "greenhouse"
@@ -21704,6 +22776,68 @@
    "salary_period": null,
    "english": "unknown",
    "origin": "unknown",
+   "classified_by": "rules"
+  },
+  {
+   "id": "d900ad82491c",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-back-end-pleno-sao-paulo-sp-1794232872109-123686"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-back-end-pleno-sao-paulo-sp-1794232872109-123686",
+   "title": "Desenvolvedor Back-End Pleno",
+   "company": "M-Tech",
+   "posted_at": "2026-11-09",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "pj",
+   "level": "mid",
+   "area": "backend",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "aa2da16867cc",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/consultor-backend-senior-sao-paulo-123698"
+   },
+   "url": "https://www.123vagas.com.br/vaga/consultor-backend-senior-sao-paulo-123698",
+   "title": "Consultor(a) BackEnd Sênior Golang + Python | Azure",
+   "company": "Avanade",
+   "posted_at": "2026-11-09",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Azure",
+    "Go",
+    "Python"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -21884,6 +23018,40 @@
    "classified_by": "rules"
   },
   {
+   "id": "4f1126a54e70",
+   "sources": [
+    "ashby",
+    "vagas123"
+   ],
+   "urls": {
+    "ashby": "https://jobs.ashbyhq.com/nubank/47e37d88-4ac7-441a-a3b0-a80c0e38db66",
+    "vagas123": "https://www.123vagas.com.br/vaga/mobile-security-manager-sao-paulo-sp-124421"
+   },
+   "url": "https://jobs.ashbyhq.com/nubank/47e37d88-4ac7-441a-a3b0-a80c0e38db66",
+   "title": "Mobile Security Manager",
+   "company": "Nubank",
+   "posted_at": "2026-11-09",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "clt",
+   "level": "lead",
+   "area": "mobile",
+   "techs": [
+    "Android",
+    "iOS"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "yes",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "45b0b0b1b14c",
    "sources": [
     "lever"
@@ -21981,6 +23149,248 @@
    "classified_by": "rules"
   },
   {
+   "id": "f7c9943deec3",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/dev-backend-senior-brasilia-df-123402"
+   },
+   "url": "https://www.123vagas.com.br/vaga/dev-backend-senior-brasilia-df-123402",
+   "title": "Dev Backend Sênior",
+   "company": "Petlove",
+   "posted_at": "2026-11-08",
+   "first_seen": "2026-11-29",
+   "city": "Brasília",
+   "state": "DF",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "senior",
+   "area": "backend",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "f7728d9a9d24",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedora-de-software-ii-belo-horizonte-mg-123236"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedora-de-software-ii-belo-horizonte-mg-123236",
+   "title": "Desenvolvedora de Software II (Vaga prioritária para Mulheres), IES LATECH & GIS",
+   "company": "Amazon",
+   "posted_at": "2026-11-08",
+   "first_seen": "2026-11-29",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "mid",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "6071e153c786",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/cloud-engineer-iii-gcp-aws-sao-paulo-sp-1794233040211-123694"
+   },
+   "url": "https://www.123vagas.com.br/vaga/cloud-engineer-iii-gcp-aws-sao-paulo-sp-1794233040211-123694",
+   "title": "Cloud Engineer III - GCP/AWS (Hybrid)",
+   "company": "FactSet",
+   "posted_at": "2026-11-08",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "clt",
+   "level": "senior",
+   "area": "devops",
+   "techs": [
+    "AWS",
+    "GCP"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "4fe41c9c785d",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-de-software-ii-belo-horizonte-mg-123237"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-de-software-ii-belo-horizonte-mg-123237",
+   "title": "Desenvolvedor de Software II, IES LATECH & GIS",
+   "company": "Amazon",
+   "posted_at": "2026-11-08",
+   "first_seen": "2026-11-29",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "mid",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "4949bb163581",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/golang-developer-manaus-am-123202"
+   },
+   "url": "https://www.123vagas.com.br/vaga/golang-developer-manaus-am-123202",
+   "title": "Golang Developer - Remote, Latin America",
+   "company": "BlueLight Consulting",
+   "posted_at": "2026-11-08",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "mid",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "36a763a2076c",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-software-engineer-golang-brasilia-df-123400"
+   },
+   "url": "https://www.123vagas.com.br/vaga/senior-software-engineer-golang-brasilia-df-123400",
+   "title": "[Banking/Gerir] Sênior Software Engineer - Golang",
+   "company": "DB1 Group",
+   "posted_at": "2026-11-08",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "1cd45ccffbc7",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-laravel-e-react-manaus-am-123204"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-laravel-e-react-manaus-am-123204",
+   "title": "Laravel and React Developer (Latin America, Remote position)",
+   "company": "BlueLight Consulting",
+   "posted_at": "2026-11-08",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "mid",
+   "area": "frontend",
+   "techs": [
+    "Laravel",
+    "React"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "0f5fbe0a47d9",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-go-senior-sao-paulo-sp-123443"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-go-senior-sao-paulo-sp-123443",
+   "title": "Desenvolvedor(a) Go Sênior",
+   "company": "CBYK Consultoria",
+   "posted_at": "2026-11-08",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "clt",
+   "level": "senior",
+   "area": "backend",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "7f2a75caf199",
    "sources": [
     "himalayas"
@@ -22051,6 +23461,66 @@
    "salary_period": null,
    "english": "unknown",
    "origin": "unknown",
+   "classified_by": "rules"
+  },
+  {
+   "id": "1da0c6c79f5d",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-golang-developer-brasilia-df-122793"
+   },
+   "url": "https://www.123vagas.com.br/vaga/senior-golang-developer-brasilia-df-122793",
+   "title": "Senior Golang Developer",
+   "company": "Proxify",
+   "posted_at": "2026-11-07",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "1033348ed286",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-software-engineer-cloud-governance-sao-paulo-sp-122833"
+   },
+   "url": "https://www.123vagas.com.br/vaga/senior-software-engineer-cloud-governance-sao-paulo-sp-122833",
+   "title": "Senior Software Engineer - Cloud Governance",
+   "company": "Mercado Livre",
+   "posted_at": "2026-11-07",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "clt",
+   "level": "senior",
+   "area": "devops",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -22588,6 +24058,66 @@
    "classified_by": "rules"
   },
   {
+   "id": "3d272c40242d",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-frontend-mobile-santiago-121625"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-frontend-mobile-santiago-121625",
+   "title": "Front End Developer Mobile",
+   "company": "Stefanini",
+   "posted_at": "2026-11-06",
+   "first_seen": "2026-11-29",
+   "city": "Santiago",
+   "state": "BR",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "unknown",
+   "level": "unknown",
+   "area": "frontend",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "3c923ba0636f",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-fullstack-php-remoto-121205"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-fullstack-php-remoto-121205",
+   "title": "Desenvolvedor(a) FullStack PHP",
+   "company": "Hitss Brasil",
+   "posted_at": "2026-11-06",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "unknown",
+   "area": "fullstack",
+   "techs": [
+    "PHP"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "0c1c6499a93c",
    "sources": [
     "geekhunter"
@@ -23070,6 +24600,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "da80379f09a0",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-fullstack-senior-sp-119278"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-fullstack-senior-sp-119278",
+   "title": "Desenvolvedor Fullstack Senior (Golang + Web)",
+   "company": "Turbi",
+   "posted_at": "2026-11-04",
+   "first_seen": "2026-11-29",
+   "city": "SP",
+   "state": "BR",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "pj",
+   "level": "senior",
+   "area": "fullstack",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "c92df04af57e",
    "sources": [
     "greenhouse"
@@ -23147,6 +24708,35 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "c1c0bfad0823",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/analista-de-sistemas-protheus-sao-joao-del-rei-mg-118861"
+   },
+   "url": "https://www.123vagas.com.br/vaga/analista-de-sistemas-protheus-sao-joao-del-rei-mg-118861",
+   "title": "Analista de Sistemas Protheus – ADVPL/TLPP",
+   "company": "Conecta",
+   "posted_at": "2026-11-04",
+   "first_seen": "2026-11-29",
+   "city": "São João del Rei",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "unknown",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -23307,6 +24897,66 @@
    "classified_by": "rules"
   },
   {
+   "id": "7d99d4b2df31",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/software-architect-adtech-sao-paulo-sp-119240"
+   },
+   "url": "https://www.123vagas.com.br/vaga/software-architect-adtech-sao-paulo-sp-119240",
+   "title": "Software Architect (AdTech)",
+   "company": "Sigma Software",
+   "posted_at": "2026-11-04",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "lead",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "756e1e1e4fbe",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/pessoa-desenvolvedora-de-software-flutter-pl-curitiba-pr-119128"
+   },
+   "url": "https://www.123vagas.com.br/vaga/pessoa-desenvolvedora-de-software-flutter-pl-curitiba-pr-119128",
+   "title": "Pessoa Desenvolvedora de Software - Flutter PL",
+   "company": "market4u",
+   "posted_at": "2026-11-04",
+   "first_seen": "2026-11-29",
+   "city": "Curitiba",
+   "state": "PR",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "pj",
+   "level": "mid",
+   "area": "mobile",
+   "techs": [
+    "Flutter"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "506e7299de96",
    "sources": [
     "greenhouse"
@@ -23339,6 +24989,35 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "2b2a2f298e03",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/staff-software-engineer-fullstack-sao-paulo-sp-119280"
+   },
+   "url": "https://www.123vagas.com.br/vaga/staff-software-engineer-fullstack-sao-paulo-sp-119280",
+   "title": "Staff Software Engineer Fullstack",
+   "company": "Turbi",
+   "posted_at": "2026-11-04",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "pj",
+   "level": "lead",
+   "area": "fullstack",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -23411,6 +25090,39 @@
    "classified_by": "rules"
   },
   {
+   "id": "ee1bb14404ed",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/ai-native-full-stack-engineer-remoto-117883"
+   },
+   "url": "https://www.123vagas.com.br/vaga/ai-native-full-stack-engineer-remoto-117883",
+   "title": "AI-Native Full-Stack Engineer (React, Next.js, PHP)",
+   "company": "jobgether",
+   "posted_at": "2026-11-03",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "pj",
+   "level": "unknown",
+   "area": "fullstack",
+   "techs": [
+    "Next.js",
+    "PHP",
+    "React"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "dad5a4e7e155",
    "sources": [
     "greenhouse"
@@ -23474,6 +25186,35 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "d3f2c36b16c3",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/arquiteto-solucoes-mobile-sao-paulo-sp-118494"
+   },
+   "url": "https://www.123vagas.com.br/vaga/arquiteto-solucoes-mobile-sao-paulo-sp-118494",
+   "title": "Pessoa Arquiteta de Soluções — Especialista em Mobile",
+   "company": "BRQ",
+   "posted_at": "2026-11-03",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "lead",
+   "area": "mobile",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -25640,6 +27381,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "5a26ef691d0b",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-ios-especialista-belo-horizonte-mg-115958"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-ios-especialista-belo-horizonte-mg-115958",
+   "title": "Desenvolvedor(a) iOS Especialista",
+   "company": "Inter",
+   "posted_at": "2026-10-29",
+   "first_seen": "2026-11-29",
+   "city": "Belo Horizonte",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "iOS"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "54477bd1ce61",
    "sources": [
     "github"
@@ -25886,6 +27658,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "dbcb52702ae5",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/analista-de-sistemas-desenvolvedor-senior-remoto-1793146807957-113680"
+   },
+   "url": "https://www.123vagas.com.br/vaga/analista-de-sistemas-desenvolvedor-senior-remoto-1793146807957-113680",
+   "title": "Analista de Sistemas/Desenvolvedor Sênior",
+   "company": "Montreal | Tecnologia e Inovação",
+   "posted_at": "2026-10-28",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "d7539d940b1c",
    "sources": [
     "greenhouse"
@@ -26055,6 +27856,35 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "6b0d56a4deea",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/analista-de-dados-senior-ouvidor-go-113662"
+   },
+   "url": "https://www.123vagas.com.br/vaga/analista-de-dados-senior-ouvidor-go-113662",
+   "title": "Analista de Dados Sênior",
+   "company": "Vetta Tecnologia",
+   "posted_at": "2026-10-28",
+   "first_seen": "2026-11-29",
+   "city": "Ouvidor",
+   "state": "GO",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "data",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -26426,6 +28256,35 @@
    "salary_period": null,
    "english": "unknown",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "8322340135e8",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/backend-engineer-senior-bot-remoto-112988"
+   },
+   "url": "https://www.123vagas.com.br/vaga/backend-engineer-senior-bot-remoto-112988",
+   "title": "Backend Engineer - Senior - Bot",
+   "company": "Foxbit",
+   "posted_at": "2026-10-27",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "backend",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -26947,6 +28806,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "b955e2879dce",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/backend-developer-jr-san-salvador-112247"
+   },
+   "url": "https://www.123vagas.com.br/vaga/backend-developer-jr-san-salvador-112247",
+   "title": "Backend Developer Jr",
+   "company": "Stefanini",
+   "posted_at": "2026-10-26",
+   "first_seen": "2026-11-29",
+   "city": "San Salvador",
+   "state": "BR",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "unknown",
+   "level": "junior",
+   "area": "backend",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "aa979c19b5b2",
    "sources": [
     "lever"
@@ -27146,6 +29034,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "f08fe0025d7a",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/analista-senior-desenvolvimento-mobile-flutter-vtex-111386"
+   },
+   "url": "https://www.123vagas.com.br/vaga/analista-senior-desenvolvimento-mobile-flutter-vtex-111386",
+   "title": "Sênior de Desenvolvimento Mobile Flutter (VTEX)",
+   "company": "Quality Digital",
+   "posted_at": "2026-10-24",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "Flutter"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "d429798cf1f3",
    "sources": [
     "ashby"
@@ -27242,6 +29161,167 @@
    "classified_by": "rules"
   },
   {
+   "id": "f4215fd29f96",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/full-stack-developer-ii-remoto-110798"
+   },
+   "url": "https://www.123vagas.com.br/vaga/full-stack-developer-ii-remoto-110798",
+   "title": "Full Stack Developer II",
+   "company": "Hand Talk",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "mid",
+   "area": "fullstack",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "eddf8bf0725f",
+   "sources": [
+    "vagas123",
+    "himalayas"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/especialista-desenvolvimento-software-ii-sao-paulo-sp-1792798805166-110840",
+    "himalayas": "https://himalayas.app/companies/experian/jobs/especialista-de-desenvolvimento-de-software-ii-ios-security-sdk?utm_source=api"
+   },
+   "url": "https://www.123vagas.com.br/vaga/especialista-desenvolvimento-software-ii-sao-paulo-sp-1792798805166-110840",
+   "title": "Especialista de Desenvolvimento de Software II - (iOS Security SDK)",
+   "company": "Experian",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "iOS",
+    "Swift"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "e6fc729de120",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-mobile-pleno-react-native-109816"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-mobile-pleno-react-native-109816",
+   "title": "Desenvolvedor(a) Mobile Pleno - React Native",
+   "company": "FIAP/Alura/PM3",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "mid",
+   "area": "mobile",
+   "techs": [
+    "React Native"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "df82f94a5389",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/sr-backend-developer-golang-cet-cest-110017"
+   },
+   "url": "https://www.123vagas.com.br/vaga/sr-backend-developer-golang-cet-cest-110017",
+   "title": "SR Backend Developer (Golang) | CET/CEST Time Zone",
+   "company": "ília",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "backend",
+   "techs": [
+    "Go"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "db2ca2635fb6",
+   "sources": [
+    "greenhouse",
+    "vagas123"
+   ],
+   "urls": {
+    "greenhouse": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8962512002",
+    "vagas123": "https://www.123vagas.com.br/vaga/ios-software-engineer-senior-sao-paulo-sp-110752"
+   },
+   "url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8962512002",
+   "title": "iOS Software Engineer Sênior",
+   "company": "iFood",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "Go",
+    "iOS",
+    "Kotlin",
+    "Swift"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "cfacfb18a10b",
    "sources": [
     "greenhouse"
@@ -27298,6 +29378,93 @@
    "salary_max": null,
    "salary_currency": null,
    "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "bb78755eab27",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineer-santiago-1792795170352-110801"
+   },
+   "url": "https://www.123vagas.com.br/vaga/software-engineer-santiago-1792795170352-110801",
+   "title": "Software Engineer",
+   "company": "Stefanini",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "Santiago",
+   "state": "BR",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "unknown",
+   "level": "unknown",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "940dd57edcff",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/staff-mobile-software-engineer-in-test-sdet-i-brazil-110373"
+   },
+   "url": "https://www.123vagas.com.br/vaga/staff-mobile-software-engineer-in-test-sdet-i-brazil-110373",
+   "title": "Staff Mobile Software Engineer in Test (SDET) I - Brazil",
+   "company": "housecall",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "lead",
+   "area": "mobile",
+   "techs": [],
+   "salary_min": 6400.0,
+   "salary_max": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "827e4ef41e78",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/software-engineer-enterprise-apps-remote-brazil-110726"
+   },
+   "url": "https://www.123vagas.com.br/vaga/software-engineer-enterprise-apps-remote-brazil-110726",
+   "title": "Software Engineer, Enterprise Apps",
+   "company": "coinbase",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "unknown",
+   "area": "unknown",
+   "techs": [],
+   "salary_min": 341240.0,
+   "salary_max": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
    "english": "unknown",
    "origin": "br",
    "classified_by": "rules"
@@ -27409,6 +29576,35 @@
    "classified_by": "rules"
   },
   {
+   "id": "539aede59aea",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/mobile-software-engineer-in-test-sdet-specialist-i-brazil-110369"
+   },
+   "url": "https://www.123vagas.com.br/vaga/mobile-software-engineer-in-test-sdet-specialist-i-brazil-110369",
+   "title": "Mobile Software Engineer in Test (SDET) Specialist I - Brazil",
+   "company": "housecall",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [],
+   "salary_min": 6400.0,
+   "salary_max": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "4d71e8ea012f",
    "sources": [
     "greenhouse"
@@ -27477,6 +29673,37 @@
    "salary_period": null,
    "english": "yes",
    "origin": "unknown",
+   "classified_by": "rules"
+  },
+  {
+   "id": "3f12ba84de2b",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/sr-desenvolvimento-mobile-ios-110023"
+   },
+   "url": "https://www.123vagas.com.br/vaga/sr-desenvolvimento-mobile-ios-110023",
+   "title": "SR Desenvolvimento Mobile (IOS)",
+   "company": "ília",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "iOS"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -27586,6 +29813,37 @@
    "classified_by": "rules"
   },
   {
+   "id": "2600eb024e57",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/ios-engineer-sao-paulo-sp-109810"
+   },
+   "url": "https://www.123vagas.com.br/vaga/ios-engineer-sao-paulo-sp-109810",
+   "title": "iOS Engineer",
+   "company": "sumup",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "unknown",
+   "area": "mobile",
+   "techs": [
+    "iOS"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
    "id": "25a73ea6a489",
    "sources": [
     "greenhouse"
@@ -27612,6 +29870,35 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
+   "classified_by": "rules"
+  },
+  {
+   "id": "2309a6ece1a5",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/desenvolvedor-full-stack-senior-uberlândia-mg-110108"
+   },
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-full-stack-senior-uberlândia-mg-110108",
+   "title": "Desenvolvedor Full Stack",
+   "company": "CICLLOS",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "Uberlândia",
+   "state": "MG",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "senior",
+   "area": "fullstack",
+   "techs": [],
+   "salary_min": 849.68,
+   "salary_max": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
+   "english": "unknown",
+   "origin": "br",
    "classified_by": "rules"
   },
   {
@@ -27730,21 +30017,55 @@
    "classified_by": "rules"
   },
   {
-   "id": "0f4fa6b094df",
+   "id": "162f823f33e7",
    "sources": [
-    "greenhouse"
+    "vagas123"
    ],
    "urls": {
-    "greenhouse": "https://job-boards.greenhouse.io/ebanx/jobs/7761667003"
+    "vagas123": "https://www.123vagas.com.br/vaga/react-native-kotlin-mobile-developer-senior-remote-110799"
+   },
+   "url": "https://www.123vagas.com.br/vaga/react-native-kotlin-mobile-developer-senior-remote-110799",
+   "title": "React Native/Kotlin Mobile Developer Senior | Remote",
+   "company": "Compass UOL",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "unknown",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "Kotlin",
+    "React Native"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "0f4fa6b094df",
+   "sources": [
+    "greenhouse",
+    "vagas123"
+   ],
+   "urls": {
+    "greenhouse": "https://job-boards.greenhouse.io/ebanx/jobs/7761667003",
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-software-engineer-ebanx-curitiba-110916"
    },
    "url": "https://job-boards.greenhouse.io/ebanx/jobs/7761667003",
    "title": "Senior Software Engineer | Affirmative Job Opening for Women",
    "company": "EBANX",
    "posted_at": "2026-10-23",
    "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
+   "city": "Curitiba",
+   "state": "PR",
+   "country": "BR",
    "workplace": "onsite",
    "contract": "unknown",
    "level": "senior",
@@ -27762,6 +30083,37 @@
    "salary_currency": null,
    "salary_period": null,
    "english": "yes",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "06a5bf53ade5",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/ios-software-engineer-senior-vaga-afirmativa-para-mulheres-110753"
+   },
+   "url": "https://www.123vagas.com.br/vaga/ios-software-engineer-senior-vaga-afirmativa-para-mulheres-110753",
+   "title": "iOS Software Engineer Sênior (Vaga Afirmativa para Mulheres)",
+   "company": "iFood",
+   "posted_at": "2026-10-23",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "iOS"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
    "origin": "br",
    "classified_by": "rules"
   },
@@ -28052,6 +30404,39 @@
    "salary_currency": null,
    "salary_period": null,
    "english": "yes",
+   "origin": "br",
+   "classified_by": "rules"
+  },
+  {
+   "id": "6f379600036f",
+   "sources": [
+    "vagas123"
+   ],
+   "urls": {
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-ios-engineer-brasilia-109191"
+   },
+   "url": "https://www.123vagas.com.br/vaga/senior-ios-engineer-brasilia-109191",
+   "title": "Senior iOS Engineer (Swift & AWS)",
+   "company": "oowlish",
+   "posted_at": "2026-10-22",
+   "first_seen": "2026-11-29",
+   "city": "",
+   "state": "",
+   "country": "BR",
+   "workplace": "remote",
+   "contract": "clt",
+   "level": "senior",
+   "area": "mobile",
+   "techs": [
+    "AWS",
+    "iOS",
+    "Swift"
+   ],
+   "salary_min": null,
+   "salary_max": null,
+   "salary_currency": null,
+   "salary_period": null,
+   "english": "unknown",
    "origin": "br",
    "classified_by": "rules"
   },
@@ -30567,10 +32952,12 @@
   {
    "id": "e0ad59e1dfc8",
    "sources": [
-    "greenhouse"
+    "greenhouse",
+    "vagas123"
    ],
    "urls": {
-    "greenhouse": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003"
+    "greenhouse": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003",
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-software-engineer-security-platform-remoto-109966"
    },
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8031669003",
    "title": "Senior Software Engineer, Security Platform",
@@ -30579,9 +32966,9 @@
    "first_seen": "2026-11-29",
    "city": "",
    "state": "",
-   "country": "",
+   "country": "BR",
    "workplace": "remote",
-   "contract": "unknown",
+   "contract": "clt",
    "level": "senior",
    "area": "security",
    "techs": [
@@ -30596,10 +32983,10 @@
     "React Native",
     "TypeScript"
    ],
-   "salary_min": null,
+   "salary_min": 5000.0,
    "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
+   "salary_currency": "BRL",
+   "salary_period": "month",
    "english": "yes",
    "origin": "foreign",
    "classified_by": "rules"
@@ -34778,21 +37165,23 @@
   {
    "id": "e22630bcdd9f",
    "sources": [
-    "greenhouse"
+    "greenhouse",
+    "vagas123"
    ],
    "urls": {
-    "greenhouse": "https://job-boards.eu.greenhouse.io/ebury/jobs/4950708101"
+    "greenhouse": "https://job-boards.eu.greenhouse.io/ebury/jobs/4950708101",
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-engineer-platform-engineering-sao-paulo-sp-110286"
    },
    "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/4950708101",
    "title": "Senior Engineer - Platform Engineering",
    "company": "Ebury",
    "posted_at": "2026-09-23",
    "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "unknown",
-   "contract": "unknown",
+   "city": "São Paulo",
+   "state": "SP",
+   "country": "BR",
+   "workplace": "hybrid",
+   "contract": "clt",
    "level": "senior",
    "area": "devops",
    "techs": [
@@ -36078,21 +38467,23 @@
   {
    "id": "824dc8839a72",
    "sources": [
-    "greenhouse"
+    "greenhouse",
+    "vagas123"
    ],
    "urls": {
-    "greenhouse": "https://epicgames.com/careers/jobs/6193433004?gh_jid=6193433004"
+    "greenhouse": "https://epicgames.com/careers/jobs/6193433004?gh_jid=6193433004",
+    "vagas123": "https://www.123vagas.com.br/vaga/senior-mobile-programmer-porto-alegre-rs-110307"
    },
    "url": "https://epicgames.com/careers/jobs/6193433004?gh_jid=6193433004",
    "title": "Senior Mobile Programmer",
    "company": "Epic Games",
    "posted_at": "2026-09-15",
    "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
-   "workplace": "unknown",
-   "contract": "unknown",
+   "city": "Porto Alegre",
+   "state": "RS",
+   "country": "BR",
+   "workplace": "onsite",
+   "contract": "clt",
    "level": "senior",
    "area": "mobile",
    "techs": [
@@ -38382,35 +40773,6 @@
    "classified_by": "rules"
   },
   {
-   "id": "ab5a56ba86b7",
-   "sources": [
-    "geekhunter"
-   ],
-   "urls": {
-    "geekhunter": "https://www.geekhunter.com/pt/ntt-data/jobs/analista-qa-funcional-1"
-   },
-   "url": "https://www.geekhunter.com/pt/ntt-data/jobs/analista-qa-funcional-1",
-   "title": "Analista QA Funcional",
-   "company": "NTT DATA",
-   "posted_at": "2026-08-26",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "BR",
-   "workplace": "remote",
-   "contract": "clt",
-   "level": "unknown",
-   "area": "qa",
-   "techs": [],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
-   "classified_by": "rules"
-  },
-  {
    "id": "a30ef944c120",
    "sources": [
     "ashby"
@@ -38549,43 +40911,6 @@
    "classified_by": "rules"
   },
   {
-   "id": "b8b4e58db76d",
-   "sources": [
-    "geekhunter"
-   ],
-   "urls": {
-    "geekhunter": "https://www.geekhunter.com/pt/artium-solucoes/jobs/desenvolvedor-front-end-flutter--dart--senior---remoto-1"
-   },
-   "url": "https://www.geekhunter.com/pt/artium-solucoes/jobs/desenvolvedor-front-end-flutter--dart--senior---remoto-1",
-   "title": "Desenvolvedor Front End Flutter (Dart) Sênior - Remoto",
-   "company": "Artium Soluções",
-   "posted_at": "2026-08-24",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "BR",
-   "workplace": "remote",
-   "contract": "pj",
-   "level": "senior",
-   "area": "frontend",
-   "techs": [
-    "Dart",
-    "Flutter",
-    "GraphQL",
-    "Next.js",
-    "React",
-    "Tailwind",
-    "TypeScript"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
-   "classified_by": "rules"
-  },
-  {
    "id": "6cf825de1c50",
    "sources": [
     "greenhouse"
@@ -38624,39 +40949,6 @@
    "salary_period": null,
    "english": "yes",
    "origin": "foreign",
-   "classified_by": "rules"
-  },
-  {
-   "id": "3f8388ce44d1",
-   "sources": [
-    "geekhunter"
-   ],
-   "urls": {
-    "geekhunter": "https://www.geekhunter.com/pt/ntt-data/jobs/administrador-de-banco-de-dados--dba--2"
-   },
-   "url": "https://www.geekhunter.com/pt/ntt-data/jobs/administrador-de-banco-de-dados--dba--2",
-   "title": "Administrador de Banco de Dados (DBA)",
-   "company": "NTT DATA",
-   "posted_at": "2026-08-24",
-   "first_seen": "2026-11-29",
-   "city": "Osasco, SP",
-   "state": "SP",
-   "country": "BR",
-   "workplace": "hybrid",
-   "contract": "clt",
-   "level": "unknown",
-   "area": "data",
-   "techs": [
-    "Oracle",
-    "PostgreSQL",
-    "SQL Server"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
    "classified_by": "rules"
   },
   {
@@ -39579,39 +41871,6 @@
     "RabbitMQ",
     "SQL",
     "Vue.js"
-   ],
-   "salary_min": null,
-   "salary_max": null,
-   "salary_currency": null,
-   "salary_period": null,
-   "english": "unknown",
-   "origin": "unknown",
-   "classified_by": "rules"
-  },
-  {
-   "id": "703a4a6ba5b8",
-   "sources": [
-    "geekhunter"
-   ],
-   "urls": {
-    "geekhunter": "https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-python-glue-senior-1"
-   },
-   "url": "https://www.geekhunter.com/pt/ntt-data/jobs/desenvolvedor-python-glue-senior-1",
-   "title": "Desenvolvedor Python Java",
-   "company": "NTT DATA",
-   "posted_at": "2026-08-06",
-   "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "BR",
-   "workplace": "remote",
-   "contract": "clt",
-   "level": "unknown",
-   "area": "backend",
-   "techs": [
-    "AWS",
-    "Java",
-    "Python"
    ],
    "salary_min": null,
    "salary_max": null,
@@ -47469,10 +49728,12 @@
    "id": "2fd22c1596ee",
    "sources": [
     "greenhouse",
+    "vagas123",
     "himalayas"
    ],
    "urls": {
     "greenhouse": "https://job-boards.greenhouse.io/sezzle/jobs/8001111003",
+    "vagas123": "https://www.123vagas.com.br/vaga/junior-software-engineer-contabilidade-brasilia-df-124685",
     "himalayas": "https://himalayas.app/companies/sezzle/jobs/junior-software-engineer-with-accounting-experience-brazil?utm_source=api"
    },
    "url": "https://job-boards.greenhouse.io/sezzle/jobs/8001111003",
@@ -47480,17 +49741,17 @@
    "company": "Sezzle",
    "posted_at": "2025-07-31",
    "first_seen": "2026-11-29",
-   "city": "",
-   "state": "",
-   "country": "",
+   "city": "Brasília",
+   "state": "DF",
+   "country": "BR",
    "workplace": "remote",
-   "contract": "unknown",
+   "contract": "clt",
    "level": "junior",
    "area": "unknown",
    "techs": [],
-   "salary_min": 1500.0,
-   "salary_max": 4000.0,
-   "salary_currency": "USD",
+   "salary_min": 7500.0,
+   "salary_max": null,
+   "salary_currency": "BRL",
    "salary_period": "month",
    "english": "yes",
    "origin": "foreign",

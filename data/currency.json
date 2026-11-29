@@ -5,13 +5,13 @@
   "source": "Banco Central do Brasil, PTAX (cotação de venda)",
   "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/aplicacao"
  },
- "total_jobs": 1469,
- "with_salary": 151,
+ "total_jobs": 1541,
+ "with_salary": 161,
  "groups": [
   {
    "currency": "BRL",
-   "jobs": 81,
-   "median_monthly": 9100.0,
+   "jobs": 91,
+   "median_monthly": 9000.0,
    "top_techs": [
     [
      "SQL",
@@ -19,11 +19,11 @@
     ],
     [
      "AWS",
-     23
+     24
     ],
     [
      "Python",
-     19
+     20
     ],
     [
      "Azure",
@@ -38,6 +38,10 @@
      16
     ],
     [
+     "TypeScript",
+     14
+    ],
+    [
      "Angular",
      14
     ],
@@ -46,39 +50,35 @@
      14
     ],
     [
-     "TypeScript",
-     13
-    ],
-    [
      "React",
-     12
+     13
     ]
    ],
    "english_required_pct": 19.8,
-   "p25_monthly": 7500.0,
+   "p25_monthly": 6450.0,
    "p75_monthly": 12000.0,
    "levels": {
-    "unknown": 29,
-    "senior": 20,
-    "mid": 17,
-    "lead": 8,
-    "junior": 6,
-    "intern": 1
+    "unknown": 30,
+    "senior": 23,
+    "mid": 18,
+    "lead": 9,
+    "junior": 8,
+    "intern": 3
    },
-   "median_monthly_brl": 9100.0
+   "median_monthly_brl": 9000.0
   },
   {
    "currency": "USD",
    "jobs": 69,
-   "median_monthly": 10080.0,
+   "median_monthly": 10500.0,
    "top_techs": [
     [
      "Python",
-     33
+     34
     ],
     [
      "TypeScript",
-     21
+     22
     ],
     [
      "React",
@@ -93,6 +93,10 @@
      14
     ],
     [
+     "JavaScript",
+     12
+    ],
+    [
      "Kubernetes",
      11
     ],
@@ -101,29 +105,25 @@
      11
     ],
     [
-     "JavaScript",
-     11
+     "Java",
+     10
     ],
     [
      "Docker",
      9
-    ],
-    [
-     "Java",
-     9
     ]
    ],
    "english_required_pct": 95.7,
-   "p25_monthly": 4200.0,
+   "p25_monthly": 4583.33,
    "p75_monthly": 15120.0,
    "levels": {
     "senior": 29,
-    "mid": 25,
+    "mid": 26,
     "lead": 9,
-    "junior": 3,
-    "unknown": 3
+    "unknown": 3,
+    "junior": 2
    },
-   "median_monthly_brl": 55873.44
+   "median_monthly_brl": 58201.5
   }
  ]
 }
