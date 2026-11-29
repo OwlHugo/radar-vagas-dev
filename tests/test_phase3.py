@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 import httpx
+import pytest
 
 from radar.analysis.companies import build_companies, streaks
 from radar.analysis.currency import (
@@ -18,6 +19,7 @@ from radar.analysis.currency import (
     parse_ptax,
 )
 from radar.analysis.export import write_export
+from radar.analysis.monthly import monthly_report, weeks_of_month, write_month
 from radar.analysis.trends import build_trends, load_history, movers, weekly_trend_by_tech
 from radar.models import Job, Tri
 
@@ -196,3 +198,41 @@ def test_export_has_no_posting_text_and_reads_back(tmp_path: Path) -> None:
     assert {"week": "2026-48", "dimension": "tech", "value": "Go", "count": 1} in weekly
     manifest = json.loads((tmp_path / "export" / "manifest.json").read_text())
     assert manifest["files"][0]["rows"] == 1
+
+
+# ---------------------------------------------------------------- monthly report
+def test_weeks_of_month() -> None:
+    assert weeks_of_month(2026, 11) == ["2026-45", "2026-46", "2026-47", "2026-48"]
+
+
+def test_monthly_report(tmp_path: Path) -> None:
+    write_week(tmp_path, "2026-47", {"Python": 10}, total=40)
+    write_week(tmp_path, "2026-48", {"Python": 12}, total=42)
+    text = monthly_report(tmp_path, 2026, 11)
+    assert text.startswith("# ")
+    assert "Python" in text
+    with pytest.raises(FileNotFoundError):
+        monthly_report(tmp_path, 2025, 1)
+
+
+def test_weeks_of_month_across_the_year() -> None:
+    assert weeks_of_month(2026, 1) == ["2026-01", "2026-02", "2026-03", "2026-04", "2026-05"]
+    assert weeks_of_month(2027, 1)[0] == "2027-01"  # 1 Jan 2027 is a Friday: still 2026-53
+
+
+def test_first_week_report_and_png(tmp_path: Path) -> None:
+    hist = tmp_path / "data" / "history"
+    write_week(
+        hist, "2026-48", {"Python": 30, "Go": 10, "SQL": 5}, total=100, generated="2026-11-29",
+        by_workplace={"remote": 60, "onsite": 20, "unknown": 20},
+        by_contract={"clt": 10, "pj": 5, "unknown": 85}, with_salary=12,
+    )  # fmt: skip
+    md, png = write_month(tmp_path, 2026, 11)
+    text = md.read_text(encoding="utf-8")
+    assert "Primeira semana" in text and "29/11/2026" in text
+    assert "## Achados" in text and "## Método" in text and "## Limitações" in text
+    assert "75% das vagas com modelo conhecido são remotas" in text
+    from PIL import Image
+
+    with Image.open(png) as im:
+        assert im.size == (1080, 1350)

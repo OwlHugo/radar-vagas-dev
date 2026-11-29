@@ -2,15 +2,10 @@
 
 A etapa 1 deixa a coleta, a normalização, as duplicatas e a página prontas. A análise fica para
 você escrever, em `radar/analysis/`. Cada função já tem o nome, os tipos e a docstring, e levanta
-`NotImplementedError`. Os testes em `tests/test_analysis.py` estão marcados `xfail` e dizem o que
-cada uma deve devolver: quando você terminar uma função, o teste dela passa a dar `XPASS`;
-aí tire o `xfail` daquele teste.
-
-Rodar só esses testes:
-
-```bash
-uv run pytest tests/test_analysis.py -v
-```
+`NotImplementedError`. Na fase 3 as três foram implementadas; os testes (antes `xfail` em
+`tests/test_analysis.py`) estão copiados abaixo, em cada exercício, e rodam de verdade em
+`tests/test_phase3.py`. Para treinar: apague o corpo da função numa branch sua, reescreva e
+rode `uv run pytest tests/test_phase3.py -v`.
 
 Os dados de entrada:
 
@@ -82,6 +77,27 @@ Os dados de entrada:
 - Cuidado: só uma parte das vagas informa salário; diga quantas são em cada resultado.
 
 ## 3. Relatório do mês (`radar/analysis/monthly.py`)
+
+> **Já implementado na fase 3** (`uv run radar report --month 2026-11` gera
+> `reports/2026-11.md` e a imagem `reports/2026-11.png`). Reescreva do zero sem olhar a
+> implementação e compare com `radar/analysis/monthly.py`. Os testes que eram `xfail`:
+>
+> ```python
+> def test_weeks_of_month() -> None:
+>     assert weeks_of_month(2026, 11) == ["2026-45", "2026-46", "2026-47", "2026-48"]
+>
+> def test_monthly_report(tmp_path: Path) -> None:
+>     write_week(tmp_path, "2026-47", {"Python": 10}, total=40)
+>     write_week(tmp_path, "2026-48", {"Python": 12}, total=42)
+>     text = monthly_report(tmp_path, 2026, 11)
+>     assert text.startswith("# ")
+>     assert "Python" in text
+>     with pytest.raises(FileNotFoundError):
+>         monthly_report(tmp_path, 2025, 1)
+> ```
+>
+> Eles continuam (sem `xfail`) em `tests/test_phase3.py`. Com isso não sobra nenhum `xfail`
+> de análise: `tests/test_analysis.py` saiu e os exercícios ficam só aqui.
 
 - `weeks_of_month(ano, mês)` → semanas ISO cuja quinta-feira cai no mês.
 - `monthly_report(history_dir, ano, mês)` → texto em Markdown com: total por semana, top 10

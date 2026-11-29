@@ -77,6 +77,18 @@ python -m http.server -d site 8000   # open http://localhost:8000
 the last collect (`.cache/raw-latest.jsonl.gz`, kept out of git), and writes `eval/report.md`
 and `data/eval.json`. `--no-ai` measures the rules only; `--raw FILE` uses another dump.
 
+`uv run radar analyze` rewrites the derived files from `data/` (also done at the end of every
+collect): `data/trends.json` (week over week per technology, movers by share from the second
+week on), `data/currency.json` (BRL x USD jobs, USD converted with the latest PTAX selling rate
+of the Central Bank, saved with its date in `data/fx.json`; `RADAR_FX=off` skips the call),
+`data/companies.json` (open jobs and weeks in a row with an open job) and the open data in
+`data/export/` (CSV + Parquet of the public cut and of the weekly counts; license in
+`docs/dados-abertos.md`).
+
+`uv run radar report --month 2026-11` writes `reports/2026-11.md` (numbers, findings, method,
+limitations, in Portuguese) and `reports/2026-11.png` (1080x1350, project colors, Inter font
+under the SIL OFL in `radar/assets/`). Nothing is posted anywhere.
+
 `uv run radar collect --only himalayas remoteok` runs a subset (handy while developing; it
 rewrites `data/jobs-latest.json` with that subset only).
 

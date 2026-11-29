@@ -32,6 +32,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     p_eval.add_argument("--no-ai", action="store_true", help="measure the rules only")
     sub.add_parser("analyze", help="rewrite trends, currency, companies and open data from data/")
+    p_report = sub.add_parser("report", help="monthly report: reports/YYYY-MM.md and .png")
+    p_report.add_argument("--month", required=True, metavar="YYYY-MM")
     sub.add_parser("ai-check", help="one real call per configured AI provider")
     args = parser.parse_args(argv)
 
@@ -51,6 +53,13 @@ def main(argv: list[str] | None = None) -> int:
         from radar.analysis.publish import publish
 
         for path in publish(args.root / "data", datetime.now(UTC).date()):
+            print(f"wrote {path}")
+        return 0
+    if args.command == "report":
+        from radar.analysis.monthly import write_month
+
+        year, month = (int(x) for x in args.month.split("-"))
+        for path in write_month(args.root, year, month):
             print(f"wrote {path}")
         return 0
     if args.command == "ai-check":
