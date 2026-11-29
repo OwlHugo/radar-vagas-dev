@@ -300,8 +300,8 @@ def test_eval_columns_share_the_same_jobs_and_ignore_radar_ai_fields(
         raw("lever", "Dev Backend", "Acme", description="Contrato CLT. Remoto. Python."),
         raw("lever", "Dev Frontend", "Beta", description="Contrato CLT. Remoto. React."),
     ]
-    gold = []
-    items = {}
+    gold: list[dict[str, Any]] = []
+    items: dict[str, Any] = {}
     for r in raws:
         gid = job_key(r.company, r.title)
         gold.append(
