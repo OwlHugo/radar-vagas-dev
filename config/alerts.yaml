@@ -1,0 +1,25 @@
+# Job alerts. Each profile keeps ONE GitHub issue "Vagas novas: <name>" up to date after the
+# weekly collect (GitHub e-mails the repo owner on every update) and an RSS feed at
+# site/feeds/<slug>.xml. While the repo is private the issue is private; once the repo is
+# public, the issue (and the feed) are public too.
+profiles:
+  - slug: pre-vendas-tecnico
+    name: pré-vendas técnico / solutions & AI engineer
+    # case-insensitive regexes on the job title; a job matches when any of them matches
+    titles:
+      - pr[eé][- ]?vendas?
+      - presales|pre[- ]sales
+      - solutions? (engineer|architect|consultant)
+      - engenheir[oa] de solu[cç][oõ]es
+      - sales engineer
+      - engenheir[oa] de vendas
+      - implanta[cç][aã]o|implementa[cç][aã]o
+      - implementation (engineer|consultant|specialist|manager)
+      - onboarding engineer
+      - forward[- ]deployed
+      - \bfde\b
+      - (applied|aplicada) (ai|ia)|ai (applied|solutions) engineer
+      - engenheir[oa] de (ia|intelig[eê]ncia artificial)
+      - ai engineer|llm engineer|genai engineer
+      - customer engineer|technical account manager|solutions consultant
+    workplace: [remote]

@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write # job alerts: one issue per profile in config/alerts.yaml
   models: read # GitHub Models for the AI layer (retired by GitHub on 2026-07-30; checked each run)
 
 concurrency:
@@ -49,6 +50,11 @@ jobs:
         run: uv run radar eval | tee eval-summary.txt
       - name: Build site
         run: uv run radar build-site
+      - name: Job alerts (one issue per profile)
+        continue-on-error: true # an alert failure never costs the weekly data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: uv run radar alerts | tee alerts.txt
       - name: Run report
         run: |
           {
@@ -59,6 +65,10 @@ jobs:
             echo '## AI provider check'
             echo '```'
             cat ai-check.txt
+            echo '```'
+            echo '## Alerts'
+            echo '```'
+            cat alerts.txt 2>/dev/null || echo "alerts did not run"
             echo '```'
             echo '## Eval'
             echo '```'

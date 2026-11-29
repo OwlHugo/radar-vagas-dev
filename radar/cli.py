@@ -35,6 +35,15 @@ def main(argv: list[str] | None = None) -> int:
     p_report = sub.add_parser("report", help="monthly report: reports/YYYY-MM.md and .png")
     p_report.add_argument("--month", required=True, metavar="YYYY-MM")
     sub.add_parser("ai-check", help="one real call per configured AI provider")
+    sub.add_parser("alerts", help="update one GitHub issue per profile in config/alerts.yaml")
+    p_leads = sub.add_parser(
+        "leads", help="companies with continuous demand (Markdown, keep it out of the repo)"
+    )
+    p_leads.add_argument("--out", type=Path, required=True, help="Markdown file to write")
+    p_leads.add_argument("--min-jobs", type=int, default=3)
+    p_leads.add_argument("--min-weeks", type=int, default=2)
+    p_leads.add_argument("--hold-state", default="", help="UF listed first, flagged")
+    p_leads.add_argument("--hold-note", default="check before contact")
     args = parser.parse_args(argv)
 
     logging.basicConfig(
@@ -61,6 +70,38 @@ def main(argv: list[str] | None = None) -> int:
         year, month = (int(x) for x in args.month.split("-"))
         for path in write_month(args.root, year, month):
             print(f"wrote {path}")
+        return 0
+    if args.command == "alerts":
+        import os
+        from datetime import UTC, datetime
+
+        from radar.alerts import run_alerts
+        from radar.analysis.publish import load_jobs
+
+        lines = run_alerts(
+            args.root,
+            load_jobs(args.root / "data"),
+            datetime.now(UTC).date(),
+            os.environ.get("GITHUB_REPOSITORY"),
+            os.environ.get("GITHUB_TOKEN"),
+        )
+        print("\n".join(lines))
+        return 0
+    if args.command == "leads":
+        from datetime import UTC, datetime
+
+        from radar.analysis.leads import write_leads
+
+        n = write_leads(
+            args.root / "data",
+            args.out,
+            datetime.now(UTC).date(),
+            min_jobs=args.min_jobs,
+            min_weeks=args.min_weeks,
+            hold_state=args.hold_state,
+            hold_note=args.hold_note,
+        )
+        print(f"{n} companies written to {args.out}")
         return 0
     if args.command == "ai-check":
         lines = asyncio.run(check_providers())

@@ -66,6 +66,10 @@ def build_site(root: Path) -> Path:
     export = data_dir / "export"
     if export.is_dir():
         shutil.copytree(export, out / "data" / "export")
+    from radar.alerts import write_feeds
+    from radar.analysis.publish import load_jobs
+
+    write_feeds(root, load_jobs(data_dir), out / "feeds")
     last_run_path = data_dir / "last-run.json"
     last_run = json.loads(last_run_path.read_text("utf-8")) if last_run_path.exists() else None
     (out / "data" / "sources.json").write_text(
