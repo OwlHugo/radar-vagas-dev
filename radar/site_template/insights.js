@@ -42,7 +42,13 @@
     const sel = $("trend-tech");
     const names = Object.keys(t.series);
     sel.replaceChildren(...names.map((n) => el("option", { value: n, text: n })));
-    const draw = () => line($("trend-chart"), t.weeks, t.series[sel.value] || []);
+    const draw = () => {
+      const counts = t.series[sel.value] || [];
+      if (t.weeks.length < 2) {
+        $("trend-chart").replaceChildren(el("div", { class: "big" }, el("b", { text: nf(counts[0]) }),
+          ` vagas pedem ${sel.value} na semana ${t.weeks[0]} (${nf((counts[0] / t.totals[0]) * 100, 0)}% do total)`));
+      } else line($("trend-chart"), t.weeks, counts);
+    };
     sel.addEventListener("change", draw);
     draw();
     const mv = $("trend-movers");
@@ -64,14 +70,14 @@
     if (!c || !c.groups) return;
     const g = Object.fromEntries(c.groups.map((x) => [x.currency, x]));
     const B = g.BRL || {}, U = g.USD || {};
-    const money = (v, cur) => (v == null ? "—" : (cur === "BRL" ? "R$ " : "US$ ") + nf(v));
-    const techs = (x) => (x.top_techs || []).slice(0, 5).map(([t, n]) => `${t} (${n})`).join(", ") || "—";
+    const money = (v, cur) => (v == null ? "—" : (cur === "BRL" ? "R$\u00a0" : "US$\u00a0") + nf(v));
+    const techs = (x) => (x.top_techs || []).slice(0, 3).map(([t, n]) => `${t} (${n})`).join(", ") || "—";
     const lv = (x) => Object.entries(x.levels || {}).filter(([k]) => k !== "unknown").slice(0, 3).map(([k, n]) => `${k} ${n}`).join(", ") || "—";
     const rows = [
       ["vagas com salário", nf(B.jobs), nf(U.jobs)],
       ["mediana por mês", money(B.median_monthly, "BRL"), money(U.median_monthly, "USD")],
-      ["faixa do meio (25%–75%)", `${money(B.p25_monthly, "BRL")} – ${money(B.p75_monthly, "BRL")}`, `${money(U.p25_monthly, "USD")} – ${money(U.p75_monthly, "USD")}`],
-      ["mediana em R$ por mês", money(B.median_monthly_brl, "BRL"), money(U.median_monthly_brl, "BRL")],
+      ["faixa do meio (25%–75%)", `${money(B.p25_monthly, "BRL")} a ${money(B.p75_monthly, "BRL")}`, `${money(U.p25_monthly, "USD")} a ${money(U.p75_monthly, "USD")}`],
+      ["mediana convertida em R$", "—", money(U.median_monthly_brl, "BRL")],
       ["pedem inglês", B.english_required_pct == null ? "—" : nf(B.english_required_pct, 0) + "%", U.english_required_pct == null ? "—" : nf(U.english_required_pct, 0) + "%"],
       ["níveis mais comuns", lv(B), lv(U)],
       ["tecnologias mais pedidas", techs(B), techs(U)],
@@ -83,7 +89,7 @@
     $("fx-note").textContent = (fx
       ? `Câmbio usado: US$ 1 = R$ ${nf(fx.rate, 4)} (PTAX venda do Banco Central, ${isoDate(fx.date)}). `
       : "Sem câmbio do Banco Central nesta rodada: a linha em R$ das vagas em dólar fica vazia. ") +
-      `Só ${nf(c.with_salary)} das ${nf(c.total_jobs)} vagas informam salário; o ponto médio de mínimo e máximo, por mês (ano ÷ 12, hora × 168).`;
+      `Só ${nf(c.with_salary)} das ${nf(c.total_jobs)} vagas informam salário (${nf(c.with_salary - (B.jobs || 0) - (U.jobs || 0))} em outra moeda); o ponto médio de mínimo e máximo, por mês (ano ÷ 12, hora × 168).`;
     $("fx").hidden = false;
   }
 
@@ -92,7 +98,11 @@
     if (!c || !c.by_open || !c.by_open.length) return;
     const li = (name, extra) => el("li", {}, el("span", { class: "co-name", text: name }), el("span", { class: "co-v", text: extra }));
     $("co-open").replaceChildren(...c.by_open.slice(0, 10).map((r) => li(r.company, `${r.jobs} vagas`)));
-    $("co-streak").replaceChildren(...c.by_streak.slice(0, 10).map((r) => li(r.company, `${r.weeks} sem. · ${r.jobs_now} agora`)));
+    if (c.weeks_known < 2) {
+      $("co-streak").replaceChildren(el("li", { class: "notice", text: `Precisa de duas semanas ou mais: o histórico tem ${c.weeks_known}.` }));
+    } else {
+      $("co-streak").replaceChildren(...c.by_streak.slice(0, 10).map((r) => li(r.company, `${r.weeks} sem. · ${r.jobs_now} agora`)));
+    }
     $("co-note").textContent = `Vagas abertas na última coleta (${c.week}), depois de juntar duplicatas. Semanas seguidas: quantas coletas semanais, até a última, tiveram pelo menos uma vaga da empresa — o histórico tem ${c.weeks_known} semana(s), então hoje o máximo é ${c.weeks_known}.`;
     $("companies").hidden = false;
   }
