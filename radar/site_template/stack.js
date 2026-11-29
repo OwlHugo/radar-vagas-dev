@@ -99,7 +99,7 @@ if (typeof document !== "undefined") {
       if (!picked.size) { out.textContent = "Marque as tecnologias que você sabe."; return; }
       const r = stackValue(JOBS, profile());
       const lines = [
-        `<p><strong>${r.matches}</strong> de ${JOBS.length} vagas casam com o seu perfil.</p>`,
+        `<p><strong>${r.matches}</strong> de ${JOBS.length.toLocaleString("pt-BR")} vagas casam com o seu perfil.</p>`,
         `<p>Salário das que informam: R$ ${nf(r.brl.p25)}–${nf(r.brl.p75)}/mês (mediana R$ ${nf(r.brl.median)}, ${r.brl.n} vagas)` +
           ` · US$ ${nf(r.usd.p25)}–${nf(r.usd.p75)}/ano (mediana US$ ${nf(r.usd.median)}, ${r.usd.n} vagas)</p>`,
       ];
