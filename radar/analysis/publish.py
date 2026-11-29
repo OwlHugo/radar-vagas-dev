@@ -6,8 +6,9 @@ import json
 from datetime import date
 from pathlib import Path
 
+from radar.analysis.companies import build_companies
 from radar.analysis.currency import build_currency, fx_rate
-from radar.analysis.trends import build_trends
+from radar.analysis.trends import build_trends, load_weeks
 from radar.models import Job
 
 
@@ -30,4 +31,7 @@ def publish(data_dir: Path, today: date, fetch_fx: bool = True) -> list[Path]:
     currency = data_dir / "currency.json"
     write_json(currency, build_currency(jobs, fx_rate(data_dir, today, fetch=fetch_fx)))
     written.append(currency)
+    companies = data_dir / "companies.json"
+    write_json(companies, build_companies(jobs, load_weeks(data_dir / "history")))
+    written.append(companies)
     return written

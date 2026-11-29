@@ -9,6 +9,7 @@ from typing import Any
 
 import httpx
 
+from radar.analysis.companies import build_companies, streaks
 from radar.analysis.currency import (
     build_currency,
     compare_brl_usd,
@@ -143,3 +144,32 @@ def test_build_currency_converts_usd_with_the_dated_rate() -> None:
     assert brl["median_monthly_brl"] == 10000
     assert out["fx"]["date"] == "2026-11-27" and out["with_salary"] == 3
     assert build_currency(jobs, None)["groups"][1]["median_monthly_brl"] is None
+
+
+# ---------------------------------------------------------------- companies
+def test_streak_counts_consecutive_weeks_and_a_gap_breaks_it() -> None:
+    weeks: dict[str, dict[str, Any]] = {
+        "2026-44": {"by_company": {"Acme": 1, "Beta": 2}},
+        # 2026-45 missing: no collect that week
+        "2026-46": {"by_company": {"Acme": 3, "Beta": 1}},
+        "2026-47": {"by_company": {"Acme": 2}},
+        "2026-48": {"by_company": {"Acme": 5, "Beta": 4, "Gama": 1}},
+    }
+    assert streaks(weeks) == {"Acme": 3, "Beta": 1, "Gama": 1}
+    assert streaks({"2026-01": {"by_company": {"X": 1}}, "2025-52": {"by_company": {"X": 1}}}) == {
+        "X": 2
+    }  # across the year boundary
+
+
+def test_build_companies_ranks_by_open_jobs_then_streak() -> None:
+    jobs = [_job(i, "BRL", 1, "month", [], Tri.NO) for i in range(3)]
+    jobs[0].company = jobs[1].company = "Acme"
+    jobs[2].company = "Beta"
+    weeks: dict[str, dict[str, Any]] = {
+        "2026-47": {"by_company": {"Beta": 1}},
+        "2026-48": {"by_company": {"Acme": 2, "Beta": 1}},
+    }
+    out = build_companies(jobs, weeks)
+    assert [(r["company"], r["jobs"]) for r in out["by_open"]] == [("Acme", 2), ("Beta", 1)]
+    assert out["by_streak"][0] == {"company": "Beta", "weeks": 2, "jobs_now": 1}
+    assert out["weeks_known"] == 2 and out["week"] == "2026-48"
