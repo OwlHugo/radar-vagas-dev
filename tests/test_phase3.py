@@ -227,7 +227,13 @@ def test_first_week_report_and_png(tmp_path: Path) -> None:
         by_workplace={"remote": 60, "onsite": 20, "unknown": 20},
         by_contract={"clt": 10, "pj": 5, "unknown": 85}, with_salary=12,
     )  # fmt: skip
+    (tmp_path / "data" / "last-run.json").write_text(
+        json.dumps(
+            {"sources": [{"source": "vagas123", "ok": False}, {"source": "lever", "ok": True}]}
+        )
+    )
     md, png = write_month(tmp_path, 2026, 11)
+    assert "falhou: vagas123" in md.read_text(encoding="utf-8")
     text = md.read_text(encoding="utf-8")
     assert "Primeira semana" in text and "29/11/2026" in text
     assert "## Achados" in text and "## Método" in text and "## Limitações" in text

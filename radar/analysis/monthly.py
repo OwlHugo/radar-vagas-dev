@@ -180,6 +180,16 @@ def limitations(m: dict[str, Any], extras: dict[str, Any]) -> list[str]:
             f"{acc['accuracy']['area'] * 100:.0f}%, modelo "
             f"{acc['accuracy']['workplace'] * 100:.0f}% (detalhes em eval/report.md)."
         )
+    failed = [
+        r["source"]
+        for r in (extras.get("run") or {}).get("sources", [])
+        if not r.get("ok") and not r.get("skipped_reason")
+    ]
+    if failed:
+        out.append(
+            f"- Na última coleta falhou: {', '.join(failed)} (fora do ar ou lenta); as vagas "
+            "dessa fonte não entraram nesta semana, então o total está abaixo do normal."
+        )
     out += [
         "- Não é o mercado todo: só as fontes coletadas, com peso maior para quem publica em "
         "ATS (empresas médias e grandes) e para vagas remotas internacionais.",
@@ -281,7 +291,7 @@ def findings(m: dict[str, Any], extras: dict[str, Any]) -> list[str]:
 def load_extras(data_dir: Path) -> dict[str, Any]:
     out: dict[str, Any] = {}
     for key, name in (("currency", "currency.json"), ("companies", "companies.json"),
-                      ("eval", "eval.json")):  # fmt: skip
+                      ("eval", "eval.json"), ("run", "last-run.json")):  # fmt: skip
         path = data_dir / name
         if path.exists():
             out[key] = json.loads(path.read_text("utf-8"))
