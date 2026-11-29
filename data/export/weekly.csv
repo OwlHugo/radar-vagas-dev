@@ -1,131 +1,130 @@
 week,dimension,value,count
-2026-48,total,all,2128
-2026-48,tech,Python,617
-2026-48,tech,AWS,535
-2026-48,tech,Java,436
-2026-48,tech,SQL,435
-2026-48,tech,TypeScript,348
-2026-48,tech,React,322
-2026-48,tech,Kubernetes,307
-2026-48,tech,PostgreSQL,299
-2026-48,tech,Azure,287
-2026-48,tech,JavaScript,265
-2026-48,tech,Docker,255
-2026-48,tech,LLM,217
-2026-48,tech,GCP,210
-2026-48,tech,.NET,204
-2026-48,tech,Node.js,204
-2026-48,tech,Go,196
-2026-48,tech,C#,168
-2026-48,tech,Spring,167
-2026-48,tech,Kafka,163
-2026-48,tech,Angular,161
-2026-48,tech,Terraform,159
-2026-48,tech,Linux,131
-2026-48,tech,MySQL,129
-2026-48,tech,SQL Server,121
-2026-48,tech,Spark,101
-2026-48,tech,MongoDB,101
-2026-48,tech,RabbitMQ,94
-2026-48,tech,Kotlin,90
-2026-48,tech,Redis,88
-2026-48,tech,Oracle,78
-2026-48,tech,Android,77
-2026-48,tech,Databricks,73
-2026-48,tech,React Native,66
-2026-48,tech,Vue.js,65
-2026-48,tech,iOS,62
-2026-48,tech,PHP,61
-2026-48,tech,Playwright,58
-2026-48,tech,C++,57
-2026-48,tech,GraphQL,56
-2026-48,tech,LangChain,53
-2026-48,tech,Next.js,48
-2026-48,tech,Elasticsearch,48
-2026-48,tech,Airflow,46
-2026-48,tech,Ruby,45
-2026-48,tech,Rust,43
-2026-48,tech,Selenium,42
-2026-48,tech,Snowflake,41
-2026-48,tech,NestJS,40
-2026-48,tech,Cypress,38
-2026-48,tech,Salesforce,37
-2026-48,tech,Power BI,36
-2026-48,tech,PyTorch,36
-2026-48,tech,FastAPI,34
-2026-48,tech,Flutter,34
-2026-48,tech,Swift,30
-2026-48,tech,Django,28
-2026-48,tech,dbt,27
-2026-48,tech,Scala,23
-2026-48,tech,Laravel,22
-2026-48,tech,Rails,22
-2026-48,tech,TensorFlow,21
-2026-48,tech,Pandas,16
-2026-48,tech,Flask,15
-2026-48,tech,Tailwind,15
+2026-48,total,all,1469
+2026-48,tech,Python,500
+2026-48,tech,AWS,452
+2026-48,tech,SQL,361
+2026-48,tech,Java,322
+2026-48,tech,TypeScript,280
+2026-48,tech,Kubernetes,265
+2026-48,tech,React,245
+2026-48,tech,PostgreSQL,244
+2026-48,tech,Azure,240
+2026-48,tech,Docker,207
+2026-48,tech,JavaScript,204
+2026-48,tech,GCP,186
+2026-48,tech,LLM,182
+2026-48,tech,Go,170
+2026-48,tech,Node.js,143
+2026-48,tech,Kafka,141
+2026-48,tech,Terraform,136
+2026-48,tech,.NET,136
+2026-48,tech,Spring,131
+2026-48,tech,C#,123
+2026-48,tech,Linux,116
+2026-48,tech,Angular,114
+2026-48,tech,MySQL,104
+2026-48,tech,SQL Server,94
+2026-48,tech,Spark,86
+2026-48,tech,MongoDB,80
+2026-48,tech,RabbitMQ,79
+2026-48,tech,Kotlin,77
+2026-48,tech,Redis,76
+2026-48,tech,Databricks,65
+2026-48,tech,Android,63
+2026-48,tech,Oracle,59
+2026-48,tech,React Native,56
+2026-48,tech,C++,53
+2026-48,tech,Vue.js,51
+2026-48,tech,iOS,50
+2026-48,tech,Playwright,49
+2026-48,tech,LangChain,49
+2026-48,tech,PHP,45
+2026-48,tech,GraphQL,45
+2026-48,tech,Rust,44
+2026-48,tech,Elasticsearch,44
+2026-48,tech,Airflow,40
+2026-48,tech,Snowflake,39
+2026-48,tech,Next.js,36
+2026-48,tech,Ruby,35
+2026-48,tech,Selenium,35
+2026-48,tech,PyTorch,35
+2026-48,tech,Salesforce,32
+2026-48,tech,Cypress,31
+2026-48,tech,Swift,29
+2026-48,tech,Power BI,27
+2026-48,tech,FastAPI,27
+2026-48,tech,NestJS,27
+2026-48,tech,dbt,26
+2026-48,tech,Django,24
+2026-48,tech,Scala,21
+2026-48,tech,TensorFlow,20
+2026-48,tech,Laravel,17
+2026-48,tech,Flutter,17
+2026-48,tech,Rails,16
+2026-48,tech,Flask,13
 2026-48,tech,Unity,12
+2026-48,tech,Tailwind,12
+2026-48,tech,Pandas,10
 2026-48,tech,Svelte,8
-2026-48,tech,Elixir,7
 2026-48,tech,COBOL,6
 2026-48,tech,Symfony,6
 2026-48,tech,Delphi,5
 2026-48,tech,Dart,5
 2026-48,tech,SAP ABAP,4
-2026-48,tech,Express,4
-2026-48,area,unknown,448
-2026-48,area,backend,425
-2026-48,area,fullstack,307
-2026-48,area,data,241
-2026-48,area,ai-ml,204
-2026-48,area,devops,180
-2026-48,area,qa,97
-2026-48,area,frontend,92
-2026-48,area,mobile,89
-2026-48,area,security,37
+2026-48,tech,Elixir,4
+2026-48,tech,Express,3
+2026-48,area,unknown,329
+2026-48,area,backend,260
+2026-48,area,fullstack,195
+2026-48,area,data,164
+2026-48,area,ai-ml,158
+2026-48,area,devops,129
+2026-48,area,qa,76
+2026-48,area,frontend,61
+2026-48,area,mobile,57
+2026-48,area,security,32
 2026-48,area,embedded,4
 2026-48,area,games,4
-2026-48,level,senior,958
-2026-48,level,unknown,455
-2026-48,level,mid,381
-2026-48,level,lead,259
-2026-48,level,junior,63
-2026-48,level,intern,12
-2026-48,workplace,remote,1195
-2026-48,workplace,unknown,435
-2026-48,workplace,onsite,279
-2026-48,workplace,hybrid,219
-2026-48,contract,unknown,1193
-2026-48,contract,clt,638
-2026-48,contract,pj,159
-2026-48,contract,contractor,126
-2026-48,contract,internship,12
-2026-48,origin,br,1104
-2026-48,origin,foreign,616
-2026-48,origin,unknown,408
-2026-48,english,unknown,1200
-2026-48,english,yes,920
-2026-48,english,no,8
-2026-48,salary_band,BRL/month 6000-10000,40
-2026-48,salary_band,BRL/month 10000-15000,24
+2026-48,level,senior,661
+2026-48,level,unknown,331
+2026-48,level,mid,247
+2026-48,level,lead,192
+2026-48,level,junior,35
+2026-48,level,intern,3
+2026-48,workplace,remote,929
+2026-48,workplace,unknown,315
+2026-48,workplace,hybrid,133
+2026-48,workplace,onsite,92
+2026-48,contract,unknown,956
+2026-48,contract,clt,276
+2026-48,contract,contractor,124
+2026-48,contract,pj,110
+2026-48,contract,internship,3
+2026-48,origin,foreign,620
+2026-48,origin,unknown,449
+2026-48,origin,br,400
+2026-48,english,yes,875
+2026-48,english,unknown,587
+2026-48,english,no,7
+2026-48,salary_band,BRL/month 6000-10000,34
+2026-48,salary_band,BRL/month 10000-15000,22
 2026-48,salary_band,USD/year 160000-200000,18
-2026-48,salary_band,BRL/month 0-3000,17
-2026-48,salary_band,USD/year 30000-60000,15
-2026-48,salary_band,BRL/month 3000-6000,14
+2026-48,salary_band,USD/year 30000-60000,16
 2026-48,salary_band,USD/year 60000-90000,12
+2026-48,salary_band,USD/year 120000-160000,9
+2026-48,salary_band,BRL/month 3000-6000,9
 2026-48,salary_band,USD/year 200000+,8
-2026-48,salary_band,USD/year 120000-160000,8
-2026-48,salary_band,BRL/month 15000-20000,7
+2026-48,salary_band,BRL/month 15000-20000,6
 2026-48,salary_band,BRL/month 20000-30000,4
-2026-48,salary_band,BRL/month 30000+,4
 2026-48,salary_band,USD/year 90000-120000,3
+2026-48,salary_band,BRL/month 0-3000,3
 2026-48,salary_band,USD/year 0-30000,3
-2026-48,currency,BRL,110
-2026-48,currency,USD,67
+2026-48,salary_band,BRL/month 30000+,3
+2026-48,currency,BRL,81
+2026-48,currency,USD,69
 2026-48,currency,MXN,1
-2026-48,source,vagas123,825
 2026-48,source,greenhouse,509
-2026-48,source,himalayas,419
+2026-48,source,himalayas,420
 2026-48,source,geekhunter,235
 2026-48,source,lever,103
 2026-48,source,ashby,87

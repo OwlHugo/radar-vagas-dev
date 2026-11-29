@@ -5,26 +5,26 @@
   {
    "name": "jobs.csv",
    "what": "vagas da última coleta (campos do modelo + link, sem texto)",
-   "rows": 2128,
-   "bytes": 567345
+   "rows": 1469,
+   "bytes": 395600
   },
   {
    "name": "jobs.parquet",
    "what": "as mesmas vagas, em Parquet",
-   "rows": 2128,
-   "bytes": 173656
+   "rows": 1469,
+   "bytes": 121783
   },
   {
    "name": "weekly.csv",
    "what": "contagens por semana (tecnologia, área, nível, modelo, contrato, ...)",
-   "rows": 137,
-   "bytes": 3777
+   "rows": 136,
+   "bytes": 3735
   },
   {
    "name": "weekly.parquet",
    "what": "as mesmas contagens, em Parquet",
-   "rows": 137,
-   "bytes": 3287
+   "rows": 136,
+   "bytes": 3260
   }
  ]
 }

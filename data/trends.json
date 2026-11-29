@@ -4,128 +4,128 @@
  ],
  "first_date": "2026-11-29",
  "totals": [
-  2128
+  1469
  ],
  "series": {
   "Python": [
-   617
+   500
   ],
   "AWS": [
-   535
-  ],
-  "Java": [
-   436
+   452
   ],
   "SQL": [
-   435
+   361
   ],
-  "TypeScript": [
-   348
-  ],
-  "React": [
+  "Java": [
    322
   ],
+  "TypeScript": [
+   280
+  ],
   "Kubernetes": [
-   307
-  ],
-  "PostgreSQL": [
-   299
-  ],
-  "Azure": [
-   287
-  ],
-  "JavaScript": [
    265
   ],
-  "Docker": [
-   255
+  "React": [
+   245
   ],
-  "LLM": [
-   217
+  "PostgreSQL": [
+   244
+  ],
+  "Azure": [
+   240
+  ],
+  "Docker": [
+   207
+  ],
+  "JavaScript": [
+   204
   ],
   "GCP": [
-   210
+   186
   ],
-  ".NET": [
-   204
-  ],
-  "Node.js": [
-   204
+  "LLM": [
+   182
   ],
   "Go": [
-   196
+   170
   ],
-  "C#": [
-   168
-  ],
-  "Spring": [
-   167
+  "Node.js": [
+   143
   ],
   "Kafka": [
-   163
+   141
   ],
-  "Angular": [
-   161
+  ".NET": [
+   136
   ],
   "Terraform": [
-   159
+   136
   ],
-  "Linux": [
+  "Spring": [
    131
   ],
+  "C#": [
+   123
+  ],
+  "Linux": [
+   116
+  ],
+  "Angular": [
+   114
+  ],
   "MySQL": [
-   129
+   104
   ],
   "SQL Server": [
-   121
-  ],
-  "MongoDB": [
-   101
-  ],
-  "Spark": [
-   101
-  ],
-  "RabbitMQ": [
    94
   ],
+  "Spark": [
+   86
+  ],
+  "MongoDB": [
+   80
+  ],
+  "RabbitMQ": [
+   79
+  ],
   "Kotlin": [
-   90
-  ],
-  "Redis": [
-   88
-  ],
-  "Oracle": [
-   78
-  ],
-  "Android": [
    77
   ],
+  "Redis": [
+   76
+  ],
   "Databricks": [
-   73
-  ],
-  "React Native": [
-   66
-  ],
-  "Vue.js": [
    65
   ],
-  "iOS": [
-   62
+  "Android": [
+   63
   ],
-  "PHP": [
-   61
+  "Oracle": [
+   59
   ],
-  "Playwright": [
-   58
-  ],
-  "C++": [
-   57
-  ],
-  "GraphQL": [
+  "React Native": [
    56
   ],
-  "LangChain": [
+  "C++": [
    53
+  ],
+  "Vue.js": [
+   51
+  ],
+  "iOS": [
+   50
+  ],
+  "LangChain": [
+   49
+  ],
+  "Playwright": [
+   49
+  ],
+  "GraphQL": [
+   45
+  ],
+  "PHP": [
+   45
   ]
  },
  "movers": null
