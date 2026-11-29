@@ -1,0 +1,23 @@
+# Which collectors run. `enabled: false` sources are reported as skipped with the reason.
+# Decisions and their reasons are documented in docs/sources.md.
+sources:
+  gupy:
+    enabled: false
+    reason: "terms of use forbid aggregating/duplicating the platform (see docs/sources.md)"
+  remotar:
+    enabled: false
+    reason: "terms of use expressly forbid robot/crawler copies (see docs/sources.md)"
+  recrutei: { enabled: true }
+  vagas123: { enabled: true }
+  inhire: { enabled: true }
+  greenhouse: { enabled: true }
+  lever: { enabled: true }
+  ashby: { enabled: true }
+  himalayas: { enabled: true }
+  remoteok: { enabled: true }
+  remotive: { enabled: true }
+  hackernews: { enabled: true }
+  github: { enabled: true }
+  programathor: { enabled: true }
+  adzuna: { enabled: true }   # also needs ADZUNA_APP_ID / ADZUNA_APP_KEY
+  jooble: { enabled: true }   # also needs JOOBLE_KEY

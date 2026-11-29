@@ -1,0 +1,30 @@
+{
+ "_note": "Synthetic fixture shaped after the documented Jooble REST API response (jooble.org/api/about). Not recorded: the API needs a key.",
+ "totalCount": 2,
+ "jobs": [
+  {
+   "id": 7123456789012345,
+   "title": "Desenvolvedor Front-end React Sênior - Remoto",
+   "location": "Brasil",
+   "snippet": "Atuação 100% remota, contrato PJ, React, TypeScript e Next.js...",
+   "salary": "R$ 12.000 - R$ 15.000",
+   "source": "exemplo.com.br",
+   "type": "PJ",
+   "link": "https://br.jooble.org/desc/7123456789012345",
+   "company": "Empresa Exemplo",
+   "updated": "2026-11-25T00:00:00.0000000"
+  },
+  {
+   "id": 7123456789012346,
+   "title": "Analista Financeiro",
+   "location": "Recife, PE",
+   "snippet": "Vaga de finanças.",
+   "salary": "",
+   "source": "exemplo.com.br",
+   "type": "CLT",
+   "link": "https://br.jooble.org/desc/7123456789012346",
+   "company": "Outra Empresa",
+   "updated": "2026-11-24T00:00:00.0000000"
+  }
+ ]
+}

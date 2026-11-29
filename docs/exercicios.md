@@ -1,0 +1,54 @@
+# Exercícios de análise (para o Hugo escrever)
+
+A etapa 1 deixa a coleta, a normalização, as duplicatas e a página prontas. A análise fica para
+você escrever, em `radar/analysis/`. Cada função já tem o nome, os tipos e a docstring, e levanta
+`NotImplementedError`. Os testes em `tests/test_analysis.py` estão marcados `xfail` e dizem o que
+cada uma deve devolver: quando você terminar uma função, o teste dela passa a dar `XPASS`;
+aí tire o `xfail` daquele teste.
+
+Rodar só esses testes:
+
+```bash
+uv run pytest tests/test_analysis.py -v
+```
+
+Os dados de entrada:
+
+- `data/history/AAAA-WW.json`: uma por semana (semana ISO), com contagens prontas:
+  `total`, `by_tech`, `by_workplace`, `by_contract`, `by_level`, `by_area`, `by_source`,
+  `by_salary_band`, `with_salary`.
+- `data/jobs-latest.json`: as vagas da última rodada (modelo `Job` em `radar/models.py`).
+- `data/radar.db` (SQLite local, fora do git): todas as rodadas que você rodou na sua máquina,
+  tabela `job_snapshot (run_at, id, sources, title, company, data)`.
+
+## 1. Tendência semana a semana por tecnologia (`radar/analysis/trends.py`)
+
+- `load_history(history_dir)` → `{semana: {tecnologia: contagem}}`.
+- `weekly_trend_by_tech(history_dir, top=15)` → as `top` tecnologias da semana mais recente, com
+  a série de contagens por semana e a variação da última semana sobre a anterior, em %.
+- Pense: o que fazer com uma semana que falta? E com uma fonte que caiu numa semana (o total
+  cai e parece que a tecnologia caiu)? Uma ideia é olhar a **participação** (contagem / total da
+  semana) além da contagem.
+
+## 2. Brasil × vaga em dólar (`radar/analysis/currency.py`)
+
+- `monthly_midpoint(job)` → ponto médio do salário por mês (ano ÷ 12, hora × 168).
+- `compare_brl_usd(jobs)` → para BRL e para USD: quantas vagas informam salário, mediana mensal,
+  top 10 tecnologias e % que pede inglês.
+- Sem converter moeda aqui. Se quiser converter depois, use uma cotação com data e diga qual.
+- Cuidado: só uma parte das vagas informa salário; diga quantas são em cada resultado.
+
+## 3. Relatório do mês (`radar/analysis/monthly.py`)
+
+- `weeks_of_month(ano, mês)` → semanas ISO cuja quinta-feira cai no mês.
+- `monthly_report(history_dir, ano, mês)` → texto em Markdown com: total por semana, top 10
+  tecnologias do mês e a variação sobre o mês anterior, remoto × híbrido × presencial,
+  CLT × PJ × contractor, e quantas vagas informaram salário.
+- Ideia de uso: um comando `uv run radar report 2026-11` que imprime esse Markdown (e, depois,
+  vira post no LinkedIn com os números da semana).
+
+## Regras que valem para os três
+
+- Na dúvida, "desconhecido": não esconda as vagas com campo `unknown`, mostre quantas são.
+- Diga sempre o tamanho da amostra junto da porcentagem.
+- Nada de texto de vaga na saída: só contagens e campos do modelo.

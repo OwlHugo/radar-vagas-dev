@@ -1,0 +1,29 @@
+{
+ "_note": "Synthetic fixture shaped after the documented Adzuna search response (developer.adzuna.com/docs/search). Not recorded: the API needs a key.",
+ "count": 2,
+ "mean": 7500.0,
+ "results": [
+  {
+   "id": "4790000001",
+   "title": "Desenvolvedor <strong>Python</strong> Pleno",
+   "description": "Vaga CLT para desenvolvedor Python com Django e PostgreSQL. Modelo híbrido em São Paulo...",
+   "created": "2026-11-20T10:00:00Z",
+   "redirect_url": "https://www.adzuna.com.br/land/ad/4790000001",
+   "company": {"display_name": "Empresa Exemplo"},
+   "location": {"display_name": "São Paulo, SP", "area": ["Brasil", "São Paulo", "São Paulo"]},
+   "contract_type": "permanent",
+   "salary_min": 96000,
+   "salary_max": 120000,
+   "category": {"label": "Empregos em TI", "tag": "it-jobs"}
+  },
+  {
+   "id": "4790000002",
+   "title": "Gerente Comercial",
+   "description": "Vaga de vendas.",
+   "created": "2026-11-21T10:00:00Z",
+   "redirect_url": "https://www.adzuna.com.br/land/ad/4790000002",
+   "company": {"display_name": "Outra Empresa"},
+   "location": {"display_name": "Curitiba, PR", "area": ["Brasil", "Paraná", "Curitiba"]}
+  }
+ ]
+}

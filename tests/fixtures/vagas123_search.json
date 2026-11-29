@@ -1,0 +1,76 @@
+{
+ "ok": true,
+ "count": 5,
+ "jobs": [
+  {
+   "company": "Cadmus",
+   "employmentType": "clt",
+   "experienceLevel": null,
+   "id": 138958,
+   "location": null,
+   "markdownUrl": "https://www.123vagas.com.br/vaga/desenvolvedor-python-senior-backend-engineer100percent-remoto-138958.md",
+   "postedAt": "2026-11-28",
+   "salary": null,
+   "salaryCurrency": null,
+   "title": "Desenvolvedor Python Sênior / Backend Engineer_100% Remoto",
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-python-senior-backend-engineer100percent-remoto-138958",
+   "workModel": "remote"
+  },
+  {
+   "company": "Quality Digital",
+   "employmentType": null,
+   "experienceLevel": "senior",
+   "id": 131384,
+   "location": null,
+   "markdownUrl": "https://www.123vagas.com.br/vaga/desenvolvedor-senior-remoto-1795026139193-131384.md",
+   "postedAt": "2026-11-18",
+   "salary": null,
+   "salaryCurrency": null,
+   "title": "PESSOA DESENVOLVEDORA SÊNIOR (BACK-END)",
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-senior-remoto-1795026139193-131384",
+   "workModel": "remote"
+  },
+  {
+   "company": "DOT Group",
+   "employmentType": "clt",
+   "experienceLevel": "mid",
+   "id": 109880,
+   "location": null,
+   "markdownUrl": "https://www.123vagas.com.br/vaga/desenvolvedor-inteligencia-artificial-rags-109880.md",
+   "postedAt": "2026-10-23",
+   "salary": null,
+   "salaryCurrency": null,
+   "title": "Desenvolvedor Inteligência Artificial - RAGs",
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-inteligencia-artificial-rags-109880",
+   "workModel": "remote"
+  },
+  {
+   "company": "VERITAS CONSULTORIA LTDA",
+   "employmentType": null,
+   "experienceLevel": "entry",
+   "id": 124519,
+   "location": "São Paulo, SP, BR",
+   "markdownUrl": "https://www.123vagas.com.br/vaga/desenvolvedor-junior-sao-paulo-sp-1794273835980-124519.md",
+   "postedAt": "2026-11-10",
+   "salary": null,
+   "salaryCurrency": null,
+   "title": "Desenvolvedor Jr",
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-junior-sao-paulo-sp-1794273835980-124519",
+   "workModel": "onsite"
+  },
+  {
+   "company": "FIAP/Alura/PM3",
+   "employmentType": "clt",
+   "experienceLevel": "mid",
+   "id": 109816,
+   "location": null,
+   "markdownUrl": "https://www.123vagas.com.br/vaga/desenvolvedor-mobile-pleno-react-native-109816.md",
+   "postedAt": "2026-10-23",
+   "salary": null,
+   "salaryCurrency": null,
+   "title": "Desenvolvedor(a) Mobile Pleno - React Native",
+   "url": "https://www.123vagas.com.br/vaga/desenvolvedor-mobile-pleno-react-native-109816",
+   "workModel": "remote"
+  }
+ ]
+}

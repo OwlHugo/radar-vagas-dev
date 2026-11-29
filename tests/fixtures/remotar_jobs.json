@@ -1,0 +1,723 @@
+{
+ "meta": {
+  "total": 531,
+  "per_page": 50,
+  "current_page": 1,
+  "last_page": 1,
+  "first_page": 1,
+  "first_page_url": "/?page=1",
+  "last_page_url": "/?page=11",
+  "next_page_url": "/?page=2",
+  "previous_page_url": null
+ },
+ "data": [
+  {
+   "id": 174173,
+   "companyId": 8048,
+   "companyDisplayName": null,
+   "companyDisplayLink": null,
+   "companyDisplayAbout": null,
+   "title": "Analista de Testes Automatizados - Senior",
+   "subtitle": null,
+   "description": "<p>Estamos buscando um(a) QA Analista de Testes Automatizados para uma oportunidade na qualidade das integrações de um cliente da saphira.tech. Você vai atuar junto a desenvolvedores e arquitetos para garantir que as entregas sejam confiáveis desde o planejamento até a produção.<br>\n</p>\n<p><strong>Responsabilidades</strong><br>\n</p>\n<ul>\n  <li>Desenvolver e manter suítes de testes automatizados d …",
+   "moreInfos": null,
+   "countryId": null,
+   "city": "",
+   "state": "",
+   "type": "remote",
+   "expiresAt": "2026-12-18T17:52:21.000-03:00",
+   "expires": true,
+   "expired": false,
+   "externalLink": "https://www.geekhunter.com/pt/saphira-tech/jobs/analista-de-testes-automatizados---qa-1?utm_source=remotar",
+   "isExternalLink": true,
+   "isPromoted": false,
+   "active": true,
+   "ignoreCompanyBenefits": true,
+   "createdAt": "2026-11-28T05:54:33.185-03:00",
+   "updatedAt": "2026-11-28T05:56:41.417-03:00",
+   "thumbnailUrl": "job-thumbnails/174173.png",
+   "integrationSource": null,
+   "jobRequirements": [],
+   "jobBenefits": [],
+   "country": null,
+   "author": {
+    "id": 159877,
+    "username": "rafagc"
+   },
+   "jobFeaturedInfos": [],
+   "jobSalary": {
+    "id": 161956,
+    "jobId": 174173,
+    "from": 0,
+    "to": 0,
+    "currency": "BRL",
+    "type": "uninformed",
+    "createdAt": "2026-11-28T05:54:33.214-03:00",
+    "updatedAt": "2026-11-28T05:54:33.214-03:00"
+   },
+   "jobTags": [
+    {
+     "id": 582673,
+     "jobId": 174173,
+     "tagId": 4,
+     "createdAt": "2026-11-28T05:54:33.197-03:00",
+     "updatedAt": "2026-11-28T05:54:33.197-03:00",
+     "tag": {
+      "id": 4,
+      "name": "🌍 100% Remoto",
+      "createdAt": "2022-06-14T20:58:34.932-03:00",
+      "updatedAt": "2022-06-14T20:58:34.932-03:00",
+      "type": "job"
+     }
+    },
+    {
+     "id": 582674,
+     "jobId": 174173,
+     "tagId": 1,
+     "createdAt": "2026-11-28T05:54:33.201-03:00",
+     "updatedAt": "2026-11-28T05:54:33.201-03:00",
+     "tag": {
+      "id": 1,
+      "name": "💼 CLT",
+      "createdAt": "2022-06-14T20:58:34.928-03:00",
+      "updatedAt": "2022-06-14T20:58:34.928-03:00",
+      "type": "job"
+     }
+    },
+    {
+     "id": 582678,
+     "jobId": 174173,
+     "tagId": 23,
+     "createdAt": "2026-11-28T05:56:41.427-03:00",
+     "updatedAt": "2026-11-28T05:56:41.427-03:00",
+     "tag": {
+      "id": 23,
+      "name": "🧓🏽 Sênior",
+      "createdAt": "2022-12-13T12:05:35.999-03:00",
+      "updatedAt": "2022-12-13T12:05:35.999-03:00",
+      "type": "job"
+     }
+    }
+   ],
+   "jobCategories": [
+    {
+     "id": 218040,
+     "jobId": 174173,
+     "categoryId": 13,
+     "createdAt": "2026-11-28T05:54:33.211-03:00",
+     "updatedAt": "2026-11-28T05:54:33.211-03:00",
+     "category": {
+      "id": 13,
+      "name": "Programação",
+      "createdAt": "2022-06-14T20:58:34.917-03:00",
+      "updatedAt": "2022-06-14T20:58:34.917-03:00"
+     }
+    },
+    {
+     "id": 218042,
+     "jobId": 174173,
+     "categoryId": 8,
+     "createdAt": "2026-11-28T05:56:41.436-03:00",
+     "updatedAt": "2026-11-28T05:56:41.436-03:00",
+     "category": {
+      "id": 8,
+      "name": "QA",
+      "createdAt": "2022-06-14T20:58:34.912-03:00",
+      "updatedAt": "2022-06-14T20:58:34.912-03:00"
+     }
+    }
+   ],
+   "company": {
+    "id": 8048,
+    "name": "4DF Connect",
+    "link": "https://4dfconnect.carrd.co/",
+    "about": "<p>Uma organização focada em fortalecer pontes entre pessoas talentosas e projetos de alto impacto. Atuamos ao lado de iniciativas inovadoras, conectando profissionais a experiências transformadoras em diversas áreas como tecnologia, produto, dados, marketing, comercial, dentre outras. &nbsp;<br>\nNosso trabalho é inspirado pela convicção de que conexões certas podem mudar trajetórias e que o talen …",
+    "active": true,
+    "createdAt": "2026-05-05T17:49:18.629-03:00",
+    "updatedAt": "2026-05-05T17:49:55.104-03:00",
+    "brandColor": "#f6fde4",
+    "companyProfilePicture": {
+     "id": 6633,
+     "companyId": 8048,
+     "url": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/cmot3q4b108d701li6jo1a3s6.jpeg",
+     "mediumUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/WpdLBV5FrynIYS9Bsjs692LXrpiRkrMHe1j5J0LRT6Py_b9fU3mBJ94w8KS5h1QQ_iSiAMCJpz89eWQw.jpeg",
+     "smallUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/fjdZTYjBonKvsrWWLANPwzHt2_uywkaNQvrFEaJnktq3ZYHrZLdLLwEqbtS8W7zM4sXH72sc58VIa1Ms.jpeg",
+     "createdAt": "2026-05-05T17:49:23.750-03:00",
+     "updatedAt": "2026-05-05T17:49:23.750-03:00"
+    },
+    "companyProfileCover": null,
+    "companyJobBenefits": [],
+    "companyLinks": [
+     {
+      "id": 25708,
+      "companyId": 8048,
+      "title": "Linkedin",
+      "url": "https://www.linkedin.com/company/4dfconnect/",
+      "createdAt": "2026-05-05T17:49:55.157-03:00",
+      "updatedAt": "2026-05-05T17:49:55.157-03:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": 174168,
+   "companyId": 50,
+   "companyDisplayName": null,
+   "companyDisplayLink": null,
+   "companyDisplayAbout": null,
+   "title": "Desenvolvedor(a) Fullstack Sênior",
+   "subtitle": "Desenvolvimento Fullstack com Vue.js/Nuxt.js e Ruby on Rails/Golang em ambiente ágil.",
+   "description": "<p>A Clicksign, líder brasileira em assinaturas eletrônicas, busca uma pessoa Desenvolvedora Fullstack Sênior para atuar na construção de produtos digitais de alta qualidade. Você terá um papel fundamental no refinamento técnico, na entrega autônoma e na evolução contínua das soluções, garantindo um ecossistema seguro, estável e centrado nas necessidades do usuário.</p><h2>Responsabilidades</h2><u …",
+   "moreInfos": "Selecionamos as principais informações da posição. Para conferir o descritivo completo, clique em \"acessar\"",
+   "countryId": null,
+   "city": null,
+   "state": null,
+   "type": "remote",
+   "expiresAt": null,
+   "expires": false,
+   "expired": false,
+   "externalLink": "https://clicksign.gupy.io/job/eyJqb2JJZCI6MTI5NTU2NTcsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+   "isExternalLink": true,
+   "isPromoted": false,
+   "active": true,
+   "ignoreCompanyBenefits": false,
+   "createdAt": "2026-11-28T00:25:32.303-03:00",
+   "updatedAt": "2026-11-28T00:25:34.792-03:00",
+   "thumbnailUrl": "job-thumbnails/174168.png",
+   "integrationSource": "gupy",
+   "jobRequirements": [
+    {
+     "id": 196069,
+     "jobId": 174168,
+     "description": "Sólida atuação como pessoa desenvolvedora (preferencialmente entre 5 a 8 anos), com histórico de entregas autônomas e vivência em ambientes ágeis.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:25:32.368-03:00",
+     "updatedAt": "2026-11-28T00:25:32.368-03:00"
+    },
+    {
+     "id": 196070,
+     "jobId": 174168,
+     "description": "Domínio avançado de desenvolvimento frontend utilizando Vue.js e/ou Nuxt.js.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:25:32.370-03:00",
+     "updatedAt": "2026-11-28T00:25:32.370-03:00"
+    },
+    {
+     "id": 196071,
+     "jobId": 174168,
+     "description": "Proficiência em TypeScript, HTML5 e CSS3 moderno.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:25:32.372-03:00",
+     "updatedAt": "2026-11-28T00:25:32.372-03:00"
+    },
+    {
+     "id": 196072,
+     "jobId": 174168,
+     "description": "Experiência prática no backend com Ruby on Rails e/ou Golang, em ambientes de alta performance.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:25:32.373-03:00",
+     "updatedAt": "2026-11-28T00:25:32.373-03:00"
+    },
+    {
+     "id": 196073,
+     "jobId": 174168,
+     "description": "Experiência com bancos de dados relacionais como PostgreSQL ou MySQL.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:25:32.374-03:00",
+     "updatedAt": "2026-11-28T00:25:32.374-03:00"
+    },
+    {
+     "id": 196074,
+     "jobId": 174168,
+     "description": "Experiência com consumo, desenvolvimento e manutenção de APIs RESTful.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:25:32.376-03:00",
+     "updatedAt": "2026-11-28T00:25:32.376-03:00"
+    },
+    {
+     "id": 196075,
+     "jobId": 174168,
+     "description": "Prática na escrita de testes automatizados com frameworks como RSpec, Vitest, Cypress ou similares.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:25:32.377-03:00",
+     "updatedAt": "2026-11-28T00:25:32.377-03:00"
+    },
+    {
+     "id": 196076,
+     "jobId": 174168,
+     "description": "Proficiência com Git (Gitflow/Pull Requests) e ambiente Linux.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:25:32.378-03:00",
+     "updatedAt": "2026-11-28T00:25:32.379-03:00"
+    },
+    {
+     "id": 196077,
+     "jobId": 174168,
+     "description": "Experiência com ferramentas de monitoramento e observabilidade (Datadog, Posthog, Prometheus ou Grafana).",
+     "mandatory": false,
+     "createdAt": "2026-11-28T00:25:32.380-03:00",
+     "updatedAt": "2026-11-28T00:25:32.380-03:00"
+    },
+    {
+     "id": 196078,
+     "jobId": 174168,
+     "description": "Conhecimento em arquitetura de Micro-frontends e sistemas de mensageria.",
+     "mandatory": false,
+     "createdAt": "2026-11-28T00:25:32.382-03:00",
+     "updatedAt": "2026-11-28T00:25:32.382-03:00"
+    },
+    {
+     "id": 196079,
+     "jobId": 174168,
+     "description": "Conhecimento em infraestrutura de nuvem, Docker, Kubernetes e AWS.",
+     "mandatory": false,
+     "createdAt": "2026-11-28T00:25:32.384-03:00",
+     "updatedAt": "2026-11-28T00:25:32.384-03:00"
+    },
+    {
+     "id": 196080,
+     "jobId": 174168,
+     "description": "Experiência prática com processamento de PDFs.",
+     "mandatory": false,
+     "createdAt": "2026-11-28T00:25:32.386-03:00",
+     "updatedAt": "2026-11-28T00:25:32.386-03:00"
+    },
+    {
+     "id": 196081,
+     "jobId": 174168,
+     "description": "Vivência com cultura AI-first e uso de ferramentas de produtividade baseadas em IA.",
+     "mandatory": false,
+     "createdAt": "2026-11-28T00:25:32.388-03:00",
+     "updatedAt": "2026-11-28T00:25:32.388-03:00"
+    }
+   ],
+   "jobBenefits": [
+    {
+     "id": 166637,
+     "jobId": 174168,
+     "description": "Vale refeição/alimentação.",
+     "createdAt": "2026-11-28T00:25:32.332-03:00",
+     "updatedAt": "2026-11-28T00:25:32.332-03:00"
+    },
+    {
+     "id": 166638,
+     "jobId": 174168,
+     "description": "Auxílio creche.",
+     "createdAt": "2026-11-28T00:25:32.336-03:00",
+     "updatedAt": "2026-11-28T00:25:32.336-03:00"
+    },
+    {
+     "id": 166639,
+     "jobId": 174168,
+     "description": "Auxílio home office.",
+     "createdAt": "2026-11-28T00:25:32.338-03:00",
+     "updatedAt": "2026-11-28T00:25:32.338-03:00"
+    },
+    {
+     "id": 166640,
+     "jobId": 174168,
+     "description": "Auxílio saúde.",
+     "createdAt": "2026-11-28T00:25:32.341-03:00",
+     "updatedAt": "2026-11-28T00:25:32.341-03:00"
+    },
+    {
+     "id": 166641,
+     "jobId": 174168,
+     "description": "Auxílio educação e cultura.",
+     "createdAt": "2026-11-28T00:25:32.346-03:00",
+     "updatedAt": "2026-11-28T00:25:32.346-03:00"
+    },
+    {
+     "id": 166642,
+     "jobId": 174168,
+     "description": "Gympass.",
+     "createdAt": "2026-11-28T00:25:32.350-03:00",
+     "updatedAt": "2026-11-28T00:25:32.350-03:00"
+    },
+    {
+     "id": 166643,
+     "jobId": 174168,
+     "description": "Day-off de aniversário.",
+     "createdAt": "2026-11-28T00:25:32.354-03:00",
+     "updatedAt": "2026-11-28T00:25:32.354-03:00"
+    },
+    {
+     "id": 166644,
+     "jobId": 174168,
+     "description": "Descontos em terapia.",
+     "createdAt": "2026-11-28T00:25:32.357-03:00",
+     "updatedAt": "2026-11-28T00:25:32.357-03:00"
+    },
+    {
+     "id": 166645,
+     "jobId": 174168,
+     "description": "Descontos em cursos de inglês.",
+     "createdAt": "2026-11-28T00:25:32.361-03:00",
+     "updatedAt": "2026-11-28T00:25:32.361-03:00"
+    }
+   ],
+   "country": null,
+   "author": null,
+   "jobFeaturedInfos": [],
+   "jobSalary": {
+    "id": 161951,
+    "jobId": 174168,
+    "from": null,
+    "to": null,
+    "currency": null,
+    "type": "uninformed",
+    "createdAt": "2026-11-28T00:25:32.308-03:00",
+    "updatedAt": "2026-11-28T00:25:32.308-03:00"
+   },
+   "jobTags": [
+    {
+     "id": 582652,
+     "jobId": 174168,
+     "tagId": 23,
+     "createdAt": "2026-11-28T00:25:32.322-03:00",
+     "updatedAt": "2026-11-28T00:25:32.322-03:00",
+     "tag": {
+      "id": 23,
+      "name": "🧓🏽 Sênior",
+      "createdAt": "2022-12-13T12:05:35.999-03:00",
+      "updatedAt": "2022-12-13T12:05:35.999-03:00",
+      "type": "job"
+     }
+    },
+    {
+     "id": 582653,
+     "jobId": 174168,
+     "tagId": 6,
+     "createdAt": "2026-11-28T00:25:32.324-03:00",
+     "updatedAt": "2026-11-28T00:25:32.324-03:00",
+     "tag": {
+      "id": 6,
+      "name": "♿ PcD",
+      "createdAt": "2022-06-14T20:58:34.934-03:00",
+      "updatedAt": "2025-12-20T16:22:03.543-03:00",
+      "type": "job"
+     }
+    },
+    {
+     "id": 582654,
+     "jobId": 174168,
+     "tagId": 1,
+     "createdAt": "2026-11-28T00:25:32.326-03:00",
+     "updatedAt": "2026-11-28T00:25:32.326-03:00",
+     "tag": {
+      "id": 1,
+      "name": "💼 CLT",
+      "createdAt": "2022-06-14T20:58:34.928-03:00",
+      "updatedAt": "2022-06-14T20:58:34.928-03:00",
+      "type": "job"
+     }
+    },
+    {
+     "id": 582655,
+     "jobId": 174168,
+     "tagId": 4,
+     "createdAt": "2026-11-28T00:25:32.327-03:00",
+     "updatedAt": "2026-11-28T00:25:32.327-03:00",
+     "tag": {
+      "id": 4,
+      "name": "🌍 100% Remoto",
+      "createdAt": "2022-06-14T20:58:34.932-03:00",
+      "updatedAt": "2022-06-14T20:58:34.932-03:00",
+      "type": "job"
+     }
+    }
+   ],
+   "jobCategories": [
+    {
+     "id": 218033,
+     "jobId": 174168,
+     "categoryId": 13,
+     "createdAt": "2026-11-28T00:25:32.330-03:00",
+     "updatedAt": "2026-11-28T00:25:32.330-03:00",
+     "category": {
+      "id": 13,
+      "name": "Programação",
+      "createdAt": "2022-06-14T20:58:34.917-03:00",
+      "updatedAt": "2022-06-14T20:58:34.917-03:00"
+     }
+    }
+   ],
+   "company": {
+    "id": 50,
+    "name": "Clicksign",
+    "link": "https://www.clicksign.com/?utm_source=remotar",
+    "about": "<p>A Clicksign foi a primeira empresa de assinatura eletrônica no Brasil. Nossas soluções são ideais para quem deseja reduzir os custos e agilizar a assinatura de documentos. Estamos em conformidade com a legislação brasileira e internacional. E nossa tecnologia, com diferentes pontos de autenticação, potencializa a validade jurídica dos documentos on-line.&nbsp;</p>",
+    "active": true,
+    "createdAt": "2022-05-19T11:43:14.025-03:00",
+    "updatedAt": "2025-08-11T18:18:18.689-03:00",
+    "brandColor": "#ff6c0a",
+    "companyProfilePicture": {
+     "id": 49,
+     "companyId": 50,
+     "url": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/cmbpccwky008x02yj18cb1dan.jpeg",
+     "mediumUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/PuqLPxnssZcWr776K0_RGjXTqOGjy4mKQqux9bK7dZSA6brHdZbaj-M48-9G0wtOywnbq_3UyyzlcHW8.jpeg",
+     "smallUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/Ne5aQUu9g8xnI2o8ijR-7-HL8yUPoAl1Gqeayd5YqW2TphLFQG4pzwhl6Ax1p9biP4Vat8apUtJkdVYy.jpeg",
+     "createdAt": "2022-05-19T11:43:45.315-03:00",
+     "updatedAt": "2025-06-09T14:03:48.885-03:00"
+    },
+    "companyProfileCover": {
+     "id": 49,
+     "companyId": 50,
+     "url": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-covers/cmg9qednq003p02zu7yel9d9f.png",
+     "mediumUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-covers/9oKew4eKam_SfGahky7VcwfaTgWCW6nrf1LcnQPlcjcOd19j8LlEuGL_z42GT_PphgzB44cfpErmF2y4.png",
+     "smallUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-covers/ASyRl8wkYLxiz6Ryx9B0zXmfjW-yO2lund_jf4f4WzoxilwNu4b5YRCTKmUPVQry88Lzv9-3hoQis6iY.png",
+     "createdAt": "2022-05-19T11:43:43.425-03:00",
+     "updatedAt": "2025-10-02T15:11:05.839-03:00"
+    },
+    "companyJobBenefits": [],
+    "companyLinks": [
+     {
+      "id": 23636,
+      "companyId": 50,
+      "title": "Glassdoor",
+      "url": "https://www.glassdoor.com.br/Vis%C3%A3o-geral/Trabalhar-na-Clicksign-EI_IE2682338.13,22.htm",
+      "createdAt": "2025-10-21T02:22:27.965-03:00",
+      "updatedAt": "2025-10-21T02:22:27.965-03:00"
+     },
+     {
+      "id": 23637,
+      "companyId": 50,
+      "title": "Twitter",
+      "url": "https://twitter.com/Clicksign",
+      "createdAt": "2025-10-21T02:22:27.973-03:00",
+      "updatedAt": "2025-10-21T02:22:27.973-03:00"
+     },
+     {
+      "id": 23638,
+      "companyId": 50,
+      "title": "Youtube",
+      "url": "https://www.youtube.com/clicksign_brasil",
+      "createdAt": "2025-10-21T02:22:27.977-03:00",
+      "updatedAt": "2025-10-21T02:22:27.977-03:00"
+     },
+     {
+      "id": 23639,
+      "companyId": 50,
+      "title": "Instagram",
+      "url": "https://www.instagram.com/clicksign/",
+      "createdAt": "2025-10-21T02:22:27.981-03:00",
+      "updatedAt": "2025-10-21T02:22:27.981-03:00"
+     },
+     {
+      "id": 23640,
+      "companyId": 50,
+      "title": "Facebook",
+      "url": "https://www.facebook.com/clicksign",
+      "createdAt": "2025-10-21T02:22:27.984-03:00",
+      "updatedAt": "2025-10-21T02:22:27.984-03:00"
+     },
+     {
+      "id": 23641,
+      "companyId": 50,
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/company/clicksign",
+      "createdAt": "2025-10-21T02:22:27.987-03:00",
+      "updatedAt": "2025-10-21T02:22:27.987-03:00"
+     }
+    ]
+   }
+  },
+  {
+   "id": 174162,
+   "companyId": 8154,
+   "companyDisplayName": null,
+   "companyDisplayLink": null,
+   "companyDisplayAbout": null,
+   "title": "Analista Desenvolvedor Low Code (Outsystems)",
+   "subtitle": "Desenvolvimento e manutenção de aplicações OutSystems (Reactive e Traditional Web)",
+   "description": "<p>A Hitss está em busca de um Analista Desenvolvedor Low Code com experiência em OutSystems para atuar no desenvolvimento, evolução e manutenção de aplicações. O profissional será responsável por propor soluções técnicas eficientes para demandas de alta complexidade e implementar integrações com APIs, bancos de dados e sistemas corporativos.</p><h2>Responsabilidades</h2><ul><li>Desenvolver, evolu …",
+   "moreInfos": "Selecionamos as principais informações da posição. Para conferir o descritivo completo, clique em \"acessar\"",
+   "countryId": null,
+   "city": null,
+   "state": null,
+   "type": "remote",
+   "expiresAt": null,
+   "expires": false,
+   "expired": false,
+   "externalLink": "https://globalhitss.gupy.io/job/eyJqb2JJZCI6MTI4MzU2MDgsInNvdXJjZSI6InJlbW90YXIifQ==?jobBoardSource=remotar",
+   "isExternalLink": true,
+   "isPromoted": false,
+   "active": true,
+   "ignoreCompanyBenefits": false,
+   "createdAt": "2026-11-28T00:23:20.102-03:00",
+   "updatedAt": "2026-11-28T00:23:22.854-03:00",
+   "thumbnailUrl": "job-thumbnails/174162.png",
+   "integrationSource": "gupy",
+   "jobRequirements": [
+    {
+     "id": 195953,
+     "jobId": 174162,
+     "description": "Ensino superior completo.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:23:20.141-03:00",
+     "updatedAt": "2026-11-28T00:23:20.141-03:00"
+    },
+    {
+     "id": 195954,
+     "jobId": 174162,
+     "description": "Experiência sólida em OutSystems (Reactive e Traditional Web).",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:23:20.143-03:00",
+     "updatedAt": "2026-11-28T00:23:20.143-03:00"
+    },
+    {
+     "id": 195955,
+     "jobId": 174162,
+     "description": "Conhecimentos em bancos de dados SQL e integrações REST/SOAP.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:23:20.144-03:00",
+     "updatedAt": "2026-11-28T00:23:20.144-03:00"
+    },
+    {
+     "id": 195956,
+     "jobId": 174162,
+     "description": "Experiência com metodologias ágeis e versionamento (Git).",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:23:20.146-03:00",
+     "updatedAt": "2026-11-28T00:23:20.146-03:00"
+    },
+    {
+     "id": 195957,
+     "jobId": 174162,
+     "description": "Certificações: OutSystems Associate e/ou ODC.",
+     "mandatory": true,
+     "createdAt": "2026-11-28T00:23:20.147-03:00",
+     "updatedAt": "2026-11-28T00:23:20.147-03:00"
+    },
+    {
+     "id": 195958,
+     "jobId": 174162,
+     "description": "Certificações: Web Developer Specialist (O11).",
+     "mandatory": false,
+     "createdAt": "2026-11-28T00:23:20.148-03:00",
+     "updatedAt": "2026-11-28T00:23:20.148-03:00"
+    },
+    {
+     "id": 195959,
+     "jobId": 174162,
+     "description": "Certificações: Tech Lead (O11).",
+     "mandatory": false,
+     "createdAt": "2026-11-28T00:23:20.150-03:00",
+     "updatedAt": "2026-11-28T00:23:20.150-03:00"
+    }
+   ],
+   "jobBenefits": [],
+   "country": null,
+   "author": null,
+   "jobFeaturedInfos": [],
+   "jobSalary": {
+    "id": 161945,
+    "jobId": 174162,
+    "from": null,
+    "to": null,
+    "currency": null,
+    "type": "uninformed",
+    "createdAt": "2026-11-28T00:23:20.110-03:00",
+    "updatedAt": "2026-11-28T00:23:20.110-03:00"
+   },
+   "jobTags": [
+    {
+     "id": 582619,
+     "jobId": 174162,
+     "tagId": 6,
+     "createdAt": "2026-11-28T00:23:20.126-03:00",
+     "updatedAt": "2026-11-28T00:23:20.126-03:00",
+     "tag": {
+      "id": 6,
+      "name": "♿ PcD",
+      "createdAt": "2022-06-14T20:58:34.934-03:00",
+      "updatedAt": "2025-12-20T16:22:03.543-03:00",
+      "type": "job"
+     }
+    },
+    {
+     "id": 582620,
+     "jobId": 174162,
+     "tagId": 1,
+     "createdAt": "2026-11-28T00:23:20.130-03:00",
+     "updatedAt": "2026-11-28T00:23:20.130-03:00",
+     "tag": {
+      "id": 1,
+      "name": "💼 CLT",
+      "createdAt": "2022-06-14T20:58:34.928-03:00",
+      "updatedAt": "2022-06-14T20:58:34.928-03:00",
+      "type": "job"
+     }
+    },
+    {
+     "id": 582621,
+     "jobId": 174162,
+     "tagId": 4,
+     "createdAt": "2026-11-28T00:23:20.133-03:00",
+     "updatedAt": "2026-11-28T00:23:20.133-03:00",
+     "tag": {
+      "id": 4,
+      "name": "🌍 100% Remoto",
+      "createdAt": "2022-06-14T20:58:34.932-03:00",
+      "updatedAt": "2022-06-14T20:58:34.932-03:00",
+      "type": "job"
+     }
+    }
+   ],
+   "jobCategories": [
+    {
+     "id": 218022,
+     "jobId": 174162,
+     "categoryId": 13,
+     "createdAt": "2026-11-28T00:23:20.137-03:00",
+     "updatedAt": "2026-11-28T00:23:20.137-03:00",
+     "category": {
+      "id": 13,
+      "name": "Programação",
+      "createdAt": "2022-06-14T20:58:34.917-03:00",
+      "updatedAt": "2022-06-14T20:58:34.917-03:00"
+     }
+    }
+   ],
+   "company": {
+    "id": 8154,
+    "name": "Hitss Brasil",
+    "link": "https://www.hitss.com/br/",
+    "about": "<p>A HITSS BRASIL é uma multinacional do grupo Claro, atuando há mais de 30 anos no mercado de soluções digitais e serviços de TI em 7 países. Combinando experiência incomparável e habilidades especializadas, nossos 5.000 colaboradores estão engajados em fazer o novo todos os dias. Apostamos em inovação com integridade e buscamos desenvolver soluções inclusivas, responsáveis e sustentáveis para at …",
+    "active": true,
+    "createdAt": "2026-06-15T12:39:49.592-03:00",
+    "updatedAt": "2026-06-15T12:40:23.466-03:00",
+    "brandColor": "#da1515",
+    "companyProfilePicture": {
+     "id": 6736,
+     "companyId": 8154,
+     "url": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/agent-iJgADhpM5abicAhwHUPlePrOiPKOL8U1lxPO2A04.png",
+     "mediumUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/agent-iJgADhpM5abicAhwHUPlePrOiPKOL8U1lxPO2A04.png",
+     "smallUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-pictures/agent-iJgADhpM5abicAhwHUPlePrOiPKOL8U1lxPO2A04.png",
+     "createdAt": "2026-06-15T12:39:49.604-03:00",
+     "updatedAt": "2026-06-15T12:39:51.056-03:00"
+    },
+    "companyProfileCover": {
+     "id": 2758,
+     "companyId": 8154,
+     "url": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-covers/agent-Z9UPfBFQlBrNK215Mfeqap11mkWKKacOGL3VDpkv.jpg",
+     "mediumUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-covers/agent-Z9UPfBFQlBrNK215Mfeqap11mkWKKacOGL3VDpkv.jpg",
+     "smallUrl": "https://remotar-assets-prod.s3.sa-east-1.amazonaws.com/company-profile-covers/agent-Z9UPfBFQlBrNK215Mfeqap11mkWKKacOGL3VDpkv.jpg",
+     "createdAt": "2026-06-15T12:39:49.609-03:00",
+     "updatedAt": "2026-06-15T12:39:51.707-03:00"
+    },
+    "companyJobBenefits": [],
+    "companyLinks": [
+     {
+      "id": 26207,
+      "companyId": 8154,
+      "title": "LinkedIn",
+      "url": "https://www.linkedin.com/company/global-hitss/",
+      "createdAt": "2026-06-15T12:40:23.560-03:00",
+      "updatedAt": "2026-06-15T12:40:23.560-03:00"
+     }
+    ]
+   }
+  }
+ ]
+}

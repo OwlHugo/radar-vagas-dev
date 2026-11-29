@@ -1,0 +1,71 @@
+{
+ "tenantName": "Dock",
+ "jobsPage": [
+  {
+   "careerPageId": "default",
+   "careerPageIds": [
+    "default"
+   ],
+   "displayName": "Account Manager",
+   "jobId": "d7c5ed26-d3cd-47ee-b1fc-72ad3ed128ad",
+   "status": "published",
+   "workplaceType": "Hybrid",
+   "location": "Barueri, SP, BR"
+  },
+  {
+   "careerPageIds": [
+    "default"
+   ],
+   "careerPageId": "default",
+   "displayName": "Analista de Dados Pleno",
+   "jobId": "027b5930-399a-460c-8348-694aa53358e2",
+   "status": "published",
+   "workplaceType": "Hybrid",
+   "location": "Barueri, SP, BR"
+  },
+  {
+   "careerPageId": "default",
+   "careerPageIds": [
+    "default"
+   ],
+   "displayName": "Analytics Engineer Sênior",
+   "jobId": "31985f1d-b616-4b5b-acdf-4204aeaeed76",
+   "status": "published",
+   "workplaceType": "Hybrid",
+   "location": "Barueri, SP, BR"
+  },
+  {
+   "jobId": "65abf029-fe08-462f-acd7-3baea6619da5",
+   "careerPageIds": [
+    "default"
+   ],
+   "careerPageId": "default",
+   "displayName": "Business Development Specilist",
+   "status": "published",
+   "workplaceType": "On-site",
+   "location": "Barueri, SP, BR"
+  },
+  {
+   "careerPageId": "default",
+   "careerPageIds": [
+    "default"
+   ],
+   "displayName": "Customer Solutions - Specialist",
+   "jobId": "754a6d08-2c01-4596-a767-2795c384b8aa",
+   "status": "published",
+   "workplaceType": "Hybrid",
+   "location": "Barueri, SP, BR"
+  },
+  {
+   "jobId": "9ae6a06b-e8a6-4c33-bcfe-c841c7ee6222",
+   "careerPageIds": [
+    "default"
+   ],
+   "careerPageId": "default",
+   "displayName": "Customer Solutions Analyst - Senior",
+   "status": "published",
+   "workplaceType": "Hybrid",
+   "location": "Barueri, SP, BR"
+  }
+ ]
+}

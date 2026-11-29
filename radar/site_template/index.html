@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar de vagas dev · Brasil</title>
+<meta name="description" content="Weekly radar of software jobs open to people living in Brazil.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <h1>Radar de vagas dev</h1>
+      <p class="sub">Vagas de tecnologia abertas a quem mora no Brasil · coleta semanal</p>
+    </div>
+  </div>
+  <div class="meta">
+    <div><span class="k">atualizado em</span> <span id="updated">—</span></div>
+    <div><span class="k">vagas</span> <span id="total">—</span></div>
+  </div>
+</header>
+
+<section class="sources" id="sources" aria-label="Vagas por fonte na última rodada"></section>
+
+<main class="layout">
+  <aside class="filters" aria-label="Filtros">
+    <div class="field">
+      <label for="q">Busca no título</label>
+      <input id="q" type="search" placeholder="ex.: backend, python, sênior">
+    </div>
+
+    <div class="field">
+      <div class="label-row"><span class="label">Tecnologias <small>(todas)</small></span>
+        <button class="link" id="tech-clear" type="button">limpar</button></div>
+      <input id="tech-search" type="search" placeholder="filtrar tecnologias">
+      <div class="chips" id="techs"></div>
+    </div>
+
+    <div class="field"><span class="label">Data</span>
+      <div class="seg" id="days">
+        <button type="button" data-v="">todas</button>
+        <button type="button" data-v="7">7 dias</button>
+        <button type="button" data-v="30">30 dias</button>
+      </div>
+    </div>
+
+    <div class="field"><span class="label">Modelo</span><div class="checks" id="f-workplace"></div></div>
+    <div class="field"><span class="label">Contrato</span><div class="checks" id="f-contract"></div></div>
+    <div class="field"><span class="label">Nível</span><div class="checks" id="f-level"></div></div>
+    <div class="field"><span class="label">Área</span><div class="checks" id="f-area"></div></div>
+    <div class="field"><span class="label">Empresa</span><div class="checks" id="f-origin"></div></div>
+    <div class="field"><span class="label">Inglês pedido</span><div class="checks" id="f-english"></div></div>
+    <div class="field"><span class="label">Fonte</span><div class="checks" id="f-source"></div></div>
+
+    <div class="field">
+      <span class="label">Salário <small>(só quem informa)</small></span>
+      <label class="check"><input type="checkbox" id="sal-only"> só vagas com salário</label>
+      <div class="row">
+        <select id="sal-cur" aria-label="Moeda">
+          <option value="BRL">R$/mês</option>
+          <option value="USD">US$/ano</option>
+        </select>
+        <input id="sal-min" type="number" min="0" step="500" placeholder="mín" aria-label="Salário mínimo">
+        <input id="sal-max" type="number" min="0" step="500" placeholder="máx" aria-label="Salário máximo">
+      </div>
+    </div>
+
+    <div class="field">
+      <span class="label">Local <small>(híbrido / presencial)</small></span>
+      <div class="row">
+        <select id="state" aria-label="Estado"><option value="">estado</option></select>
+        <select id="city" aria-label="Cidade"><option value="">cidade</option></select>
+      </div>
+    </div>
+
+    <button class="reset" id="reset" type="button">Limpar filtros</button>
+
+    <div class="external">
+      <span class="label">Mesma busca em outros sites</span>
+      <p class="hint">Só abre a busca deles; nada é coletado de lá.</p>
+      <a id="go-linkedin" class="ext" target="_blank" rel="noopener">ver no LinkedIn ↗</a>
+      <a id="go-indeed" class="ext" target="_blank" rel="noopener">ver no Indeed ↗</a>
+    </div>
+  </aside>
+
+  <section class="content">
+    <div class="summary"><span id="count">0</span> vagas no recorte</div>
+    <div class="charts">
+      <figure class="card"><figcaption>Top tecnologias</figcaption><div id="ch-tech" class="bars"></div></figure>
+      <figure class="card"><figcaption>Remoto × híbrido × presencial</figcaption><div id="ch-workplace" class="bars"></div></figure>
+      <figure class="card"><figcaption>CLT × PJ × contractor</figcaption><div id="ch-contract" class="bars"></div></figure>
+      <figure class="card"><figcaption>Faixa salarial <small id="ch-sal-note"></small></figcaption><div id="ch-salary" class="bars"></div></figure>
+    </div>
+    <ol class="jobs" id="jobs"></ol>
+    <button class="more" id="more" type="button">mostrar mais</button>
+  </section>
+</main>
+
+<footer class="foot">
+  <p id="attribution"></p>
+  <p>Cada vaga leva ao anúncio original. O radar guarda só título, empresa, local, tags e link — nunca o texto do anúncio.
+     Classificação por regras; quando a regra não tem certeza, aparece "desconhecido".</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

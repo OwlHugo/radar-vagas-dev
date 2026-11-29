@@ -1,0 +1,540 @@
+{
+ "jobs": [
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/vtex/jobs/6218060004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 4973801004,
+   "location": {
+    "name": "Brazil"
+   },
+   "metadata": [
+    {
+     "id": 4382224004,
+     "name": "Management Level",
+     "value": "Mid-Level",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4568065004,
+     "name": "Job Emphasis",
+     "value": "Data",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 6218060004,
+   "updated_at": "2026-10-27T08:52:14-04:00",
+   "requisition_id": "1967",
+   "title": "Analytics Engineer - Campaign Intelligence [Ads]",
+   "company_name": "VTEX",
+   "first_published": "2026-10-06T08:59:45-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;span style=&quot;font-size: 14pt;&quot;&gt;&lt;strong&gt;ABOUT THE ROLE&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p&gt;&lt;span style=&quot;font-size: 12pt;&quot;&gt;We are looking for a Senior Analytics Engineer to bring robust, integrated data models and products to life within the VTEX Ads platform. You will be the data modeling reference point across the entire Ads ecosystem—adver …",
+   "departments": [
+    {
+     "id": 4045366004,
+     "name": "Data",
+     "child_ids": [
+      4028769004,
+      4028774004
+     ],
+     "parent_id": 4028740004
+    }
+   ],
+   "offices": [
+    {
+     "id": 4014142004,
+     "name": "Brazil",
+     "location": null,
+     "child_ids": [
+      4039516004,
+      4014143004,
+      4014144004,
+      4014146004,
+      4024780004
+     ],
+     "parent_id": 4014121004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/vtex/jobs/6131839004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 5194343004,
+   "location": {
+    "name": "Brazil"
+   },
+   "metadata": [
+    {
+     "id": 4382224004,
+     "name": "Management Level",
+     "value": "Senior",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4568065004,
+     "name": "Job Emphasis",
+     "value": null,
+     "value_type": "single_select"
+    }
+   ],
+   "id": 6131839004,
+   "updated_at": "2026-10-27T08:52:14-04:00",
+   "requisition_id": "2172",
+   "title": "Associate Field Software Engineer",
+   "company_name": "VTEX",
+   "first_published": "2026-07-31T10:40:28-04:00",
+   "language": "pt",
+   "application_deadline": null,
+   "content": "&lt;h2&gt;About the Role&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;\n&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot;&gt;Most support engineers wait for the ticket. You won&#39;t.&lt;/p&gt;\n&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot;&gt;As a Field Software Engineer at VTEX,  …",
+   "departments": [
+    {
+     "id": 4028755004,
+     "name": "Field Software Engineering",
+     "child_ids": [],
+     "parent_id": 4028738004
+    }
+   ],
+   "offices": [
+    {
+     "id": 4014144004,
+     "name": "São Paulo",
+     "location": "São Paulo, Sao Paulo, Brazil",
+     "child_ids": [],
+     "parent_id": 4014142004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/vtex/jobs/5461719004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "internal_job_id": null,
+   "location": {
+    "name": "Rio de Janeiro; São Paulo, Sao Paulo, Brazil"
+   },
+   "metadata": [
+    {
+     "id": 4382224004,
+     "name": "Management Level",
+     "value": null,
+     "value_type": "single_select"
+    },
+    {
+     "id": 4568065004,
+     "name": "Job Emphasis",
+     "value": null,
+     "value_type": "single_select"
+    }
+   ],
+   "id": 5461719004,
+   "updated_at": "2026-10-27T08:52:14-04:00",
+   "requisition_id": null,
+   "title": "Banco de Talentos Diversos - Inclusão de Pessoas com Deficiência",
+   "company_name": "VTEX",
+   "first_published": "2025-02-25T08:08:57-05:00",
+   "language": "pt",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;span style=&quot;color: rgb(247, 25, 99);&quot;&gt;&lt;strong&gt;SOBRE A VTEX&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;\n&lt;p data-start=&quot;0&quot; data-end=&quot;502&quot;&gt;VTEX é a plataforma de comércio completa que proporciona mais eficiência e menos manutenção para organizações que buscam fazer investimentos mais inteligentes em TI e modernizar sua estrutura de tecnologia. Atrav …",
+   "departments": [],
+   "offices": [],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/vtex/jobs/6098704004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 5177378004,
+   "location": {
+    "name": "Barcelona"
+   },
+   "metadata": [
+    {
+     "id": 4382224004,
+     "name": "Management Level",
+     "value": "Mid-Level",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4568065004,
+     "name": "Job Emphasis",
+     "value": null,
+     "value_type": "single_select"
+    }
+   ],
+   "id": 6098704004,
+   "updated_at": "2026-10-27T08:52:14-04:00",
+   "requisition_id": "2136",
+   "title": "Commerce Engineer EMEA-APAC",
+   "company_name": "VTEX",
+   "first_published": "2026-06-22T11:19:47-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;h2&gt;About the team&lt;/h2&gt;\n&lt;div&gt;The Commerce Engineer team is the support and engine of the VTEX Sales Team. The team seeks to guide and find scalable solutions for our potential customers. The team is trained and prepared to define the project scope, technical proposal, and pricing to reinforce the Sales team approach.Your main responsibilities will include:&lt;br&gt;Build and main …",
+   "departments": [
+    {
+     "id": 4075266004,
+     "name": "Commerce Solution Engineer",
+     "child_ids": [],
+     "parent_id": 4028746004
+    }
+   ],
+   "offices": [
+    {
+     "id": 4014129004,
+     "name": "Barcelona",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4014128004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/vtex/jobs/6233170004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 5231809004,
+   "location": {
+    "name": "Rio de Janeiro; São Paulo, Sao Paulo, Brazil"
+   },
+   "metadata": [
+    {
+     "id": 4382224004,
+     "name": "Management Level",
+     "value": "Not Applicable",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4568065004,
+     "name": "Job Emphasis",
+     "value": null,
+     "value_type": "single_select"
+    }
+   ],
+   "id": 6233170004,
+   "updated_at": "2026-11-09T05:21:33-05:00",
+   "requisition_id": "2223",
+   "title": "Commercial Contracts Specialist - Legal Ops",
+   "company_name": "VTEX",
+   "first_published": "2026-10-23T08:41:19-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;h2&gt;About the Role&lt;/h2&gt;\n&lt;p&gt;We are hiring a &lt;strong&gt;Commercial Contracts Specialist&lt;/strong&gt; to be the first Legal Operations professional on VTEX&#39;s Commercial Contracts team. The team drafts, negotiates and manages every revenue-generating agreement VTEX signs worldwide: with clients and partners across our Commerce, CX and Ads Platforms in 40+ countries.&lt;/p&gt …",
+   "departments": [
+    {
+     "id": 4028738004,
+     "name": "Growth",
+     "child_ids": [
+      4075265004,
+      4076907004,
+      4082030004,
+      4078623004,
+      4061464004,
+      4060105004,
+      4039359004,
+      4087504004,
+      4065031004,
+      4028758004,
+      4028763004,
+      4028754004,
+      4028755004,
+      4081528004,
+      4061463004,
+      4028746004,
+      4028748004,
+      4039609004,
+      4028786004,
+      4028742004,
+      4028762004,
+      4058654004,
+      4028759004,
+      4028761004,
+      4039554004,
+      4052397004,
+      4087509004,
+      4087510004,
+      4141022004,
+      4087508004,
+      4087511004,
+      4028756004,
+      4028757004,
+      4028747004,
+      4075266004,
+      4076909004,
+      4076910004,
+      4076908004
+     ],
+     "parent_id": null
+    }
+   ],
+   "offices": [
+    {
+     "id": 4014143004,
+     "name": "Rio de Janeiro",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4014142004
+    },
+    {
+     "id": 4014144004,
+     "name": "São Paulo",
+     "location": "São Paulo, Sao Paulo, Brazil",
+     "child_ids": [],
+     "parent_id": 4014142004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/vtex/jobs/6011690004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 5161341004,
+   "location": {
+    "name": "Rio de Janeiro"
+   },
+   "metadata": [
+    {
+     "id": 4382224004,
+     "name": "Management Level",
+     "value": "Entry level",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4568065004,
+     "name": "Job Emphasis",
+     "value": null,
+     "value_type": "single_select"
+    }
+   ],
+   "id": 6011690004,
+   "updated_at": "2026-10-27T08:52:14-04:00",
+   "requisition_id": "2130",
+   "title": "Cricket Digital Producer — Battle of Bats",
+   "company_name": "VTEX",
+   "first_published": "2026-06-02T15:33:04-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;h2&gt;About the Role&lt;/h2&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;nbsp;You will own the digital presence of Battle of Bats — end to end. Instagram, YouTube, player stories, match content, behind-the-scenes, reels, thumbnails, captions. All of it.&lt;br&gt;This is not a support role. You will be the engine behind our entire digital show.&lt;br&gt;&lt;/span&gt;&lt;/p& …",
+   "departments": [
+    {
+     "id": 4039609004,
+     "name": "Core Marketing",
+     "child_ids": [],
+     "parent_id": 4028738004
+    }
+   ],
+   "offices": [
+    {
+     "id": 4014143004,
+     "name": "Rio de Janeiro",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4014142004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/vtex/jobs/6227608004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": false
+    }
+   ],
+   "education": "education_required",
+   "internal_job_id": 5091955004,
+   "location": {
+    "name": "Brazil"
+   },
+   "metadata": [
+    {
+     "id": 4382224004,
+     "name": "Management Level",
+     "value": "Principal",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4568065004,
+     "name": "Job Emphasis",
+     "value": "Management",
+     "value_type": "single_select"
+    }
+   ],
+   "id": 6227608004,
+   "updated_at": "2026-11-26T13:07:19-05:00",
+   "requisition_id": "2088",
+   "title": "Engineering Manager, Product Discovery & My Account Experience",
+   "company_name": "VTEX",
+   "first_published": "2026-10-16T18:53:53-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;p&gt;&lt;strong&gt;ABOUT THE TEAM&lt;/strong&gt;&lt;br&gt;The Discovery &amp;amp; My Account team owns the product selection journey in e-commerce stores built with FastStore, VTEX’s storefront platform. This covers the shopper’s path to finding and choosing products, as well as the account experience after purchase. The team is moving toward a native AI platform, where stores are generated an …",
+   "departments": [
+    {
+     "id": 4028767004,
+     "name": "Engineering",
+     "child_ids": [
+      4028775004,
+      4028773004,
+      4028772004,
+      4029167004,
+      4028768004
+     ],
+     "parent_id": 4028740004
+    }
+   ],
+   "offices": [
+    {
+     "id": 4014142004,
+     "name": "Brazil",
+     "location": null,
+     "child_ids": [
+      4039516004,
+      4014143004,
+      4014144004,
+      4014146004,
+      4024780004
+     ],
+     "parent_id": 4014121004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  },
+  {
+   "absolute_url": "https://job-boards.greenhouse.io/vtex/jobs/6138130004",
+   "data_compliance": [
+    {
+     "type": "gdpr",
+     "requires_consent": false,
+     "requires_processing_consent": false,
+     "requires_retention_consent": false,
+     "retention_period": null,
+     "demographic_data_consent_applies": true
+    }
+   ],
+   "internal_job_id": 5197262004,
+   "location": {
+    "name": "Bucharest"
+   },
+   "metadata": [
+    {
+     "id": 4382224004,
+     "name": "Management Level",
+     "value": "Not Applicable",
+     "value_type": "single_select"
+    },
+    {
+     "id": 4568065004,
+     "name": "Job Emphasis",
+     "value": null,
+     "value_type": "single_select"
+    }
+   ],
+   "id": 6138130004,
+   "updated_at": "2026-10-27T08:52:14-04:00",
+   "requisition_id": "2175",
+   "title": "Field Marketing Data Analyst",
+   "company_name": "VTEX",
+   "first_published": "2026-08-06T16:54:36-04:00",
+   "language": "en",
+   "application_deadline": null,
+   "content": "&lt;h2&gt;About the Role&lt;/h2&gt;\n&lt;p&gt;We are looking for a Field Marketing Data Analyst to own the technical tracking, analysis, and reporting of marketing, sales and PR data across regions. This role is highly data-driven and focused on building reliable dashboards, ensuring data accuracy, and translating complex datasets into actionable insights for leadership. &lt;br&gt;&lt;br&gt;&lt;spa …",
+   "departments": [
+    {
+     "id": 4076910004,
+     "name": "Demand Generation",
+     "child_ids": [],
+     "parent_id": 4028746004
+    }
+   ],
+   "offices": [
+    {
+     "id": 4014138004,
+     "name": "Bucharest",
+     "location": null,
+     "child_ids": [],
+     "parent_id": 4014137004
+    }
+   ],
+   "ai_disclaimer": null,
+   "include_ai_disclaimer": null,
+   "ai_opt_out_request_url": null
+  }
+ ],
+ "meta": {
+  "total": 8
+ }
+}

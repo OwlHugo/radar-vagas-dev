@@ -1,0 +1,62 @@
+name: weekly collect
+
+on:
+  schedule:
+    - cron: "0 9 * * 1" # Mondays 09:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10
+        with:
+          enable-cache: true
+      - name: Install
+        run: uv sync --frozen
+      - name: Collect
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
+          HIMALAYAS_API_KEY: ${{ secrets.HIMALAYAS_API_KEY }}
+          RADAR_BLOCKLIST: ${{ secrets.RADAR_BLOCKLIST }}
+        shell: bash # bash -eo pipefail: a failed collect fails the step even through tee
+        run: uv run radar collect | tee collect-report.txt
+      - name: Build site
+        run: uv run radar build-site
+      - name: Run report
+        run: |
+          {
+            echo '## Collection report'
+            echo '```'
+            cat collect-report.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit data
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "no data changes"
+          else
+            git commit -m "data: weekly collect $(date -u +%Y-%m-%d)"
+            git push
+          fi
+      # GitHub Pages stays off while the repo is private: the built page is kept as an artifact.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: site
+          path: site/
+          retention-days: 30
