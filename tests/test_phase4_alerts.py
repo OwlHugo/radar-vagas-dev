@@ -33,7 +33,7 @@ def job(i: int, title: str, wp: Workplace = Workplace.REMOTE, **kw: object) -> J
         company="Acme & Co",
         first_seen=date(2026, 11, 28),
         workplace=wp,
-        **kw,  # type: ignore[arg-type]
+        **kw,
     )
 
 
