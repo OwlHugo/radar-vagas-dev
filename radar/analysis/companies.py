@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from collections import Counter
 from collections.abc import Iterable
 from datetime import date, timedelta
@@ -15,7 +16,10 @@ from radar.models import Job
 AGGREGATORS_FILE = Path(__file__).resolve().parents[2] / "config" / "aggregators.yaml"
 
 
-def load_aggregators(path: Path = AGGREGATORS_FILE) -> list[str]:
+def load_aggregators(path: Path | None = None) -> list[str]:
+    if path is None:
+        cfg = os.environ.get("RADAR_CONFIG_DIR")
+        path = Path(cfg) / "aggregators.yaml" if cfg else AGGREGATORS_FILE
     if not path.exists():
         return []
     data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}

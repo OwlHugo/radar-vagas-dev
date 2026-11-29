@@ -88,7 +88,8 @@ def render(leads: list[Lead], today: date, hold_state: str = "", hold_note: str 
         )
         lines.append(f"- tecnologias: {', '.join(lead.techs[:12]) or '—'}")
         for j in lead.jobs[:10]:
-            lines.append(f"  - [{j.title}]({j.url})")
+            title = j.title.replace("[", "(").replace("]", ")")
+            lines.append(f"  - [{title}]({j.url})")
         if len(lead.jobs) > 10:
             lines.append(f"  - … e mais {len(lead.jobs) - 10}")
         lines.append("")
@@ -98,6 +99,8 @@ def render(leads: list[Lead], today: date, hold_state: str = "", hold_note: str 
         for lead in held:
             block(lead, hold_note)
         lines += ["# Demais empresas", ""]
+    elif hold_state:
+        lines += [f"_{hold_state} ({hold_note}): nenhuma empresa nesta lista._", ""]
     for lead in rest:
         block(lead)
     return "\n".join(lines)
