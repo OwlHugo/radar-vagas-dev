@@ -130,20 +130,84 @@ uv run pytest -q       # HTTP mocked with respx, fixtures recorded from real res
 
 - `.github/workflows/ci.yml`: ruff, mypy and pytest on every push and pull request.
 - `.github/workflows/collect.yml`: every Monday 09:00 UTC (and on demand) runs `collect` and
-  `build-site`, commits `data/` as a bot and uploads `site/` as an artifact. GitHub Pages is off
+  `build-site`, updates the alert issues, commits `data/` as a bot and uploads `site/` as an
+  artifact. GitHub Pages is off
   while the repository is private.
 
-## Analysis (next step)
+- The collect is resilient per source: slow hosts get a longer timeout and more retries
+  (`radar/net.py`), and a source that fails keeps the jobs it brought earlier in the same
+  ISO week instead of erasing them (`carry_over` in `radar/collect.py`).
 
-`radar/analysis/` holds skeletons for week-over-week trends per technology, Brazil vs
-dollar-paid jobs and a monthly report, with `xfail` tests describing the expected results
-(see [docs/exercicios.md](docs/exercicios.md), in Portuguese).
+## Accuracy (latest eval)
+
+Rules over the 152 measured jobs of the gold set: contract 92%, level 86%, area 72%, work
+model 95%, English required 82%, Brazilian/foreign company 70%; required technologies F1 87%
+(precision 82%, recall 94%). Full table, coverage and the AI columns in
+[eval/report.md](eval/report.md). Remember the gold set was labelled by an AI agent.
+
+## "Quanto vale minha stack"
+
+A section of the page (`radar/site_template/stack.js`, browser only, no server): pick the
+technologies you know, your level, whether you speak English and the work models you accept.
+It shows how many jobs match (you know at least half of a job's technologies), the salary
+range (25th–75th percentile and median) of the matching jobs that state it, in R$/month and
+US$/year, and **what to learn next**: the technologies that, added to your stack, add the
+most matching jobs, with the number and their median salary. Tested with node
+(`tests/test_phase4_stack.py`).
+
+## Alerts
+
+`config/alerts.yaml` defines alert profiles. After each weekly collect the workflow keeps one
+GitHub issue per profile, `Vagas novas: <name>`, updated with title, company, salary (when
+stated) and link; GitHub e-mails the owner on each update. `radar build-site` also writes
+`site/feeds/<slug>.xml` (RSS). The initial profile is technical pre-sales / solutions engineer
+/ sales engineer / implementation / forward deployed engineer / applied AI engineer, remote.
+**When the repository becomes public, these issues and feeds become public too.** Details in
+[docs/alerts.md](docs/alerts.md).
+
+## Companies with continuous demand
+
+`uv run radar leads --out FILE.md` lists Brazilian companies with several open dev jobs that
+have been open for 2+ weeks (name, number of jobs, technologies, weeks open, links).
+Aggregators and staffing agencies (`config/aggregators.yaml`) are excluded here and in the
+"who hires the most" ranking. `--hold-state UF --hold-note TEXT` lists the companies of one
+state first, flagged. The command refuses to write inside the repository: the generated file
+is private by design.
+
+## AWS (study, not deployed)
+
+`infra/aws/` has an AWS SAM template that runs the same weekly collect on Lambda (container
+image) triggered by EventBridge Scheduler, stores data in S3 and serves the site from a
+private S3 bucket through CloudFront with Origin Access Control. It is validated with
+`sam validate --lint` but **not deployed**. How to deploy, a monthly cost estimate (around
+US$ 0.10–0.50) and what each piece means for the AWS Associate exams:
+[docs/aws.md](docs/aws.md).
+
+## Limits
+
+- Coverage is limited to sources whose terms allow collection; LinkedIn, Indeed, Glassdoor,
+  Catho, Gupy and Remotar are not collected, so many Brazilian jobs are missing.
+- Only 371 ATS company boards are read; companies outside that list appear only through the
+  other sources.
+- Classification is by rules (the weekly GitHub run has no AI provider); `unknown` is common
+  for contract and English.
+- Salary is published by a minority of jobs, so salary numbers describe that minority.
+- "Weeks open" needs history: with few weekly files it relies on the posting date.
+
+## Built with AI agents from my specification
+
+I wrote the specification: what to collect, which sources are allowed, the data model, the
+rules for "open to people in Brazil", the quality gates and the acceptance checks for each
+phase. The code, tests, gold-set labels and most of the docs were written by AI coding
+agents working from that specification, in phases. I review their output before the repository is made public. The
+agents also ran the real collects and the eval. Some functions were left as exercises for me
+to rewrite by hand ([docs/exercicios.md](docs/exercicios.md), in Portuguese).
 
 ## Layout
 
 ```
 radar/
-  cli.py            radar collect | radar build-site | radar eval
+  cli.py            radar collect | build-site | eval | analyze | report | alerts | leads
   collect.py        runs the sources, isolates failures, writes data/
   net.py            httpx client, per-host token-bucket limits, retries with Retry-After
   models.py         RawJob, Job, run report
@@ -156,13 +220,17 @@ radar/
   site.py           builds site/
   site_template/    index.html, app.js, logic.js (pure helpers, tested with node), style.css
   sources/          one collector per source
-  analysis/         exercises (skeletons)
-config/             sources.yaml (on/off), companies.yaml (ATS boards), company_aliases.yaml
+  alerts.py         radar alerts: one issue + one RSS feed per profile
+  analysis/         trends, currency, companies, export, monthly report, leads
+config/             sources.yaml (on/off), companies.yaml (ATS boards), company_aliases.yaml,
+                    aggregators.yaml, alerts.yaml
+infra/aws/          SAM template, Lambda Dockerfile and handler (not deployed)
 eval/               gold.jsonl (gold set: ids, urls, expected fields), report.md
-docs/               sources.md (terms decisions), exercicios.md
+docs/               sources.md (terms decisions), alerts.md, aws.md, dados-abertos.md, exercicios.md
 tests/              unit + fixture tests
 ```
 
 ## License
 
-MIT. Job postings belong to their publishers; this project stores only metadata and links.
+MIT ([LICENSE](LICENSE)); open data under the terms in
+[docs/dados-abertos.md](docs/dados-abertos.md). Job postings belong to their publishers; this project stores only metadata and links.
