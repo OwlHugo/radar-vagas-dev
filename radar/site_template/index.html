@@ -102,6 +102,21 @@
       <table id="eval-table"></table>
       <p class="hint" id="eval-note"></p>
     </section>
+    <section class="card insight" id="stack" hidden aria-labelledby="st-h">
+      <h2 id="st-h">Quanto vale minha stack</h2>
+      <p class="hint">Marque o que você sabe. Uma vaga casa quando você conhece pelo menos metade das tecnologias dela. Tudo roda no seu navegador.</p>
+      <div class="chips" id="st-techs"></div>
+      <div class="row">
+        <label>nível <select id="st-level"><option value="">qualquer</option><option value="intern">Estágio</option><option value="junior">Júnior</option><option value="mid">Pleno</option><option value="senior">Sênior</option><option value="lead">Lead/Staff</option></select></label>
+        <label class="check"><input type="checkbox" id="st-english" checked> falo inglês</label>
+      </div>
+      <div class="checks" id="st-workplace">
+        <label class="check"><input type="checkbox" value="remote"> remoto</label>
+        <label class="check"><input type="checkbox" value="hybrid"> híbrido</label>
+        <label class="check"><input type="checkbox" value="onsite"> presencial</label>
+      </div>
+      <div id="st-out"></div>
+    </section>
     <div class="insights">
       <section class="card insight" id="trend" hidden aria-labelledby="trend-h">
         <h2 id="trend-h">Tendência semana a semana</h2>
@@ -142,5 +157,6 @@
 <script src="logic.js"></script>
 <script src="app.js"></script>
 <script src="insights.js"></script>
+<script src="stack.js"></script>
 </body>
 </html>

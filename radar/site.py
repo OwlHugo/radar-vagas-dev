@@ -54,7 +54,7 @@ def build_site(root: Path) -> Path:
     # cache-busting: a new build always loads the new JS/CSS
     index = out / "index.html"
     html = index.read_text("utf-8")
-    for asset in ("logic.js", "app.js", "insights.js", "style.css"):
+    for asset in ("logic.js", "app.js", "insights.js", "stack.js", "style.css"):
         digest = hashlib.sha1((out / asset).read_bytes()).hexdigest()[:8]
         html = html.replace(f'"{asset}"', f'"{asset}?v={digest}"')
     index.write_text(html, "utf-8")
