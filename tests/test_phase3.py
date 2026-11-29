@@ -17,6 +17,7 @@ from radar.analysis.currency import (
     monthly_midpoint,
     parse_ptax,
 )
+from radar.analysis.export import write_export
 from radar.analysis.trends import build_trends, load_history, movers, weekly_trend_by_tech
 from radar.models import Job, Tri
 
@@ -173,3 +174,25 @@ def test_build_companies_ranks_by_open_jobs_then_streak() -> None:
     assert [(r["company"], r["jobs"]) for r in out["by_open"]] == [("Acme", 2), ("Beta", 1)]
     assert out["by_streak"][0] == {"company": "Beta", "weeks": 2, "jobs_now": 1}
     assert out["weeks_known"] == 2 and out["week"] == "2026-48"
+
+
+# ---------------------------------------------------------------- open data
+def test_export_has_no_posting_text_and_reads_back(tmp_path: Path) -> None:
+    import csv
+
+    import pyarrow.parquet as pq
+
+    jobs = [_job(1, "BRL", 9000, "month", ["Go", "SQL"], Tri.NO)]
+    weeks: dict[str, dict[str, Any]] = {"2026-48": {"total": 1, "by_tech": {"Go": 1}}}
+    files = write_export(tmp_path / "export", jobs, weeks, TODAY)
+    assert {f.name for f in files} >= {"jobs.csv", "jobs.parquet", "weekly.csv", "weekly.parquet"}
+    with (tmp_path / "export" / "jobs.csv").open(encoding="utf-8") as fh:
+        row = next(csv.DictReader(fh))
+    assert row["techs"] == "Go; SQL" and row["url"] == "u"
+    assert "description" not in row
+    table = pq.read_table(tmp_path / "export" / "jobs.parquet")
+    assert table.column("techs").to_pylist() == [["Go", "SQL"]]
+    weekly = pq.read_table(tmp_path / "export" / "weekly.parquet").to_pylist()
+    assert {"week": "2026-48", "dimension": "tech", "value": "Go", "count": 1} in weekly
+    manifest = json.loads((tmp_path / "export" / "manifest.json").read_text())
+    assert manifest["files"][0]["rows"] == 1

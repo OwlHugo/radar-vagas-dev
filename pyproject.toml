@@ -8,6 +8,8 @@ license = { text = "MIT" }
 dependencies = [
     "aiolimiter>=1.3.0",
     "httpx>=0.29.0",
+    "pillow>=13.0.0",
+    "pyarrow>=26.0.1",
     "pydantic>=2.14.4",
     "pyyaml>=6.0.4",
     "rapidfuzz>=3.14.6",
@@ -52,6 +54,7 @@ xfail_strict = false
 [dependency-groups]
 dev = [
     "mypy>=2.4.1",
+    "pyarrow-stubs>=20.0.0.20260819",
     "pytest>=9.2.0",
     "pytest-asyncio>=1.5.0",
     "respx>=0.23.1",
