@@ -12,7 +12,7 @@ from datetime import timedelta
 from typing import Any
 
 from radar.models import Origin, RawJob
-from radar.sources.base import Source, parse_date
+from radar.sources.base import Source, parse_date, strip_html
 
 REPOS = ("backend-br/vagas", "frontendbr/vagas", "react-brasil/vagas")
 API = "https://api.github.com/repos/{repo}/issues"
@@ -43,7 +43,7 @@ def parse_issue(issue: dict[str, Any], repo: str) -> RawJob | None:
         url=str(issue.get("html_url") or ""),
         title=title,
         company=company,
-        description=str(issue.get("body") or ""),
+        description=strip_html(str(issue.get("body") or "")),  # bodies mix markdown and HTML
         posted_at=parse_date(issue.get("created_at")),
         country="BR",
         workplace_hint=f"{label_text} {prefix}",

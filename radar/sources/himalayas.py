@@ -39,7 +39,7 @@ def parse_item(item: dict[str, Any]) -> RawJob | None:
         posted_at=parse_date(item.get("pubDate")),
         location=", ".join(restrictions) or "Worldwide",
         workplace_hint="remote",
-        contract_hint=str(item.get("employmentType") or "").replace("Full Time", ""),
+        contract_hint=str(item.get("employmentType") or ""),
         level_hint=seniority,
         tags=[str(c).replace("-", " ") for c in item.get("categories") or []][:10],
         salary_min=smin,

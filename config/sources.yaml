@@ -10,6 +10,7 @@ sources:
   recrutei: { enabled: true }
   vagas123: { enabled: true }
   inhire: { enabled: true }
+  geekhunter: { enabled: true }
   greenhouse: { enabled: true }
   lever: { enabled: true }
   ashby: { enabled: true }

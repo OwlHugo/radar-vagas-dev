@@ -113,7 +113,7 @@ def strip_html(text: str | None) -> str:
     if not text:
         return ""
     text = html.unescape(text)
-    text = re.sub(r"(?i)<\s*(br|/p|/li|/h\d|/div)\s*/?>", "\n", text)
+    text = re.sub(r"(?i)<\s*/?\s*(?:br|p|li|h\d|div|ul|ol|tr)\b[^>]*>", "\n", text)
     text = _TAG.sub(" ", text)
     text = html.unescape(text).replace("\xa0", " ")
     text = re.sub(r"[ \t\r\f\v]+", " ", text)

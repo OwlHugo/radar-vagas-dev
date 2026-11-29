@@ -5,6 +5,7 @@ from __future__ import annotations
 from radar.sources.adzuna import AdzunaSource
 from radar.sources.ashby import AshbySource
 from radar.sources.base import RunContext, Source
+from radar.sources.geekhunter import GeekHunterSource
 from radar.sources.github_issues import GithubIssuesSource
 from radar.sources.greenhouse import GreenhouseSource
 from radar.sources.gupy import GupySource
@@ -28,6 +29,7 @@ ALL_SOURCES: dict[str, type[Source]] = {
         RecruteiSource,
         Vagas123Source,
         InhireSource,
+        GeekHunterSource,
         GreenhouseSource,
         LeverSource,
         AshbySource,

@@ -35,6 +35,7 @@ HOST_RATES: dict[str, float] = {
     "remoteok.com": 0.5,
     "api.inhire.app": 3.0,
     "api.github.com": 2.0,
+    "www.geekhunter.com": 2.0,
 }
 DEFAULT_RATE = 4.0
 

@@ -6,6 +6,7 @@ __pycache__/
 .ruff_cache/
 site/
 data/radar.db
+.cache/
 *.log
 .DS_Store
 .env

@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import date
 from enum import StrEnum
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, PrivateAttr
 
 
 class Workplace(StrEnum):
@@ -120,6 +120,29 @@ class Job(BaseModel):
     salary_period: str | None = None
     english: Tri = Tri.UNKNOWN
     origin: Origin = Origin.UNKNOWN
+    #: "rules" or "ai:<model>" (AI filled at least one field the rules could not settle)
+    classified_by: str = "rules"
+
+    # In-memory only (never published): requisition codes of the raw title, word shingles of
+    # the description for cross-company dedupe, and which fields came from structured source
+    # data (those win over the AI).
+    _codes: list[str] = PrivateAttr(default_factory=list)
+    _shingles: frozenset[int] = PrivateAttr(default_factory=frozenset)
+    _structured: frozenset[str] = PrivateAttr(default_factory=frozenset)
+
+
+class AiStats(BaseModel):
+    """What the AI classification did in one run."""
+
+    provider: str | None = None
+    model: str | None = None
+    status: str = "off"  # off | ok | partial | unavailable
+    note: str = ""
+    cached: int = 0
+    classified: int = 0
+    failed: int = 0
+    calls: int = 0
+    seconds: float = 0.0
 
 
 class SourceResult(BaseModel):
@@ -140,3 +163,4 @@ class RunReport(BaseModel):
     sources: list[SourceResult]
     total_before_dedupe: int
     total_after_dedupe: int
+    ai: AiStats = Field(default_factory=AiStats)

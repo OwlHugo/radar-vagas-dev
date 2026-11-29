@@ -16,14 +16,28 @@ from radar.classify import (
     classify_english,
     classify_level,
     classify_workplace,
-    extract_techs,
+    clean_text,
+    clean_title,
+    extract_required_techs,
     fold,
     is_dev_job,
     location_is_brazil_eligible,
+    location_mentions_brazil,
 )
 from radar.models import Job, Origin, RawJob, Workplace
 
-__all__ = ["Job", "job_key", "norm_company", "norm_title", "normalize"]
+__all__ = [
+    "Job",
+    "job_key",
+    "norm_company",
+    "norm_title",
+    "normalize",
+    "shingles",
+    "structured_fields",
+]
+
+#: sources that are the employer's own applicant tracking system
+EMPLOYER_ATS = frozenset({"greenhouse", "lever", "ashby", "inhire"})
 
 _COMPANY_SUFFIXES = re.compile(
     r"\b(?:ltda|ltd|s a|s\.?a\.?|s/a|inc|llc|corp|corporation|co|me|eireli|epp|gmbh|plc|"
@@ -88,10 +102,41 @@ def _split_location(raw: RawJob) -> tuple[str, str, str]:
     return city, state[:2] if len(state) <= 3 else "", country
 
 
+def shingles(text: str, size: int = 5, limit: int = 4000) -> frozenset[int]:
+    """Hashes of overlapping word n-grams of a text (for near-copy detection)."""
+    words = re.findall(r"\w+", fold(text[:limit]))
+    if len(words) < size:
+        return frozenset()
+    return frozenset(hash(" ".join(words[i : i + size])) for i in range(len(words) - size + 1))
+
+
+def employer_in_brazil(raw: RawJob) -> bool:
+    """A Brazilian company's own ATS posting for a job located in Brazil."""
+    return (
+        raw.source in EMPLOYER_ATS
+        and raw.origin_hint == Origin.BR
+        and (raw.country.upper() == "BR" or location_mentions_brazil(raw.location))
+    )
+
+
+def structured_fields(raw: RawJob) -> frozenset[str]:
+    """Fields the source states in a structured field (they win over the AI)."""
+    out: set[str] = set()
+    if classify_contract(raw.contract_hint, employer_br=employer_in_brazil(raw)) != "unknown":
+        out.add("contract")
+    if classify_workplace(raw.workplace_hint) != Workplace.UNKNOWN:
+        out.add("workplace")
+    if raw.level_hint and classify_level("", raw.level_hint) != "unknown":
+        out.add("level")
+    if raw.origin_hint != Origin.UNKNOWN:
+        out.add("origin")
+    return frozenset(out)
+
+
 def normalize(raw: RawJob, today: date, first_seen: date | None = None) -> Job | None:
     """Return a Job, or None if this posting is not a dev job open to people in Brazil."""
-    title = " ".join(raw.title.split())
-    if not title or not is_dev_job(title):
+    raw_title = " ".join(raw.title.split())
+    if not raw_title or not is_dev_job(raw_title):
         return None
     eligible = raw.brazil_eligible
     if eligible is None:
@@ -99,9 +144,11 @@ def normalize(raw: RawJob, today: date, first_seen: date | None = None) -> Job |
     if not eligible:
         return None
 
-    company = " ".join(raw.company.split()) or "unknown"
+    raw_company = " ".join(raw.company.split()) or "unknown"
+    title = clean_title(raw_title) or raw_title
+    company = clean_text(raw_company) or raw_company
     desc = raw.description
-    techs = extract_techs(title, desc, tags=raw.tags)
+    techs = extract_required_techs(title, desc, tags=raw.tags)
     workplace = classify_workplace(raw.workplace_hint, desc)
     city, state, country = _split_location(raw)
     if workplace == Workplace.REMOTE:
@@ -117,8 +164,9 @@ def normalize(raw: RawJob, today: date, first_seen: date | None = None) -> Job |
         smin, smax = smax, smin
     has_salary = smin is not None or smax is not None
 
-    return Job(
-        id=job_key(company, title),
+    job = Job(
+        # the id keeps using the raw title and company, so ids stay stable across runs
+        id=job_key(raw_company, raw_title),
         sources=[raw.source],
         urls={raw.source: raw.url},
         url=raw.url,
@@ -130,7 +178,9 @@ def normalize(raw: RawJob, today: date, first_seen: date | None = None) -> Job |
         state=state,
         country=country,
         workplace=workplace,
-        contract=classify_contract(raw.contract_hint, desc, title),
+        contract=classify_contract(
+            raw.contract_hint, desc, raw_title, employer_br=employer_in_brazil(raw)
+        ),
         level=classify_level(title, raw.level_hint),
         area=classify_area(title),
         techs=techs,
@@ -141,3 +191,7 @@ def normalize(raw: RawJob, today: date, first_seen: date | None = None) -> Job |
         english=classify_english(title, desc),
         origin=raw.origin_hint if raw.origin_hint else Origin.UNKNOWN,
     )
+    job._codes = title_codes(raw_title)
+    job._shingles = shingles(desc)
+    job._structured = structured_fields(raw)
+    return job

@@ -1,138 +1,385 @@
-# Company job boards checked with a real call on 2026-11-29 (only boards that answered with
-# open jobs are listed). `origin`: br = Brazilian company, foreign = company from abroad.
+# Company job boards checked with a real call (only boards that answered with open jobs are
+# listed). Stage 1 checked 127 boards on 2026-11-29; stage 2 added 244 more the same day, probed
+# from a list of ~2000 candidate slugs (tech companies hiring in Brazil/LATAM, remote-first
+# companies, and the employers seen in the job boards' own data). Aggregators that repost other
+# companies' jobs are left out. `origin`: br = Brazilian company, foreign = company from abroad.
 # `jobs_at_check` / `br_latam_at_check`: open jobs and jobs located in Brazil/LATAM/worldwide
 # at check time (informational only; the collector re-filters every run).
-# Total: 133 boards.
+# Total: 371 Greenhouse/Lever/Ashby boards + 6 inhire career pages.
 greenhouse:
   - {slug: stone, name: "Stone", origin: br, jobs_at_check: 247, br_latam_at_check: 232}
+  - {slug: btgpactual, name: "BTG Pactual", origin: br, jobs_at_check: 216, br_latam_at_check: 212}
   - {slug: canonical, name: "Canonical", origin: foreign, jobs_at_check: 319, br_latam_at_check: 172}
   - {slug: c6bank, name: "C6 Bank", origin: br, jobs_at_check: 166, br_latam_at_check: 165}
+  - {slug: capco, name: "Capco", origin: foreign, jobs_at_check: 712, br_latam_at_check: 128}
   - {slug: agibank, name: "Agibank", origin: br, jobs_at_check: 107, br_latam_at_check: 107}
+  - {slug: inter, name: "Inter", origin: br, jobs_at_check: 89, br_latam_at_check: 89}
+  - {slug: xpinc, name: "XP Inc.", origin: br, jobs_at_check: 109, br_latam_at_check: 86}
   - {slug: quintoandar, name: "QuintoAndar", origin: br, jobs_at_check: 99, br_latam_at_check: 78}
+  - {slug: clara, name: "Clara", origin: foreign, jobs_at_check: 136, br_latam_at_check: 69}
+  - {slug: ifoodcarreiras, name: "iFood", origin: br, jobs_at_check: 66, br_latam_at_check: 63}
   - {slug: bees, name: "BEES", origin: foreign, jobs_at_check: 50, br_latam_at_check: 50}
+  - {slug: sezzle, name: "Sezzle", origin: foreign, jobs_at_check: 223, br_latam_at_check: 46}
   - {slug: gympass, name: "Wellhub (Gympass)", origin: br, jobs_at_check: 85, br_latam_at_check: 43}
   - {slug: abinbev, name: "AB InBev", origin: foreign, jobs_at_check: 55, br_latam_at_check: 41}
+  - {slug: alpaca, name: "Alpaca", origin: foreign, jobs_at_check: 68, br_latam_at_check: 40}
+  - {slug: powerdigitalmarketing, name: "Power Digital Marketing", origin: foreign, jobs_at_check: 230, br_latam_at_check: 36}
+  - {slug: wppmedia, name: "WPP Media", origin: foreign, jobs_at_check: 760, br_latam_at_check: 30}
+  - {slug: nortal, name: "Nortal", origin: foreign, jobs_at_check: 29, br_latam_at_check: 28}
+  - {slug: sumup, name: "SumUp", origin: foreign, jobs_at_check: 338, br_latam_at_check: 25}
+  - {slug: feverup, name: "Fever", origin: foreign, jobs_at_check: 599, br_latam_at_check: 23}
   - {slug: ebanx, name: "EBANX", origin: br, jobs_at_check: 40, br_latam_at_check: 22}
+  - {slug: xai, name: "xAI", origin: foreign, jobs_at_check: 300, br_latam_at_check: 21}
+  - {slug: encora10, name: "Encora", origin: foreign, jobs_at_check: 296, br_latam_at_check: 21}
+  - {slug: doordashinternational, name: "DoorDash", origin: foreign, jobs_at_check: 19, br_latam_at_check: 19}
   - {slug: getnet, name: "Getnet", origin: br, jobs_at_check: 46, br_latam_at_check: 16}
+  - {slug: exadelinc, name: "Exadel", origin: foreign, jobs_at_check: 42, br_latam_at_check: 16}
+  - {slug: hotmartcareersbr, name: "Hotmart", origin: br, jobs_at_check: 16, br_latam_at_check: 16}
+  - {slug: braze, name: "Braze", origin: foreign, jobs_at_check: 357, br_latam_at_check: 15}
   - {slug: vtex, name: "VTEX", origin: br, jobs_at_check: 27, br_latam_at_check: 15}
+  - {slug: customerio, name: "Customer.io", origin: foreign, jobs_at_check: 22, br_latam_at_check: 15}
+  - {slug: arionkoder, name: "Arionkoder", origin: foreign, jobs_at_check: 15, br_latam_at_check: 15}
   - {slug: wildlifestudios, name: "Wildlife Studios", origin: br, jobs_at_check: 15, br_latam_at_check: 15}
   - {slug: brex, name: "Brex", origin: foreign, jobs_at_check: 262, br_latam_at_check: 14}
-  - {slug: binance, name: "Binance", origin: foreign, jobs_at_check: 223, br_latam_at_check: 11}
+  - {slug: blip-global, name: "Blip", origin: br, jobs_at_check: 17, br_latam_at_check: 12}
   - {slug: datadog, name: "Datadog", origin: foreign, jobs_at_check: 392, br_latam_at_check: 11}
+  - {slug: wundermanthompson, name: "VML (Wunderman Thompson)", origin: foreign, jobs_at_check: 390, br_latam_at_check: 11}
+  - {slug: binance, name: "Binance", origin: foreign, jobs_at_check: 223, br_latam_at_check: 11}
+  - {slug: candidaturasdirecionadasxpinc, name: "XP Inc.", origin: br, jobs_at_check: 13, br_latam_at_check: 11}
+  - {slug: knowbe4, name: "KnowBe4", origin: foreign, jobs_at_check: 57, br_latam_at_check: 10}
+  - {slug: caylent, name: "Caylent", origin: foreign, jobs_at_check: 44, br_latam_at_check: 10}
   - {slug: airbnb, name: "Airbnb", origin: foreign, jobs_at_check: 200, br_latam_at_check: 9}
+  - {slug: epicgames, name: "Epic Games", origin: foreign, jobs_at_check: 138, br_latam_at_check: 9}
+  - {slug: boosta, name: "Boosta", origin: foreign, jobs_at_check: 38, br_latam_at_check: 9}
+  - {slug: platformscience, name: "Platform Science", origin: foreign, jobs_at_check: 23, br_latam_at_check: 9}
   - {slug: adyen, name: "Adyen", origin: foreign, jobs_at_check: 233, br_latam_at_check: 8}
+  - {slug: ebury, name: "Ebury", origin: foreign, jobs_at_check: 171, br_latam_at_check: 8}
+  - {slug: bancopan, name: "Banco PAN", origin: br, jobs_at_check: 10, br_latam_at_check: 8}
   - {slug: databricks, name: "Databricks", origin: foreign, jobs_at_check: 889, br_latam_at_check: 7}
-  - {slug: ilia, name: "ília", origin: br, jobs_at_check: 7, br_latam_at_check: 7}
+  - {slug: okx, name: "OKX", origin: foreign, jobs_at_check: 386, br_latam_at_check: 7}
   - {slug: jusbrasil, name: "Jusbrasil", origin: br, jobs_at_check: 21, br_latam_at_check: 7}
+  - {slug: ilia, name: "ília", origin: br, jobs_at_check: 7, br_latam_at_check: 7}
   - {slug: gitlab, name: "GitLab", origin: foreign, jobs_at_check: 244, br_latam_at_check: 6}
-  - {slug: figma, name: "Figma", origin: foreign, jobs_at_check: 140, br_latam_at_check: 5}
+  - {slug: nix, name: "N-iX", origin: foreign, jobs_at_check: 103, br_latam_at_check: 6}
+  - {slug: housecall, name: "Housecall Pro", origin: foreign, jobs_at_check: 48, br_latam_at_check: 6}
+  - {slug: toradex, name: "Toradex", origin: foreign, jobs_at_check: 18, br_latam_at_check: 6}
+  - {slug: kunumi, name: "Kunumi", origin: br, jobs_at_check: 6, br_latam_at_check: 6}
   - {slug: mongodb, name: "MongoDB", origin: foreign, jobs_at_check: 424, br_latam_at_check: 5}
+  - {slug: bybit, name: "Bybit", origin: foreign, jobs_at_check: 165, br_latam_at_check: 5}
+  - {slug: figma, name: "Figma", origin: foreign, jobs_at_check: 140, br_latam_at_check: 5}
+  - {slug: ripple, name: "Ripple", origin: foreign, jobs_at_check: 106, br_latam_at_check: 5}
+  - {slug: rtbhouse, name: "RTB House", origin: foreign, jobs_at_check: 62, br_latam_at_check: 5}
+  - {slug: securityscorecard, name: "SecurityScorecard", origin: foreign, jobs_at_check: 13, br_latam_at_check: 5}
+  - {slug: lokainc, name: "Loka", origin: foreign, jobs_at_check: 9, br_latam_at_check: 5}
+  - {slug: cookunity, name: "CookUnity", origin: foreign, jobs_at_check: 136, br_latam_at_check: 4}
+  - {slug: valtech, name: "Valtech", origin: foreign, jobs_at_check: 129, br_latam_at_check: 4}
   - {slug: turing, name: "Turing", origin: foreign, jobs_at_check: 31, br_latam_at_check: 4}
+  - {slug: consensys, name: "Consensys (MetaMask)", origin: foreign, jobs_at_check: 12, br_latam_at_check: 4}
+  - {slug: acklenavenue, name: "Acklen Avenue", origin: foreign, jobs_at_check: 10, br_latam_at_check: 4}
   - {slug: coinbase, name: "Coinbase", origin: foreign, jobs_at_check: 257, br_latam_at_check: 3}
+  - {slug: altisales, name: "AltiSales", origin: foreign, jobs_at_check: 5, br_latam_at_check: 3}
   - {slug: incognia, name: "Incognia", origin: br, jobs_at_check: 5, br_latam_at_check: 3}
-  - {slug: elastic, name: "Elastic", origin: foreign, jobs_at_check: 376, br_latam_at_check: 2}
-  - {slug: payoneer, name: "Payoneer", origin: foreign, jobs_at_check: 96, br_latam_at_check: 2}
-  - {slug: pinterest, name: "Pinterest", origin: foreign, jobs_at_check: 164, br_latam_at_check: 2}
+  - {slug: enumerate, name: "Enumerate", origin: foreign, jobs_at_check: 4, br_latam_at_check: 3}
+  - {slug: rdsourcing, name: "RD Sourcing", origin: foreign, jobs_at_check: 4, br_latam_at_check: 3}
+  - {slug: cresteo, name: "Cresteo", origin: foreign, jobs_at_check: 3, br_latam_at_check: 3}
   - {slug: stripe, name: "Stripe", origin: foreign, jobs_at_check: 771, br_latam_at_check: 2}
+  - {slug: elastic, name: "Elastic", origin: foreign, jobs_at_check: 376, br_latam_at_check: 2}
+  - {slug: pinterest, name: "Pinterest", origin: foreign, jobs_at_check: 164, br_latam_at_check: 2}
   - {slug: twilio, name: "Twilio", origin: foreign, jobs_at_check: 114, br_latam_at_check: 2}
-  - {slug: cockroachlabs, name: "Cockroach Labs", origin: foreign, jobs_at_check: 11, br_latam_at_check: 1}
+  - {slug: payoneer, name: "Payoneer", origin: foreign, jobs_at_check: 96, br_latam_at_check: 2}
+  - {slug: hackerrank, name: "HackerRank", origin: foreign, jobs_at_check: 32, br_latam_at_check: 2}
+  - {slug: qventus, name: "Qventus", origin: foreign, jobs_at_check: 15, br_latam_at_check: 2}
+  - {slug: defuselabs, name: "Defuse Labs", origin: foreign, jobs_at_check: 2, br_latam_at_check: 2}
+  - {slug: roblox, name: "Roblox", origin: foreign, jobs_at_check: 257, br_latam_at_check: 1}
+  - {slug: qualtrics, name: "Qualtrics", origin: foreign, jobs_at_check: 177, br_latam_at_check: 1}
   - {slug: lyft, name: "Lyft", origin: foreign, jobs_at_check: 143, br_latam_at_check: 1}
-  - {slug: rdstation, name: "RD Station", origin: br, jobs_at_check: 1, br_latam_at_check: 1}
+  - {slug: netskope, name: "Netskope", origin: foreign, jobs_at_check: 123, br_latam_at_check: 1}
+  - {slug: abnormalsecurity, name: "Abnormal", origin: foreign, jobs_at_check: 83, br_latam_at_check: 1}
+  - {slug: globalizationpartners, name: "Globalization Partners", origin: foreign, jobs_at_check: 59, br_latam_at_check: 1}
+  - {slug: telnyx54, name: "Telnyx", origin: foreign, jobs_at_check: 58, br_latam_at_check: 1}
+  - {slug: singlestore, name: "SingleStore", origin: foreign, jobs_at_check: 41, br_latam_at_check: 1}
+  - {slug: starburst, name: "Starburst", origin: foreign, jobs_at_check: 36, br_latam_at_check: 1}
   - {slug: thunes, name: "Thunes", origin: foreign, jobs_at_check: 36, br_latam_at_check: 1}
-  - {slug: airtable, name: "Airtable", origin: foreign, jobs_at_check: 7, br_latam_at_check: 0}
+  - {slug: coursera, name: "Coursera", origin: foreign, jobs_at_check: 34, br_latam_at_check: 1}
+  - {slug: tripadvisor, name: "Tripadvisor", origin: foreign, jobs_at_check: 16, br_latam_at_check: 1}
+  - {slug: cockroachlabs, name: "Cockroach Labs", origin: foreign, jobs_at_check: 11, br_latam_at_check: 1}
+  - {slug: aptoslabs, name: "Aptos", origin: foreign, jobs_at_check: 7, br_latam_at_check: 1}
+  - {slug: twindo, name: "Twindo", origin: foreign, jobs_at_check: 7, br_latam_at_check: 1}
+  - {slug: udemy, name: "Udemy", origin: foreign, jobs_at_check: 3, br_latam_at_check: 1}
+  - {slug: rdstation, name: "RD Station", origin: br, jobs_at_check: 1, br_latam_at_check: 1}
   - {slug: anthropic, name: "Anthropic", origin: foreign, jobs_at_check: 634, br_latam_at_check: 0}
-  - {slug: arco, name: "Arco", origin: br, jobs_at_check: 380, br_latam_at_check: 0}
-  - {slug: bitwarden, name: "Bitwarden", origin: foreign, jobs_at_check: 40, br_latam_at_check: 0}
-  - {slug: blip, name: "Blip", origin: br, jobs_at_check: 2, br_latam_at_check: 0}
-  - {slug: calendly, name: "Calendly", origin: foreign, jobs_at_check: 4, br_latam_at_check: 0}
-  - {slug: circleci, name: "CircleCI", origin: foreign, jobs_at_check: 15, br_latam_at_check: 0}
   - {slug: cloudflare, name: "Cloudflare", origin: foreign, jobs_at_check: 532, br_latam_at_check: 0}
-  - {slug: discord, name: "Discord", origin: foreign, jobs_at_check: 30, br_latam_at_check: 0}
-  - {slug: dropbox, name: "Dropbox", origin: foreign, jobs_at_check: 51, br_latam_at_check: 0}
-  - {slug: grafanalabs, name: "Grafana Labs", origin: foreign, jobs_at_check: 137, br_latam_at_check: 0}
-  - {slug: gusto, name: "Gusto", origin: foreign, jobs_at_check: 85, br_latam_at_check: 0}
-  - {slug: instacart, name: "Instacart", origin: foreign, jobs_at_check: 97, br_latam_at_check: 0}
-  - {slug: intercom, name: "Intercom", origin: foreign, jobs_at_check: 135, br_latam_at_check: 0}
-  - {slug: lattice, name: "Lattice", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
-  - {slug: launchdarkly, name: "LaunchDarkly", origin: foreign, jobs_at_check: 35, br_latam_at_check: 0}
-  - {slug: mercury, name: "Mercury", origin: foreign, jobs_at_check: 67, br_latam_at_check: 0}
-  - {slug: mixpanel, name: "Mixpanel", origin: foreign, jobs_at_check: 41, br_latam_at_check: 0}
-  - {slug: monzo, name: "Monzo", origin: foreign, jobs_at_check: 55, br_latam_at_check: 0}
-  - {slug: mozilla, name: "Mozilla", origin: foreign, jobs_at_check: 153, br_latam_at_check: 0}
-  - {slug: n26, name: "N26", origin: foreign, jobs_at_check: 27, br_latam_at_check: 0}
-  - {slug: netlify, name: "Netlify", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: arco, name: "Arco", origin: br, jobs_at_check: 380, br_latam_at_check: 0}
   - {slug: okta, name: "Okta", origin: foreign, jobs_at_check: 360, br_latam_at_check: 0}
-  - {slug: planetscale, name: "PlanetScale", origin: foreign, jobs_at_check: 7, br_latam_at_check: 0}
-  - {slug: reddit, name: "Reddit", origin: foreign, jobs_at_check: 149, br_latam_at_check: 0}
+  - {slug: toast, name: "Toast", origin: foreign, jobs_at_check: 296, br_latam_at_check: 0}
+  - {slug: affirm, name: "Affirm", origin: foreign, jobs_at_check: 218, br_latam_at_check: 0}
+  - {slug: fivetran, name: "Fivetran", origin: foreign, jobs_at_check: 200, br_latam_at_check: 0}
+  - {slug: riotgames, name: "Riot Games", origin: foreign, jobs_at_check: 198, br_latam_at_check: 0}
+  - {slug: block, name: "Block", origin: foreign, jobs_at_check: 183, br_latam_at_check: 0}
+  - {slug: wolt, name: "Wolt", origin: foreign, jobs_at_check: 183, br_latam_at_check: 0}
+  - {slug: scopely, name: "Scopely", origin: foreign, jobs_at_check: 165, br_latam_at_check: 0}
   - {slug: robinhood, name: "Robinhood", origin: foreign, jobs_at_check: 162, br_latam_at_check: 0}
   - {slug: scaleai, name: "Scale AI", origin: foreign, jobs_at_check: 158, br_latam_at_check: 0}
+  - {slug: mozilla, name: "Mozilla", origin: foreign, jobs_at_check: 153, br_latam_at_check: 0}
+  - {slug: reddit, name: "Reddit", origin: foreign, jobs_at_check: 149, br_latam_at_check: 0}
+  - {slug: grafanalabs, name: "Grafana Labs", origin: foreign, jobs_at_check: 137, br_latam_at_check: 0}
+  - {slug: intercom, name: "Intercom", origin: foreign, jobs_at_check: 135, br_latam_at_check: 0}
+  - {slug: klaviyo, name: "Klaviyo", origin: foreign, jobs_at_check: 124, br_latam_at_check: 0}
+  - {slug: asana, name: "Asana", origin: foreign, jobs_at_check: 107, br_latam_at_check: 0}
+  - {slug: justworks, name: "Justworks", origin: foreign, jobs_at_check: 100, br_latam_at_check: 0}
+  - {slug: instacart, name: "Instacart", origin: foreign, jobs_at_check: 97, br_latam_at_check: 0}
   - {slug: tailscale, name: "Tailscale", origin: foreign, jobs_at_check: 87, br_latam_at_check: 0}
-  - {slug: typeform, name: "Typeform", origin: foreign, jobs_at_check: 6, br_latam_at_check: 0}
+  - {slug: gusto, name: "Gusto", origin: foreign, jobs_at_check: 85, br_latam_at_check: 0}
+  - {slug: jfrog, name: "JFrog", origin: foreign, jobs_at_check: 85, br_latam_at_check: 0}
   - {slug: vercel, name: "Vercel", origin: foreign, jobs_at_check: 85, br_latam_at_check: 0}
-  - {slug: wikimedia, name: "Wikimedia", origin: foreign, jobs_at_check: 13, br_latam_at_check: 0}
-  - {slug: wise, name: "Wise", origin: foreign, jobs_at_check: 18, br_latam_at_check: 0}
+  - {slug: sigmacomputing, name: "Sigma Computing", origin: foreign, jobs_at_check: 84, br_latam_at_check: 0}
+  - {slug: togetherai, name: "Together AI", origin: foreign, jobs_at_check: 80, br_latam_at_check: 0}
+  - {slug: chime, name: "Chime", origin: foreign, jobs_at_check: 76, br_latam_at_check: 0}
+  - {slug: faire, name: "Faire", origin: foreign, jobs_at_check: 71, br_latam_at_check: 0}
+  - {slug: mercury, name: "Mercury", origin: foreign, jobs_at_check: 67, br_latam_at_check: 0}
+  - {slug: tanium, name: "Tanium", origin: foreign, jobs_at_check: 66, br_latam_at_check: 0}
+  - {slug: neo4j, name: "Neo4j", origin: foreign, jobs_at_check: 59, br_latam_at_check: 0}
+  - {slug: humaninterest, name: "Human Interest", origin: foreign, jobs_at_check: 58, br_latam_at_check: 0}
+  - {slug: monzo, name: "Monzo", origin: foreign, jobs_at_check: 55, br_latam_at_check: 0}
+  - {slug: duolingo, name: "Duolingo", origin: foreign, jobs_at_check: 54, br_latam_at_check: 0}
+  - {slug: twitch, name: "Twitch", origin: foreign, jobs_at_check: 54, br_latam_at_check: 0}
+  - {slug: dropbox, name: "Dropbox", origin: foreign, jobs_at_check: 51, br_latam_at_check: 0}
+  - {slug: fastly, name: "Fastly", origin: foreign, jobs_at_check: 51, br_latam_at_check: 0}
+  - {slug: contentful, name: "Contentful", origin: foreign, jobs_at_check: 49, br_latam_at_check: 0}
+  - {slug: pagerduty, name: "PagerDuty", origin: foreign, jobs_at_check: 49, br_latam_at_check: 0}
+  - {slug: huntress, name: "Huntress Labs", origin: foreign, jobs_at_check: 43, br_latam_at_check: 0}
+  - {slug: newrelic, name: "New Relic", origin: foreign, jobs_at_check: 42, br_latam_at_check: 0}
+  - {slug: coalition, name: "Coalition Technologies", origin: foreign, jobs_at_check: 41, br_latam_at_check: 0}
+  - {slug: mixpanel, name: "Mixpanel", origin: foreign, jobs_at_check: 41, br_latam_at_check: 0}
+  - {slug: bitwarden, name: "Bitwarden", origin: foreign, jobs_at_check: 40, br_latam_at_check: 0}
+  - {slug: snorkelai, name: "Snorkel AI", origin: foreign, jobs_at_check: 39, br_latam_at_check: 0}
+  - {slug: cabify, name: "Cabify", origin: foreign, jobs_at_check: 38, br_latam_at_check: 0}
+  - {slug: blockchain, name: "Blockchain.com", origin: foreign, jobs_at_check: 37, br_latam_at_check: 0}
+  - {slug: fireblocks, name: "Fireblocks", origin: foreign, jobs_at_check: 37, br_latam_at_check: 0}
+  - {slug: bitpanda, name: "Bitpanda", origin: foreign, jobs_at_check: 36, br_latam_at_check: 0}
+  - {slug: launchdarkly, name: "LaunchDarkly", origin: foreign, jobs_at_check: 35, br_latam_at_check: 0}
   - {slug: wizeline, name: "Wizeline", origin: foreign, jobs_at_check: 35, br_latam_at_check: 0}
+  - {slug: torq, name: "Torq", origin: foreign, jobs_at_check: 33, br_latam_at_check: 0}
+  - {slug: fourhands, name: "FourHands", origin: foreign, jobs_at_check: 31, br_latam_at_check: 0}
+  - {slug: vonage, name: "Vonage", origin: foreign, jobs_at_check: 31, br_latam_at_check: 0}
+  - {slug: bandwidth, name: "Bandwidth", origin: foreign, jobs_at_check: 30, br_latam_at_check: 0}
+  - {slug: discord, name: "Discord", origin: foreign, jobs_at_check: 30, br_latam_at_check: 0}
+  - {slug: tines, name: "Tines", origin: foreign, jobs_at_check: 28, br_latam_at_check: 0}
+  - {slug: cultureamp, name: "Culture Amp", origin: foreign, jobs_at_check: 27, br_latam_at_check: 0}
+  - {slug: hp, name: "HP", origin: foreign, jobs_at_check: 27, br_latam_at_check: 0}
+  - {slug: n26, name: "N26", origin: foreign, jobs_at_check: 27, br_latam_at_check: 0}
+  - {slug: algolia, name: "Algolia", origin: foreign, jobs_at_check: 25, br_latam_at_check: 0}
+  - {slug: stockx, name: "StockX", origin: foreign, jobs_at_check: 24, br_latam_at_check: 0}
+  - {slug: sumologic, name: "Sumo Logic", origin: foreign, jobs_at_check: 24, br_latam_at_check: 0}
+  - {slug: gemini, name: "Gemini", origin: foreign, jobs_at_check: 22, br_latam_at_check: 0}
+  - {slug: pendo, name: "Pendo", origin: foreign, jobs_at_check: 21, br_latam_at_check: 0}
+  - {slug: squarespace, name: "Squarespace", origin: foreign, jobs_at_check: 20, br_latam_at_check: 0}
+  - {slug: couchbaseinc, name: "Couchbase", origin: foreign, jobs_at_check: 19, br_latam_at_check: 0}
+  - {slug: heygen, name: "HeyGen", origin: foreign, jobs_at_check: 19, br_latam_at_check: 0}
+  - {slug: yugabyte, name: "YugabyteDB", origin: foreign, jobs_at_check: 19, br_latam_at_check: 0}
+  - {slug: assemblyai, name: "AssemblyAI", origin: foreign, jobs_at_check: 18, br_latam_at_check: 0}
+  - {slug: wise, name: "Wise", origin: foreign, jobs_at_check: 18, br_latam_at_check: 0}
+  - {slug: galileo, name: "Galileo", origin: foreign, jobs_at_check: 16, br_latam_at_check: 0}
+  - {slug: honeycomb, name: "Honeycomb.io", origin: foreign, jobs_at_check: 16, br_latam_at_check: 0}
+  - {slug: circleci, name: "CircleCI", origin: foreign, jobs_at_check: 15, br_latam_at_check: 0}
+  - {slug: lastpass, name: "LastPass", origin: foreign, jobs_at_check: 14, br_latam_at_check: 0}
+  - {slug: dashlane, name: "Dashlane", origin: foreign, jobs_at_check: 13, br_latam_at_check: 0}
+  - {slug: labelbox, name: "Labelbox", origin: foreign, jobs_at_check: 13, br_latam_at_check: 0}
+  - {slug: wikimedia, name: "Wikimedia", origin: foreign, jobs_at_check: 13, br_latam_at_check: 0}
+  - {slug: gofasti, name: "GoFasti", origin: foreign, jobs_at_check: 12, br_latam_at_check: 0}
+  - {slug: karat, name: "Karat", origin: foreign, jobs_at_check: 12, br_latam_at_check: 0}
+  - {slug: doximity, name: "Doximity", origin: foreign, jobs_at_check: 11, br_latam_at_check: 0}
+  - {slug: storyblok, name: "Storyblok", origin: foreign, jobs_at_check: 11, br_latam_at_check: 0}
+  - {slug: veracode, name: "Veracode", origin: foreign, jobs_at_check: 11, br_latam_at_check: 0}
+  - {slug: descript, name: "Descript", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
+  - {slug: didi, name: "DiDi Labs", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
+  - {slug: sureify, name: "Sureify", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
+  - {slug: airtable, name: "Airtable", origin: foreign, jobs_at_check: 7, br_latam_at_check: 0}
+  - {slug: planetscale, name: "PlanetScale", origin: foreign, jobs_at_check: 7, br_latam_at_check: 0}
+  - {slug: descope, name: "Descope", origin: foreign, jobs_at_check: 6, br_latam_at_check: 0}
+  - {slug: typeform, name: "Typeform", origin: foreign, jobs_at_check: 6, br_latam_at_check: 0}
+  - {slug: airship, name: "Airship", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: netlify, name: "Netlify", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: udio, name: "Udio", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: warp, name: "Warp", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: calendly, name: "Calendly", origin: foreign, jobs_at_check: 4, br_latam_at_check: 0}
+  - {slug: upwork, name: "Upwork", origin: foreign, jobs_at_check: 4, br_latam_at_check: 0}
+  - {slug: expel, name: "Expel", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: stabilityai, name: "Stability AI", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: stackblitz, name: "StackBlitz (Bolt.new)", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: treasuryprime, name: "Treasury Prime", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: blip, name: "Blip", origin: br, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: jetbrains, name: "JetBrains", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: lattice, name: "Lattice", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: medium, name: "Medium", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
 lever:
+  - {slug: weloglobal, name: "Welo Global", origin: foreign, jobs_at_check: 477, br_latam_at_check: 138}
+  - {slug: bluelightconsulting, name: "BlueLight Consulting", origin: foreign, jobs_at_check: 750, br_latam_at_check: 105}
   - {slug: ciandt, name: "CI&T", origin: br, jobs_at_check: 115, br_latam_at_check: 92}
-  - {slug: starkbank, name: "Stark Bank", origin: br, jobs_at_check: 4, br_latam_at_check: 4}
+  - {slug: despegar, name: "Despegar", origin: foreign, jobs_at_check: 106, br_latam_at_check: 27}
+  - {slug: massive-rocket, name: "Massive Rocket", origin: foreign, jobs_at_check: 25, br_latam_at_check: 18}
+  - {slug: flashapp, name: "Flash", origin: br, jobs_at_check: 18, br_latam_at_check: 18}
+  - {slug: metabase, name: "Metabase", origin: foreign, jobs_at_check: 21, br_latam_at_check: 13}
+  - {slug: coderio, name: "Coderio", origin: foreign, jobs_at_check: 41, br_latam_at_check: 10}
+  - {slug: oowlish, name: "Oowlish", origin: br, jobs_at_check: 9, br_latam_at_check: 9}
+  - {slug: fanatee, name: "Fanatee", origin: br, jobs_at_check: 8, br_latam_at_check: 8}
   - {slug: toptal, name: "Toptal", origin: foreign, jobs_at_check: 23, br_latam_at_check: 4}
+  - {slug: handoff, name: "Handoff", origin: foreign, jobs_at_check: 10, br_latam_at_check: 4}
+  - {slug: starkbank, name: "Stark Bank", origin: br, jobs_at_check: 4, br_latam_at_check: 4}
+  - {slug: loadsmart, name: "Loadsmart", origin: foreign, jobs_at_check: 12, br_latam_at_check: 3}
+  - {slug: distru, name: "Distru", origin: foreign, jobs_at_check: 5, br_latam_at_check: 3}
+  - {slug: kpler, name: "Kpler", origin: foreign, jobs_at_check: 107, br_latam_at_check: 2}
+  - {slug: angellist, name: "AngelList", origin: foreign, jobs_at_check: 37, br_latam_at_check: 2}
+  - {slug: jumpcloud, name: "JumpCloud", origin: foreign, jobs_at_check: 34, br_latam_at_check: 2}
+  - {slug: watchguard, name: "WatchGuard", origin: foreign, jobs_at_check: 30, br_latam_at_check: 2}
+  - {slug: luxurypresence, name: "Luxury Presence", origin: foreign, jobs_at_check: 22, br_latam_at_check: 2}
+  - {slug: anchorage, name: "Anchorage", origin: foreign, jobs_at_check: 19, br_latam_at_check: 2}
   - {slug: neon, name: "Neon", origin: br, jobs_at_check: 9, br_latam_at_check: 2}
-  - {slug: kavak, name: "Kavak", origin: foreign, jobs_at_check: 5, br_latam_at_check: 1}
+  - {slug: bluecoding, name: "Blue Coding", origin: foreign, jobs_at_check: 2, br_latam_at_check: 2}
   - {slug: nium, name: "Nium", origin: foreign, jobs_at_check: 37, br_latam_at_check: 1}
+  - {slug: kavak, name: "Kavak", origin: foreign, jobs_at_check: 5, br_latam_at_check: 1}
+  - {slug: gopuff, name: "Gopuff", origin: foreign, jobs_at_check: 748, br_latam_at_check: 0}
+  - {slug: palantir, name: "Palantir", origin: foreign, jobs_at_check: 305, br_latam_at_check: 0}
+  - {slug: sonarsource, name: "SonarSource", origin: foreign, jobs_at_check: 111, br_latam_at_check: 0}
+  - {slug: spotify, name: "Spotify", origin: foreign, jobs_at_check: 98, br_latam_at_check: 0}
+  - {slug: sysdig, name: "Sysdig", origin: foreign, jobs_at_check: 34, br_latam_at_check: 0}
   - {slug: contentsquare, name: "Contentsquare", origin: foreign, jobs_at_check: 26, br_latam_at_check: 0}
+  - {slug: moonpay, name: "MoonPay", origin: foreign, jobs_at_check: 22, br_latam_at_check: 0}
+  - {slug: xepelin, name: "Xepelin", origin: foreign, jobs_at_check: 12, br_latam_at_check: 0}
+  - {slug: 100ms, name: "100ms", origin: foreign, jobs_at_check: 11, br_latam_at_check: 0}
+  - {slug: offchainlabs, name: "Offchain Labs", origin: foreign, jobs_at_check: 11, br_latam_at_check: 0}
+  - {slug: quantummetric, name: "Quantum Metric", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
+  - {slug: logrocket, name: "LogRocket", origin: foreign, jobs_at_check: 8, br_latam_at_check: 0}
+  - {slug: 15five, name: "15Five", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
   - {slug: fintual, name: "Fintual", origin: foreign, jobs_at_check: 4, br_latam_at_check: 0}
   - {slug: fly, name: "Fly", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
-  - {slug: palantir, name: "Palantir", origin: foreign, jobs_at_check: 305, br_latam_at_check: 0}
-  - {slug: spotify, name: "Spotify", origin: foreign, jobs_at_check: 98, br_latam_at_check: 0}
-  - {slug: xepelin, name: "Xepelin", origin: foreign, jobs_at_check: 12, br_latam_at_check: 0}
 ashby:
   - {slug: supabase, name: "Supabase", origin: foreign, jobs_at_check: 82, br_latam_at_check: 47}
   - {slug: truelogic, name: "Truelogic", origin: foreign, jobs_at_check: 77, br_latam_at_check: 42}
   - {slug: nubank, name: "Nubank", origin: br, jobs_at_check: 108, br_latam_at_check: 36}
+  - {slug: partyhat, name: "Partyhat", origin: foreign, jobs_at_check: 21, br_latam_at_check: 18}
+  - {slug: darkroom, name: "Darkroom", origin: foreign, jobs_at_check: 36, br_latam_at_check: 15}
+  - {slug: skydropx, name: "Skydropx", origin: foreign, jobs_at_check: 27, br_latam_at_check: 13}
   - {slug: clickhouse, name: "ClickHouse", origin: foreign, jobs_at_check: 210, br_latam_at_check: 11}
+  - {slug: blackbox-strategies, name: "BlackBox Strategies", origin: foreign, jobs_at_check: 18, br_latam_at_check: 11}
   - {slug: openai, name: "OpenAI", origin: foreign, jobs_at_check: 876, br_latam_at_check: 8}
-  - {slug: railway, name: "Railway", origin: foreign, jobs_at_check: 7, br_latam_at_check: 6}
   - {slug: resend, name: "Resend", origin: foreign, jobs_at_check: 11, br_latam_at_check: 6}
+  - {slug: railway, name: "Railway", origin: foreign, jobs_at_check: 7, br_latam_at_check: 6}
+  - {slug: pyyne, name: "Pyyne", origin: foreign, jobs_at_check: 9, br_latam_at_check: 5}
+  - {slug: classpass, name: "ClassPass", origin: foreign, jobs_at_check: 54, br_latam_at_check: 4}
+  - {slug: oyster, name: "Oyster", origin: foreign, jobs_at_check: 15, br_latam_at_check: 4}
+  - {slug: airwallex, name: "Airwallex", origin: foreign, jobs_at_check: 503, br_latam_at_check: 3}
+  - {slug: snowflake, name: "Snowflake", origin: foreign, jobs_at_check: 380, br_latam_at_check: 3}
   - {slug: amplitude, name: "Amplitude", origin: foreign, jobs_at_check: 47, br_latam_at_check: 3}
-  - {slug: cursor, name: "Cursor", origin: foreign, jobs_at_check: 87, br_latam_at_check: 2}
+  - {slug: toku, name: "Toku", origin: foreign, jobs_at_check: 25, br_latam_at_check: 3}
+  - {slug: circle, name: "Circle", origin: foreign, jobs_at_check: 4, br_latam_at_check: 3}
   - {slug: elevenlabs, name: "ElevenLabs", origin: foreign, jobs_at_check: 109, br_latam_at_check: 2}
+  - {slug: cursor, name: "Cursor", origin: foreign, jobs_at_check: 87, br_latam_at_check: 2}
+  - {slug: getyourguide, name: "GetYourGuide", origin: foreign, jobs_at_check: 71, br_latam_at_check: 2}
   - {slug: snyk, name: "Snyk", origin: foreign, jobs_at_check: 35, br_latam_at_check: 2}
-  - {slug: 1password, name: "1Password", origin: foreign, jobs_at_check: 79, br_latam_at_check: 0}
-  - {slug: airbyte, name: "Airbyte", origin: foreign, jobs_at_check: 14, br_latam_at_check: 0}
-  - {slug: appcues, name: "Appcues", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
-  - {slug: buffer, name: "Buffer", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
-  - {slug: close, name: "Close", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
-  - {slug: cohere, name: "Cohere", origin: foreign, jobs_at_check: 121, br_latam_at_check: 0}
-  - {slug: deepl, name: "Deepl", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
-  - {slug: fullstory, name: "FullStory", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
-  - {slug: helpscout, name: "Help Scout", origin: foreign, jobs_at_check: 7, br_latam_at_check: 0}
-  - {slug: hightouch, name: "Hightouch", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
-  - {slug: inngest, name: "Inngest", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
-  - {slug: jobber, name: "Jobber", origin: foreign, jobs_at_check: 34, br_latam_at_check: 0}
-  - {slug: langchain, name: "LangChain", origin: foreign, jobs_at_check: 100, br_latam_at_check: 0}
-  - {slug: linear, name: "Linear", origin: foreign, jobs_at_check: 30, br_latam_at_check: 0}
-  - {slug: miro, name: "Miro", origin: foreign, jobs_at_check: 12, br_latam_at_check: 0}
-  - {slug: modal, name: "Modal", origin: foreign, jobs_at_check: 53, br_latam_at_check: 0}
-  - {slug: n8n, name: "n8n", origin: foreign, jobs_at_check: 77, br_latam_at_check: 0}
-  - {slug: neon, name: "Neon", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
+  - {slug: alternativepayments, name: "Alternative Payments", origin: foreign, jobs_at_check: 10, br_latam_at_check: 2}
+  - {slug: olly-olly, name: "Olly Olly", origin: foreign, jobs_at_check: 9, br_latam_at_check: 2}
+  - {slug: reap, name: "Reap", origin: foreign, jobs_at_check: 8, br_latam_at_check: 2}
+  - {slug: fs-studio, name: "FS Studio", origin: foreign, jobs_at_check: 7, br_latam_at_check: 2}
+  - {slug: testgorilla, name: "TestGorilla", origin: foreign, jobs_at_check: 3, br_latam_at_check: 2}
+  - {slug: zed, name: "Zed", origin: foreign, jobs_at_check: 2, br_latam_at_check: 2}
+  - {slug: clera, name: "Clera", origin: foreign, jobs_at_check: 286, br_latam_at_check: 1}
+  - {slug: hopper, name: "Hopper", origin: foreign, jobs_at_check: 33, br_latam_at_check: 1}
+  - {slug: tigerdata, name: "Tiger Data", origin: foreign, jobs_at_check: 2, br_latam_at_check: 1}
+  - {slug: belvo, name: "Belvo", origin: foreign, jobs_at_check: 1, br_latam_at_check: 1}
+  - {slug: ramp, name: "Ramp", origin: foreign, jobs_at_check: 183, br_latam_at_check: 0}
   - {slug: notion, name: "Notion", origin: foreign, jobs_at_check: 174, br_latam_at_check: 0}
-  - {slug: outschool, name: "Outschool", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
   - {slug: perplexity, name: "Perplexity", origin: foreign, jobs_at_check: 150, br_latam_at_check: 0}
   - {slug: plaid, name: "Plaid", origin: foreign, jobs_at_check: 144, br_latam_at_check: 0}
-  - {slug: plain, name: "Plain", origin: foreign, jobs_at_check: 6, br_latam_at_check: 0}
-  - {slug: posthog, name: "PostHog", origin: foreign, jobs_at_check: 9, br_latam_at_check: 0}
-  - {slug: ramp, name: "Ramp", origin: foreign, jobs_at_check: 183, br_latam_at_check: 0}
-  - {slug: redis, name: "Redis", origin: foreign, jobs_at_check: 29, br_latam_at_check: 0}
+  - {slug: preply, name: "Preply", origin: foreign, jobs_at_check: 127, br_latam_at_check: 0}
+  - {slug: cohere, name: "Cohere", origin: foreign, jobs_at_check: 121, br_latam_at_check: 0}
+  - {slug: kong, name: "Kong", origin: foreign, jobs_at_check: 121, br_latam_at_check: 0}
+  - {slug: baseten, name: "Baseten", origin: foreign, jobs_at_check: 112, br_latam_at_check: 0}
+  - {slug: fireworks, name: "Fireworks", origin: foreign, jobs_at_check: 103, br_latam_at_check: 0}
+  - {slug: langchain, name: "LangChain", origin: foreign, jobs_at_check: 100, br_latam_at_check: 0}
+  - {slug: temporal, name: "Temporal", origin: foreign, jobs_at_check: 90, br_latam_at_check: 0}
+  - {slug: 1password, name: "1Password", origin: foreign, jobs_at_check: 79, br_latam_at_check: 0}
+  - {slug: n8n, name: "n8n", origin: foreign, jobs_at_check: 77, br_latam_at_check: 0}
+  - {slug: vanta, name: "Vanta", origin: foreign, jobs_at_check: 61, br_latam_at_check: 0}
+  - {slug: suno, name: "Suno", origin: foreign, jobs_at_check: 58, br_latam_at_check: 0}
+  - {slug: modal, name: "Modal", origin: foreign, jobs_at_check: 53, br_latam_at_check: 0}
+  - {slug: clickup, name: "ClickUp", origin: foreign, jobs_at_check: 50, br_latam_at_check: 0}
+  - {slug: hex, name: "Hex", origin: foreign, jobs_at_check: 45, br_latam_at_check: 0}
+  - {slug: surveymonkey, name: "SurveyMonkey", origin: foreign, jobs_at_check: 45, br_latam_at_check: 0}
+  - {slug: writer, name: "Writer", origin: foreign, jobs_at_check: 45, br_latam_at_check: 0}
+  - {slug: deepgram, name: "Deepgram", origin: foreign, jobs_at_check: 40, br_latam_at_check: 0}
+  - {slug: kayak, name: "Kayak", origin: foreign, jobs_at_check: 40, br_latam_at_check: 0}
+  - {slug: relayfi, name: "Relay", origin: foreign, jobs_at_check: 40, br_latam_at_check: 0}
+  - {slug: sentry, name: "Sentry", origin: foreign, jobs_at_check: 40, br_latam_at_check: 0}
   - {slug: render, name: "Render", origin: foreign, jobs_at_check: 39, br_latam_at_check: 0}
   - {slug: replit, name: "Replit", origin: foreign, jobs_at_check: 38, br_latam_at_check: 0}
-  - {slug: runway, name: "Runway", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: jobber, name: "Jobber", origin: foreign, jobs_at_check: 34, br_latam_at_check: 0}
   - {slug: sanity, name: "Sanity", origin: foreign, jobs_at_check: 32, br_latam_at_check: 0}
-  - {slug: sentry, name: "Sentry", origin: foreign, jobs_at_check: 40, br_latam_at_check: 0}
-  - {slug: synthesia, name: "Synthesia", origin: foreign, jobs_at_check: 22, br_latam_at_check: 0}
-  - {slug: temporal, name: "Temporal", origin: foreign, jobs_at_check: 90, br_latam_at_check: 0}
   - {slug: thoughtworks, name: "Thoughtworks", origin: foreign, jobs_at_check: 32, br_latam_at_check: 0}
+  - {slug: coder, name: "Coder", origin: foreign, jobs_at_check: 31, br_latam_at_check: 0}
+  - {slug: linear, name: "Linear", origin: foreign, jobs_at_check: 30, br_latam_at_check: 0}
   - {slug: webflow, name: "Webflow", origin: foreign, jobs_at_check: 30, br_latam_at_check: 0}
+  - {slug: redis, name: "Redis", origin: foreign, jobs_at_check: 29, br_latam_at_check: 0}
+  - {slug: supercell, name: "Supercell", origin: foreign, jobs_at_check: 28, br_latam_at_check: 0}
+  - {slug: workos, name: "WorkOS", origin: foreign, jobs_at_check: 26, br_latam_at_check: 0}
+  - {slug: paxos, name: "Paxos", origin: foreign, jobs_at_check: 25, br_latam_at_check: 0}
+  - {slug: anyscale, name: "Anyscale", origin: foreign, jobs_at_check: 24, br_latam_at_check: 0}
+  - {slug: drata, name: "Drata", origin: foreign, jobs_at_check: 23, br_latam_at_check: 0}
+  - {slug: astronomer, name: "Astronomer", origin: foreign, jobs_at_check: 22, br_latam_at_check: 0}
+  - {slug: synthesia, name: "Synthesia", origin: foreign, jobs_at_check: 22, br_latam_at_check: 0}
+  - {slug: patreon, name: "Patreon", origin: foreign, jobs_at_check: 21, br_latam_at_check: 0}
+  - {slug: poshmark, name: "Poshmark", origin: foreign, jobs_at_check: 21, br_latam_at_check: 0}
+  - {slug: substack, name: "Substack", origin: foreign, jobs_at_check: 20, br_latam_at_check: 0}
+  - {slug: iterable, name: "Iterable", origin: foreign, jobs_at_check: 19, br_latam_at_check: 0}
+  - {slug: ledger, name: "Ledger", origin: foreign, jobs_at_check: 19, br_latam_at_check: 0}
+  - {slug: warp, name: "Warp", origin: foreign, jobs_at_check: 19, br_latam_at_check: 0}
+  - {slug: alchemy, name: "Alchemy", origin: foreign, jobs_at_check: 17, br_latam_at_check: 0}
+  - {slug: pika, name: "Pika", origin: foreign, jobs_at_check: 17, br_latam_at_check: 0}
+  - {slug: opusclip, name: "OpusClip", origin: foreign, jobs_at_check: 16, br_latam_at_check: 0}
+  - {slug: phantom, name: "Phantom", origin: foreign, jobs_at_check: 16, br_latam_at_check: 0}
+  - {slug: airbyte, name: "Airbyte", origin: foreign, jobs_at_check: 14, br_latam_at_check: 0}
+  - {slug: miro, name: "Miro", origin: foreign, jobs_at_check: 12, br_latam_at_check: 0}
+  - {slug: zilliz, name: "Zilliz", origin: foreign, jobs_at_check: 12, br_latam_at_check: 0}
+  - {slug: mural, name: "Mural", origin: foreign, jobs_at_check: 11, br_latam_at_check: 0}
+  - {slug: babbel, name: "Babbel", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
+  - {slug: deepl, name: "Deepl", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
+  - {slug: fullstory, name: "FullStory", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
+  - {slug: secureframe, name: "Secureframe", origin: foreign, jobs_at_check: 10, br_latam_at_check: 0}
+  - {slug: g2i, name: "G2i", origin: foreign, jobs_at_check: 9, br_latam_at_check: 0}
+  - {slug: mystenlabs, name: "Mysten Labs", origin: foreign, jobs_at_check: 9, br_latam_at_check: 0}
+  - {slug: posthog, name: "PostHog", origin: foreign, jobs_at_check: 9, br_latam_at_check: 0}
   - {slug: zapier, name: "Zapier", origin: foreign, jobs_at_check: 9, br_latam_at_check: 0}
+  - {slug: pinecone, name: "Pinecone", origin: foreign, jobs_at_check: 8, br_latam_at_check: 0}
+  - {slug: uniswap, name: "Uniswap", origin: foreign, jobs_at_check: 8, br_latam_at_check: 0}
+  - {slug: helpscout, name: "Help Scout", origin: foreign, jobs_at_check: 7, br_latam_at_check: 0}
+  - {slug: moderntreasury, name: "Modern Treasury", origin: foreign, jobs_at_check: 6, br_latam_at_check: 0}
+  - {slug: plain, name: "Plain", origin: foreign, jobs_at_check: 6, br_latam_at_check: 0}
+  - {slug: llamaindex, name: "LlamaIndex", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: monarchmoney, name: "Monarch Money", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: motherduck, name: "MotherDuck", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: oplabs, name: "OP Labs", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: prefect, name: "Prefect", origin: foreign, jobs_at_check: 5, br_latam_at_check: 0}
+  - {slug: andela, name: "Andela", origin: foreign, jobs_at_check: 4, br_latam_at_check: 0}
+  - {slug: consensys, name: "Consensys (MetaMask)", origin: foreign, jobs_at_check: 4, br_latam_at_check: 0}
+  - {slug: flink, name: "Flink", origin: foreign, jobs_at_check: 4, br_latam_at_check: 0}
+  - {slug: close, name: "Close", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: gitbook, name: "GitBook", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: outschool, name: "Outschool", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: runway, name: "Runway", origin: foreign, jobs_at_check: 3, br_latam_at_check: 0}
+  - {slug: buffer, name: "Buffer", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: checkly, name: "Checkly", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: clerk, name: "Clerk", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: opensea, name: "OpenSea", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: weaviate, name: "Weaviate", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: wistia, name: "Wistia", origin: foreign, jobs_at_check: 2, br_latam_at_check: 0}
+  - {slug: appcues, name: "Appcues", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
+  - {slug: brainly, name: "Brainly", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
+  - {slug: bubble, name: "Bubble", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
+  - {slug: hightouch, name: "Hightouch", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
+  - {slug: inngest, name: "Inngest", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
+  - {slug: neon, name: "Neon", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
+  - {slug: synctera, name: "Synctera", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
+  - {slug: tldraw, name: "Tldraw", origin: foreign, jobs_at_check: 1, br_latam_at_check: 0}
 inhire:
   - {slug: dock, name: "Dock", origin: br, jobs_at_check: 34}
   - {slug: deal, name: "Deal Group", origin: br, jobs_at_check: 10}

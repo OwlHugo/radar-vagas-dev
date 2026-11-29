@@ -18,7 +18,7 @@ LABELS = {
     "remoteok": "Remote OK",
     "programathor": "ProgramaThor",
 }
-PUBLISHED = ("jobs-latest.json", "last-run.json")
+PUBLISHED = ("jobs-latest.json", "last-run.json", "eval.json")
 
 
 def sources_meta(last_run: dict[str, Any] | None) -> dict[str, dict[str, Any]]:
@@ -47,7 +47,7 @@ def build_site(root: Path) -> Path:
     # cache-busting: a new build always loads the new JS/CSS
     index = out / "index.html"
     html = index.read_text("utf-8")
-    for asset in ("app.js", "style.css"):
+    for asset in ("logic.js", "app.js", "style.css"):
         digest = hashlib.sha1((out / asset).read_bytes()).hexdigest()[:8]
         html = html.replace(f'"{asset}"', f'"{asset}?v={digest}"')
     index.write_text(html, "utf-8")

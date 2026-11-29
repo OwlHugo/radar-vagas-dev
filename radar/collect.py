@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import asyncio
+import gzip
 import json
 import logging
 import os
@@ -16,8 +17,9 @@ from typing import Any
 
 import yaml
 
-from radar.dedupe import dedupe
-from radar.models import Job, RawJob, RunReport, SourceResult
+from radar.ai import classify_jobs
+from radar.dedupe import dedupe, load_aliases
+from radar.models import AiStats, Job, RawJob, RunReport, SourceResult
 from radar.net import open_http
 from radar.normalize import normalize
 from radar.sources import ALL_SOURCES, RunContext
@@ -52,6 +54,14 @@ def load_json(path: Path, default: Any) -> Any:
 def write_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def write_jsonl(path: Path, rows: list[dict[str, Any]]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    opener = gzip.open if path.suffix == ".gz" else open
+    with opener(path, "wt", encoding="utf-8") as fh:
+        for row in rows:
+            fh.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
 def iso_week(d: date) -> str:
@@ -168,6 +178,10 @@ async def collect(
             all_raws = await inhire_enrich(http, all_raws)
         except Exception as exc:
             log.warning("inhire enrichment failed: %r", exc)
+    # Raw postings, texts included, for ``radar eval``. Kept out of git (.cache/ is ignored):
+    # full posting texts never go to the published data.
+    raw_dump = Path(os.environ.get("RADAR_DUMP_RAW") or root / ".cache" / "raw-latest.jsonl.gz")
+    write_jsonl(raw_dump, [r.model_dump(mode="json") for r in all_raws])
 
     tenants = set(state.get("inhire_tenants") or [])
     for raw in all_raws:
@@ -178,6 +192,7 @@ async def collect(
 
     blocked = blocklist_pattern(os.environ.get("RADAR_BLOCKLIST"))
     jobs: list[Job] = []
+    raw_by_url: dict[str, RawJob] = {}
     kept: Counter[str] = Counter()
     for raw in all_raws:
         try:
@@ -190,17 +205,29 @@ async def collect(
         if job.id in first_seen:
             job.first_seen = min(job.first_seen, first_seen[job.id])
         jobs.append(job)
+        raw_by_url[raw.url] = raw
         kept[raw.source] += 1
     for res in results:
         res.kept = kept.get(res.source, 0)
 
-    unique = dedupe(jobs)
+    unique = dedupe(jobs, load_aliases(root / "config" / "company_aliases.yaml"))
     dump_path = os.environ.get("RADAR_DUMP_PREDEDUPE")
     if dump_path:  # debugging aid: normalized jobs before dedupe
         write_json(Path(dump_path), [j.model_dump(mode="json") for j in jobs])
     for job in unique:
         if job.id in first_seen:
             job.first_seen = min(job.first_seen, first_seen[job.id])
+
+    def raw_for(job: Job) -> RawJob | None:
+        """The posting text with the most to read among the merged sources."""
+        raws = [raw_by_url[u] for u in job.urls.values() if u in raw_by_url]
+        return max(raws, key=lambda r: len(r.description), default=None)
+
+    try:
+        ai_stats = await classify_jobs(unique, raw_for, data_dir / "ai-cache.json")
+    except Exception as exc:  # the AI is an extra: never lose a run because of it
+        log.warning("AI classification failed: %r", exc)
+        ai_stats = AiStats(status="unavailable", note=f"{type(exc).__name__}: {exc}"[:300])
 
     finished_at = datetime.now(UTC).isoformat(timespec="seconds")
     order = {n: i for i, n in enumerate(ALL_SOURCES)}
@@ -211,6 +238,7 @@ async def collect(
         sources=results,
         total_before_dedupe=len(jobs),
         total_after_dedupe=len(unique),
+        ai=ai_stats,
     )
 
     write_json(
@@ -248,4 +276,12 @@ def format_report(report: RunReport) -> str:
         lines.append(f"{r.source:<14}{status:<9}{r.raw:>6}{r.kept:>6}{r.seconds:>8.1f}  {note}")
     lines.append(f"total before dedupe: {report.total_before_dedupe}")
     lines.append(f"total after dedupe:  {report.total_after_dedupe}")
+    ai = report.ai
+    who = f"{ai.provider}:{ai.model}" if ai.provider else "none"
+    lines.append(
+        f"AI classification: {ai.status} (provider {who}; {ai.classified} classified, "
+        f"{ai.cached} from cache, {ai.failed} left to rules, {ai.calls} calls)"
+    )
+    if ai.note:
+        lines.append(f"AI note: {ai.note}")
     return "\n".join(lines)

@@ -1,0 +1,81 @@
+{
+ "generated_at": "2026-11-29T18:05:44+00:00",
+ "gold_total": 200,
+ "found": 200,
+ "rules": {
+  "n": 190,
+  "accuracy": {
+   "contract": 0.958,
+   "level": 0.884,
+   "area": 0.721,
+   "workplace": 0.958,
+   "english": 0.821,
+   "origin": 0.753
+  },
+  "unknown_share": {
+   "contract": 0.579,
+   "level": 0.2,
+   "area": 0.237,
+   "workplace": 0.068,
+   "english": 0.0,
+   "origin": 0.153
+  },
+  "techs": {
+   "precision": 0.797,
+   "recall": 0.902,
+   "f1": 0.846,
+   "exact": 0.532
+  }
+ },
+ "ai": {
+  "n": 182,
+  "accuracy": {
+   "contract": 0.709,
+   "level": 0.808,
+   "area": 0.709,
+   "workplace": 0.918,
+   "english": 0.819,
+   "origin": 0.835
+  },
+  "unknown_share": {
+   "contract": 0.319,
+   "level": 0.088,
+   "area": 0.038,
+   "workplace": 0.016,
+   "english": 0.0,
+   "origin": 0.055
+  },
+  "techs": {
+   "precision": 0.805,
+   "recall": 0.607,
+   "f1": 0.692,
+   "exact": 0.302
+  }
+ },
+ "ai_alone": {
+  "n": 182,
+  "accuracy": {
+   "contract": 0.681,
+   "level": 0.698,
+   "area": 0.676,
+   "workplace": 0.901,
+   "english": 0.637,
+   "origin": 0.582
+  },
+  "unknown_share": {
+   "contract": 0.33,
+   "level": 0.148,
+   "area": 0.077,
+   "workplace": 0.022,
+   "english": 0.0,
+   "origin": 0.258
+  },
+  "techs": {
+   "precision": 0.805,
+   "recall": 0.607,
+   "f1": 0.692,
+   "exact": 0.302
+  }
+ },
+ "ai_status": "ok (cache:qwen2.5:7b; 0 classificadas agora, 192 do cache, 0 sem resposta); no AI provider configured: rules only"
+}

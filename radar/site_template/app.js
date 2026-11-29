@@ -15,12 +15,14 @@ const LABELS = {
 };
 const FACETS = ["workplace", "contract", "level", "area", "origin", "english"];
 const PAGE = 60;
+const CAP = 3; // jobs per company in the list while "no máximo 3 por empresa" is on
 
 const state = {
   q: "", techs: new Set(), days: "", sources: new Set(),
   workplace: new Set(), contract: new Set(), level: new Set(), area: new Set(),
   origin: new Set(), english: new Set(),
   salOnly: false, salCur: "BRL", salMin: "", salMax: "", uf: "", city: "", shown: PAGE,
+  cap: true, expanded: new Set(),
 };
 
 let JOBS = [];
@@ -97,6 +99,7 @@ function writeHash() {
   if (state.salMax) p.set("max", state.salMax);
   if (state.uf) p.set("uf", state.uf);
   if (state.city) p.set("city", state.city);
+  if (!state.cap) p.set("cap", "0");
   const h = p.toString();
   history.replaceState(null, "", h ? "#" + h : location.pathname);
 }
@@ -114,6 +117,8 @@ function readHash() {
   state.salMax = p.get("max") || "";
   state.uf = p.get("uf") || "";
   state.city = p.get("city") || "";
+  state.cap = p.get("cap") !== "0";
+  state.expanded = new Set();
 }
 
 /* ---------- filter widgets ---------- */
@@ -225,7 +230,7 @@ function money(j) {
   if (j.salary_min && j.salary_max && j.salary_min !== j.salary_max) return `${sym} ${n(j.salary_min)}–${n(j.salary_max)}${per}`;
   return `${sym} ${n(j.salary_min || j.salary_max)}${per}`;
 }
-function jobItem(j) {
+function jobItem(j, hiddenSame = 0) {
   const tags = el("div", { class: "tags" });
   const add = (text, cls = "") => tags.append(el("span", { class: "tag " + cls, text }));
   if (j.workplace !== "unknown") add(LABELS.workplace[j.workplace]);
@@ -245,10 +250,18 @@ function jobItem(j) {
     // followable link back to the source listing (required by Remote OK / Remotive / Himalayas)
     tags.append(el("span", { class: "tag src" }, el("a", { href: j.urls[s] || j.url, target: "_blank", rel: "noopener", text: "via " + (meta.label || s) })));
   }
+  const co = el("div", { class: "co", text: j.company + (j.origin === "foreign" ? " · de fora" : j.origin === "br" ? " · BR" : "") });
+  if (hiddenSame) {
+    const k = companyKey(j.company);
+    co.append(" ", el("button", {
+      type: "button", class: "link more-co",
+      onclick: () => { state.expanded.add(k); update(); },
+    }, `+${hiddenSame} desta empresa`));
+  }
   return el("li", { class: "job" },
     el("div", {},
       el("h3", {}, el("a", { href: j.url, target: "_blank", rel: "noopener", text: j.title })),
-      el("div", { class: "co", text: j.company + (j.origin === "foreign" ? " · de fora" : j.origin === "br" ? " · BR" : "") })),
+      co),
     el("div", { class: "date", text: fmtDate(jobDate(j)) }),
     tags);
 }
@@ -298,10 +311,24 @@ function update() {
   bars("ch-workplace", count(list, (j) => j.workplace), { labels: LABELS.workplace });
   bars("ch-contract", count(list, (j) => j.contract), { labels: LABELS.contract });
   salaryChart(list);
+  // a chart the filter reduces to one bar says nothing: hide it
+  const redundant = redundantCharts(state, list);
+  $("card-workplace").hidden = redundant.has("workplace");
+  $("card-contract").hidden = redundant.has("contract");
 
+  const { shown, hidden } = capPerCompany(list, state.cap ? CAP : 0, state.expanded);
+  const lastOf = new Map();
+  shown.forEach((j, i) => lastOf.set(companyKey(j.company), i));
+  const page = shown.slice(0, state.shown);
   const ol = $("jobs");
-  ol.replaceChildren(...list.slice(0, state.shown).map(jobItem));
-  $("more").style.display = list.length > state.shown ? "block" : "none";
+  ol.replaceChildren(...page.map((j, i) => {
+    const k = companyKey(j.company);
+    return jobItem(j, lastOf.get(k) === i ? hidden.get(k) || 0 : 0);
+  }));
+  const nHidden = [...hidden.values()].reduce((a, b) => a + b, 0);
+  $("cap").checked = state.cap;
+  $("cap-note").textContent = nHidden ? `${nHidden.toLocaleString("pt-BR")} vagas escondidas pelo limite` : "";
+  $("more").style.display = shown.length > state.shown ? "block" : "none";
   externalLinks();
 }
 
@@ -330,13 +357,39 @@ function header(run) {
   attr.append(". Vagas remotas do Remote OK, Remotive e Himalayas aparecem com link para o anúncio original nessas fontes.");
 }
 
+/* ---------- "acerto por campo": the eval summary ---------- */
+const EVAL_FIELDS = [
+  ["contract", "Contrato"], ["level", "Nível"], ["area", "Área"], ["workplace", "Modelo"],
+  ["english", "Inglês pedido"], ["origin", "Empresa BR/fora"],
+];
+function evalBlock(ev) {
+  const box = $("eval");
+  if (!ev || !ev.rules || !ev.rules.n) { box.hidden = true; return; }
+  const pct = (v) => (v == null ? "—" : Math.round(v * 100) + "%");
+  const ai = ev.ai;
+  const rows = EVAL_FIELDS.map(([k, label]) =>
+    el("tr", {}, el("td", { text: label }), el("td", { text: pct(ev.rules.accuracy[k]) }),
+      el("td", { text: ai ? pct(ai.accuracy[k]) : "—" })));
+  rows.push(el("tr", {}, el("td", { text: "Tecnologias (F1)" }), el("td", { text: pct(ev.rules.techs.f1) }),
+    el("td", { text: ai ? pct(ai.techs.f1) : "—" })));
+  $("eval-table").replaceChildren(
+    el("thead", {}, el("tr", {}, el("th", { text: "campo" }), el("th", { text: "regras" }), el("th", { text: "regras + IA" }))),
+    el("tbody", {}, ...rows));
+  $("eval-note").textContent =
+    `Medido em ${ev.rules.n} vagas reais de um gabarito de ${ev.gold_total}, rotulado por um agente de IA vaga a vaga (não por uma pessoa). ` +
+    `Atualizado em ${new Date(ev.generated_at).toLocaleDateString("pt-BR")}. IA: ${ev.ai_status}.`;
+  box.hidden = false;
+}
+
 async function main() {
   const get = (p) => fetch(p, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-  const [jobs, run, sources] = await Promise.all([get("data/jobs-latest.json"), get("data/last-run.json"), get("data/sources.json")]);
+  const [jobs, run, sources, ev] = await Promise.all([get("data/jobs-latest.json"), get("data/last-run.json"), get("data/sources.json"), get("data/eval.json")]);
   JOBS = (jobs && jobs.jobs) || [];
   SOURCES = sources || {};
   readHash();
   header(run);
+  evalBlock(ev);
+  $("cap").addEventListener("change", (e) => { state.cap = e.target.checked; state.expanded.clear(); update(); });
   $("q").addEventListener("input", (e) => { state.q = e.target.value; state.shown = PAGE; update(); });
   $("tech-search").addEventListener("input", renderTechs);
   $("tech-clear").addEventListener("click", () => { state.techs.clear(); update(); });

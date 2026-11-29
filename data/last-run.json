@@ -1,6 +1,6 @@
 {
- "started_at": "2026-11-29T13:46:03+00:00",
- "finished_at": "2026-11-29T13:55:03+00:00",
+ "started_at": "2026-11-29T17:43:10+00:00",
+ "finished_at": "2026-11-29T17:52:33+00:00",
  "sources": [
   {
    "source": "gupy",
@@ -26,7 +26,7 @@
    "raw": 67,
    "kept": 67,
    "error": null,
-   "seconds": 506.1,
+   "seconds": 518.1,
    "skipped_reason": null
   },
   {
@@ -35,7 +35,7 @@
    "raw": 950,
    "kept": 950,
    "error": null,
-   "seconds": 229.3,
+   "seconds": 230.3,
    "skipped_reason": null
   },
   {
@@ -44,43 +44,52 @@
    "raw": 69,
    "kept": 69,
    "error": null,
-   "seconds": 24.8,
+   "seconds": 25.1,
+   "skipped_reason": null
+  },
+  {
+   "source": "geekhunter",
+   "ok": true,
+   "raw": 262,
+   "kept": 257,
+   "error": null,
+   "seconds": 157.0,
    "skipped_reason": null
   },
   {
    "source": "greenhouse",
    "ok": true,
-   "raw": 246,
-   "kept": 246,
+   "raw": 655,
+   "kept": 655,
    "error": null,
-   "seconds": 16.2,
+   "seconds": 50.5,
    "skipped_reason": null
   },
   {
    "source": "lever",
    "ok": true,
-   "raw": 66,
-   "kept": 66,
+   "raw": 163,
+   "kept": 163,
    "error": null,
-   "seconds": 16.3,
+   "seconds": 10.5,
    "skipped_reason": null
   },
   {
    "source": "ashby",
    "ok": true,
-   "raw": 82,
-   "kept": 82,
+   "raw": 98,
+   "kept": 98,
    "error": null,
-   "seconds": 10.9,
+   "seconds": 30.8,
    "skipped_reason": null
   },
   {
    "source": "himalayas",
    "ok": true,
-   "raw": 665,
-   "kept": 445,
+   "raw": 664,
+   "kept": 443,
    "error": null,
-   "seconds": 61.5,
+   "seconds": 61.6,
    "skipped_reason": null
   },
   {
@@ -107,16 +116,16 @@
    "raw": 10,
    "kept": 10,
    "error": null,
-   "seconds": 1.2,
+   "seconds": 2.0,
    "skipped_reason": null
   },
   {
    "source": "github",
    "ok": true,
-   "raw": 40,
-   "kept": 36,
+   "raw": 41,
+   "kept": 37,
    "error": null,
-   "seconds": 1.3,
+   "seconds": 1.6,
    "skipped_reason": null
   },
   {
@@ -125,7 +134,7 @@
    "raw": 33,
    "kept": 33,
    "error": null,
-   "seconds": 111.2,
+   "seconds": 111.4,
    "skipped_reason": null
   },
   {
@@ -147,6 +156,17 @@
    "skipped_reason": "missing env: JOOBLE_KEY"
   }
  ],
- "total_before_dedupe": 2011,
- "total_after_dedupe": 1656
+ "total_before_dedupe": 2789,
+ "total_after_dedupe": 2128,
+ "ai": {
+  "provider": null,
+  "model": null,
+  "status": "unavailable",
+  "note": "github-models:openai/gpt-4.1-mini: not an API answer: text/plain 'OK\\r\\n'",
+  "cached": 0,
+  "classified": 0,
+  "failed": 1734,
+  "calls": 0,
+  "seconds": 0.8
+ }
 }

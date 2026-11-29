@@ -86,23 +86,32 @@
   </aside>
 
   <section class="content">
-    <div class="summary"><span id="count">0</span> vagas no recorte</div>
+    <div class="summary"><span id="count">0</span> vagas no recorte
+      <label class="check cap"><input type="checkbox" id="cap" checked> no máximo 3 por empresa</label>
+      <small id="cap-note"></small></div>
     <div class="charts">
       <figure class="card"><figcaption>Top tecnologias</figcaption><div id="ch-tech" class="bars"></div></figure>
-      <figure class="card"><figcaption>Remoto × híbrido × presencial</figcaption><div id="ch-workplace" class="bars"></div></figure>
-      <figure class="card"><figcaption>CLT × PJ × contractor</figcaption><div id="ch-contract" class="bars"></div></figure>
+      <figure class="card" id="card-workplace"><figcaption>Remoto × híbrido × presencial</figcaption><div id="ch-workplace" class="bars"></div></figure>
+      <figure class="card" id="card-contract"><figcaption>CLT × PJ × contractor</figcaption><div id="ch-contract" class="bars"></div></figure>
       <figure class="card"><figcaption>Faixa salarial <small id="ch-sal-note"></small></figcaption><div id="ch-salary" class="bars"></div></figure>
     </div>
     <ol class="jobs" id="jobs"></ol>
     <button class="more" id="more" type="button">mostrar mais</button>
+    <section class="card eval" id="eval" hidden aria-labelledby="eval-h">
+      <h2 id="eval-h">Acerto por campo</h2>
+      <table id="eval-table"></table>
+      <p class="hint" id="eval-note"></p>
+    </section>
   </section>
 </main>
 
 <footer class="foot">
   <p id="attribution"></p>
   <p>Cada vaga leva ao anúncio original. O radar guarda só título, empresa, local, tags e link — nunca o texto do anúncio.
-     Classificação por regras; quando a regra não tem certeza, aparece "desconhecido".</p>
+     Classificação por regras, completada por IA quando há um provedor configurado (o campo que a fonte informa de forma estruturada vale mais que a IA);
+     sem certeza, aparece "desconhecido".</p>
 </footer>
+<script src="logic.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

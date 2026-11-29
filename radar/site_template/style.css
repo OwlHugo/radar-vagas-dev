@@ -101,7 +101,7 @@ input:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px v
 .content { padding: 20px 28px; min-width: 0; }
 .summary { color: var(--muted); margin-bottom: 12px; }
 .summary span { color: var(--text); font-weight: 600; font-size: 16px; font-variant-numeric: tabular-nums; }
-.charts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 18px; align-items: start; }
+.charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-bottom: 18px; align-items: start; }
 .card {
   margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 14px;
@@ -137,9 +137,20 @@ figcaption { font-size: 12px; color: var(--muted); margin-bottom: 10px; font-wei
 .foot { border-top: 1px solid var(--line); padding: 18px 28px; color: var(--muted); font-size: 12px; }
 .foot a { color: var(--accent); }
 
-@media (max-width: 1100px) { .charts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 1100px) { .charts { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); } }
 @media (max-width: 760px) {
   .layout { grid-template-columns: 1fr; }
   .filters { border-right: 0; border-bottom: 1px solid var(--line); }
   .top { flex-direction: column; align-items: flex-start; }
 }
+
+.summary .cap { display: inline-flex; margin-left: 14px; font-size: 12px; color: var(--muted); }
+.summary small { color: var(--muted); margin-left: 8px; }
+.job .co .more-co { font-size: 12px; }
+.card[hidden], .eval[hidden] { display: none; }
+.eval { margin-top: 18px; padding: 14px 16px; }
+.eval h2 { margin: 0 0 10px; font-size: 14px; }
+.eval table { border-collapse: collapse; font-size: 13px; }
+.eval th, .eval td { padding: 4px 18px 4px 0; text-align: left; font-variant-numeric: tabular-nums; }
+.eval th { color: var(--muted); font-weight: 500; }
+.eval .hint { margin: 10px 0 0; color: var(--muted); font-size: 12px; }

@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  models: read # GitHub Models for the AI layer (retired by GitHub on 2026-07-30; checked each run)
 
 concurrency:
   group: collect
@@ -23,9 +24,15 @@ jobs:
           enable-cache: true
       - name: Install
         run: uv sync --frozen
+      - name: AI provider check (one real call)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: uv run radar ai-check | tee ai-check.txt
       - name: Collect
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
           JOOBLE_KEY: ${{ secrets.JOOBLE_KEY }}
@@ -33,6 +40,13 @@ jobs:
           RADAR_BLOCKLIST: ${{ secrets.RADAR_BLOCKLIST }}
         shell: bash # bash -eo pipefail: a failed collect fails the step even through tee
         run: uv run radar collect | tee collect-report.txt
+      - name: Eval (accuracy per field against eval/gold.jsonl)
+        # measuring must never cost the weekly data: a failure here only shows in the summary
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: uv run radar eval | tee eval-summary.txt
       - name: Build site
         run: uv run radar build-site
       - name: Run report
@@ -42,12 +56,20 @@ jobs:
             echo '```'
             cat collect-report.txt
             echo '```'
+            echo '## AI provider check'
+            echo '```'
+            cat ai-check.txt
+            echo '```'
+            echo '## Eval'
+            echo '```'
+            cat eval-summary.txt 2>/dev/null || echo "eval did not run"
+            echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
       - name: Commit data
         run: |
           git config user.name "radar-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
+          git add data/ eval/report.md
           if git diff --cached --quiet; then
             echo "no data changes"
           else

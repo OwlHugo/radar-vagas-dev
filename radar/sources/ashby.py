@@ -10,8 +10,8 @@ from radar.sources.ats import AtsSource, company_origin, salary_period
 from radar.sources.base import parse_date
 
 _ASHBY_EMPLOYMENT = {
-    "FullTime": "",
-    "PartTime": "",
+    "FullTime": "full-time",
+    "PartTime": "part-time",
     "Intern": "internship",
     "Contract": "contractor",
     "Temporary": "contractor",

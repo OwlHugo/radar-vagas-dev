@@ -1,0 +1,30 @@
+# Company aliases for duplicate detection: brands, parent companies and the spellings the
+# sources use for the same employer. Keys are the name shown on the page; values are other
+# names seen for it. Matching ignores case, accents, punctuation and suffixes (Ltda, Inc...).
+# Names that only add words to a shorter one ("Stefanini Latam" / "Stefanini") are grouped
+# automatically and do not need to be listed here.
+aliases:
+  CI&T: [ciandt, "CI and T", "CI & T"]
+  Newfold Digital: [HostGator, Bluehost, "Network Solutions", "Web.com", "Register.com", "Domain.com"]
+  Wellhub: [Gympass, "Wellhub (Gympass)"]
+  Encora: [encora10, "Encora Inc"]
+  Stefanini: ["Stefanini Group", "Stefanini Latam", "Stefanini Brasil"]
+  BlueLight Consulting: [Bluelight, bluelightconsulting]
+  Compass UOL: [Compasso, "Compasso UOL", "UOL Compass"]
+  Zé Delivery: ["Ze Delivery", "Zé Delivery (AB InBev)"]
+  BEES: ["BEES (AB InBev)"]
+  iFood: [ifoodcarreiras, "iFood Carreiras"]
+  Hotmart: [hotmartcareersbr, "Hotmart Careers"]
+  XP Inc.: [xpinc, "XP Investimentos", candidaturasdirecionadasxpinc]
+  Inter: ["Inter Carreiras", "Banco Inter", "Inter&Co"]
+  Nubank: [Nu, "Nu Pagamentos", "Nu Holdings"]
+  PicPay: ["PicPay Bank"]
+  Mercado Livre: [MercadoLibre, "Mercado Libre", "Mercado Pago"]
+  DB1 Group: [DB1, "DB1/ANYMARKET", "DB1 Global Software"]
+  Conexa Saúde: [CONEXA, "Conexa"]
+  Tether: ["Tether Operations Limited"]
+  ília: [ilia, "ília Digital", "ilia digital"]
+  Blip: [blip-global, "Take Blip"]
+  Loka: ["Loka, Inc", lokainc]
+  N-iX: [nix]
+  xAI: [SpaceXSI]
