@@ -1,6 +1,6 @@
 {
- "started_at": "2026-11-30T01:07:12+00:00",
- "finished_at": "2026-11-30T01:14:26+00:00",
+ "started_at": "2026-11-30T21:57:58+00:00",
+ "finished_at": "2026-11-30T22:05:02+00:00",
  "sources": [
   {
    "source": "gupy",
@@ -25,18 +25,18 @@
   {
    "source": "recrutei",
    "ok": true,
-   "raw": 67,
-   "kept": 67,
+   "raw": 63,
+   "kept": 63,
    "error": null,
-   "seconds": 392.7,
+   "seconds": 389.6,
    "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "vagas123",
    "ok": true,
-   "raw": 993,
-   "kept": 993,
+   "raw": 996,
+   "kept": 996,
    "error": null,
    "seconds": 219.3,
    "carried": 0,
@@ -45,28 +45,28 @@
   {
    "source": "inhire",
    "ok": true,
-   "raw": 69,
-   "kept": 69,
+   "raw": 68,
+   "kept": 68,
    "error": null,
-   "seconds": 25.1,
+   "seconds": 24.6,
    "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "geekhunter",
    "ok": true,
-   "raw": 262,
-   "kept": 257,
+   "raw": 252,
+   "kept": 247,
    "error": null,
-   "seconds": 155.4,
+   "seconds": 153.6,
    "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "greenhouse",
    "ok": true,
-   "raw": 655,
-   "kept": 655,
+   "raw": 646,
+   "kept": 646,
    "error": null,
    "seconds": 50.3,
    "carried": 0,
@@ -75,30 +75,30 @@
   {
    "source": "lever",
    "ok": true,
-   "raw": 193,
-   "kept": 193,
+   "raw": 191,
+   "kept": 191,
    "error": null,
-   "seconds": 9.4,
+   "seconds": 24.4,
    "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "ashby",
    "ok": true,
-   "raw": 98,
-   "kept": 98,
+   "raw": 92,
+   "kept": 92,
    "error": null,
-   "seconds": 30.5,
+   "seconds": 30.6,
    "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "himalayas",
    "ok": true,
-   "raw": 663,
-   "kept": 441,
+   "raw": 679,
+   "kept": 405,
    "error": null,
-   "seconds": 61.5,
+   "seconds": 69.8,
    "carried": 0,
    "skipped_reason": null
   },
@@ -108,17 +108,17 @@
    "raw": 6,
    "kept": 5,
    "error": null,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "remotive",
    "ok": true,
-   "raw": 9,
-   "kept": 4,
+   "raw": 8,
+   "kept": 3,
    "error": null,
-   "seconds": 6.1,
+   "seconds": 6.2,
    "carried": 0,
    "skipped_reason": null
   },
@@ -128,15 +128,15 @@
    "raw": 10,
    "kept": 10,
    "error": null,
-   "seconds": 2.3,
+   "seconds": 1.2,
    "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "github",
    "ok": true,
-   "raw": 41,
-   "kept": 37,
+   "raw": 35,
+   "kept": 33,
    "error": null,
    "seconds": 1.3,
    "carried": 0,
@@ -148,7 +148,7 @@
    "raw": 33,
    "kept": 33,
    "error": null,
-   "seconds": 111.3,
+   "seconds": 111.5,
    "carried": 0,
    "skipped_reason": null
   },
@@ -173,8 +173,8 @@
    "skipped_reason": null
   }
  ],
- "total_before_dedupe": 2862,
- "total_after_dedupe": 2158,
+ "total_before_dedupe": 2792,
+ "total_after_dedupe": 2124,
  "ai": {
   "provider": null,
   "model": null,
@@ -182,7 +182,7 @@
   "note": "github-models:openai/gpt-4.1-mini: not an API answer: text/plain 'OK\\r\\n'",
   "cached": 0,
   "classified": 0,
-  "failed": 1738,
+  "failed": 1692,
   "calls": 0,
   "seconds": 0.3
  }

@@ -1,7 +1,7 @@
 {
  "week": "2026-49",
  "weeks_known": 2,
- "companies_with_jobs": 702,
+ "companies_with_jobs": 699,
  "by_open": [
   {
    "company": "CI&T",
@@ -11,7 +11,7 @@
   },
   {
    "company": "NTT DATA",
-   "jobs": 82,
+   "jobs": 83,
    "origin": "unknown",
    "weeks": 2
   },
@@ -29,7 +29,7 @@
   },
   {
    "company": "Stefanini",
-   "jobs": 39,
+   "jobs": 42,
    "origin": "br",
    "weeks": 2
   },
@@ -41,19 +41,25 @@
   },
   {
    "company": "BRQ",
-   "jobs": 29,
+   "jobs": 28,
    "origin": "br",
    "weeks": 2
   },
   {
-   "company": "Alpaca",
+   "company": "VENHA SER #SANGUELARANJA",
    "jobs": 24,
+   "origin": "br",
+   "weeks": 1
+  },
+  {
+   "company": "Alpaca",
+   "jobs": 23,
    "origin": "foreign",
    "weeks": 2
   },
   {
    "company": "Truelogic",
-   "jobs": 24,
+   "jobs": 21,
    "origin": "foreign",
    "weeks": 2
   },
@@ -68,12 +74,6 @@
    "jobs": 20,
    "origin": "br",
    "weeks": 2
-  },
-  {
-   "company": "VENHA SER #SANGUELARANJA",
-   "jobs": 20,
-   "origin": "br",
-   "weeks": 1
   },
   {
    "company": "iFood",
@@ -91,6 +91,12 @@
    "company": "Supabase",
    "jobs": 18,
    "origin": "foreign",
+   "weeks": 2
+  },
+  {
+   "company": "Dock",
+   "jobs": 17,
+   "origin": "br",
    "weeks": 2
   },
   {
@@ -106,24 +112,6 @@
    "weeks": 2
   },
   {
-   "company": "Compass UOL",
-   "jobs": 16,
-   "origin": "br",
-   "weeks": 2
-  },
-  {
-   "company": "DB1 Group",
-   "jobs": 16,
-   "origin": "br",
-   "weeks": 2
-  },
-  {
-   "company": "Dock",
-   "jobs": 16,
-   "origin": "br",
-   "weeks": 2
-  },
-  {
    "company": "Encora",
    "jobs": 16,
    "origin": "foreign",
@@ -142,6 +130,12 @@
    "weeks": 2
   },
   {
+   "company": "DB1 Group",
+   "jobs": 15,
+   "origin": "br",
+   "weeks": 2
+  },
+  {
    "company": "Deloitte",
    "jobs": 15,
    "origin": "foreign",
@@ -151,6 +145,12 @@
    "company": "ília",
    "jobs": 15,
    "origin": "br",
+   "weeks": 2
+  },
+  {
+   "company": "AB InBev",
+   "jobs": 13,
+   "origin": "foreign",
    "weeks": 2
   }
  ],
@@ -163,7 +163,7 @@
   {
    "company": "NTT DATA",
    "weeks": 2,
-   "jobs_now": 82
+   "jobs_now": 83
   },
   {
    "company": "BTG Pactual",
@@ -178,7 +178,7 @@
   {
    "company": "Stefanini",
    "weeks": 2,
-   "jobs_now": 39
+   "jobs_now": 42
   },
   {
    "company": "Inter",
@@ -188,17 +188,17 @@
   {
    "company": "BRQ",
    "weeks": 2,
-   "jobs_now": 29
+   "jobs_now": 28
   },
   {
    "company": "Alpaca",
    "weeks": 2,
-   "jobs_now": 24
+   "jobs_now": 23
   },
   {
    "company": "Truelogic",
    "weeks": 2,
-   "jobs_now": 24
+   "jobs_now": 21
   },
   {
    "company": "C6 Bank",
@@ -226,27 +226,17 @@
    "jobs_now": 18
   },
   {
+   "company": "Dock",
+   "weeks": 2,
+   "jobs_now": 17
+  },
+  {
    "company": "Nubank",
    "weeks": 2,
    "jobs_now": 17
   },
   {
    "company": "BEES",
-   "weeks": 2,
-   "jobs_now": 16
-  },
-  {
-   "company": "Compass UOL",
-   "weeks": 2,
-   "jobs_now": 16
-  },
-  {
-   "company": "DB1 Group",
-   "weeks": 2,
-   "jobs_now": 16
-  },
-  {
-   "company": "Dock",
    "weeks": 2,
    "jobs_now": 16
   },
@@ -266,6 +256,11 @@
    "jobs_now": 15
   },
   {
+   "company": "DB1 Group",
+   "weeks": 2,
+   "jobs_now": 15
+  },
+  {
    "company": "Deloitte",
    "weeks": 2,
    "jobs_now": 15
@@ -276,19 +271,25 @@
    "jobs_now": 15
   },
   {
-   "company": "Xperteez Technology",
+   "company": "AB InBev",
    "weeks": 2,
-   "jobs_now": 14
+   "jobs_now": 13
+  },
+  {
+   "company": "Compass UOL",
+   "weeks": 2,
+   "jobs_now": 13
   }
  ],
  "aggregators_excluded": {
   "jobgether": 25,
-  "micro1": 10,
+  "micro1": 7,
   "Lemon.io": 4,
-  "Turing": 3,
   "Combine Global Recruitment": 2,
   "Micro1": 2,
+  "Turing": 2,
   "RARO RECRUTAMENTO EM TI LTDA.": 1,
-  "lemon.io": 1
+  "lemon.io": 1,
+  "turing": 1
  }
 }

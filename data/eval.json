@@ -1,142 +1,142 @@
 {
- "generated_at": "2026-11-30T01:14:28+00:00",
+ "generated_at": "2026-11-30T22:05:04+00:00",
  "gold_total": 200,
- "found": 197,
+ "found": 186,
  "rules": {
-  "n": 187,
+  "n": 176,
   "accuracy": {
-   "contract": 0.93,
-   "level": 0.877,
-   "area": 0.727,
-   "workplace": 0.957,
-   "english": 0.807,
-   "origin": 0.743
+   "contract": 0.926,
+   "level": 0.875,
+   "area": 0.722,
+   "workplace": 0.96,
+   "english": 0.795,
+   "origin": 0.75
   },
   "coverage": {
-   "contract": 0.433,
-   "level": 0.791,
-   "area": 0.77,
-   "workplace": 0.93,
-   "english": 0.503,
-   "origin": 0.84
+   "contract": 0.443,
+   "level": 0.784,
+   "area": 0.761,
+   "workplace": 0.932,
+   "english": 0.477,
+   "origin": 0.847
   },
   "unknown_share": {
-   "contract": 0.567,
-   "level": 0.209,
-   "area": 0.23,
-   "workplace": 0.07,
+   "contract": 0.557,
+   "level": 0.216,
+   "area": 0.239,
+   "workplace": 0.068,
    "english": 0.0,
-   "origin": 0.16
+   "origin": 0.153
   },
   "techs": {
-   "precision": 0.786,
-   "recall": 0.877,
-   "f1": 0.829,
-   "exact": 0.519
+   "precision": 0.796,
+   "recall": 0.857,
+   "f1": 0.825,
+   "exact": 0.517
   }
  },
  "ai": {
-  "n": 84,
+  "n": 77,
   "accuracy": {
-   "contract": 0.964,
+   "contract": 0.961,
    "level": 0.857,
-   "area": 0.69,
-   "workplace": 0.952,
-   "english": 0.869,
+   "area": 0.701,
+   "workplace": 0.961,
+   "english": 0.896,
    "origin": 0.857
   },
   "coverage": {
-   "contract": 0.536,
-   "level": 0.75,
-   "area": 0.952,
-   "workplace": 0.905,
-   "english": 0.464,
-   "origin": 0.988
+   "contract": 0.545,
+   "level": 0.74,
+   "area": 0.961,
+   "workplace": 0.922,
+   "english": 0.442,
+   "origin": 0.987
   },
   "unknown_share": {
-   "contract": 0.464,
-   "level": 0.25,
-   "area": 0.048,
-   "workplace": 0.095,
+   "contract": 0.455,
+   "level": 0.26,
+   "area": 0.039,
+   "workplace": 0.078,
    "english": 0.0,
-   "origin": 0.012
+   "origin": 0.013
   },
   "techs": {
-   "precision": 0.817,
-   "recall": 0.943,
-   "f1": 0.876,
-   "exact": 0.548
+   "precision": 0.81,
+   "recall": 0.94,
+   "f1": 0.87,
+   "exact": 0.545
   }
  },
  "ai_alone": {
-  "n": 84,
+  "n": 77,
   "accuracy": {
    "contract": 0.571,
-   "level": 0.69,
-   "area": 0.619,
-   "workplace": 0.869,
-   "english": 0.667,
-   "origin": 0.619
+   "level": 0.727,
+   "area": 0.623,
+   "workplace": 0.883,
+   "english": 0.662,
+   "origin": 0.636
   },
   "coverage": {
    "contract": 0.857,
-   "level": 0.81,
-   "area": 0.952,
-   "workplace": 0.988,
-   "english": 0.155,
-   "origin": 0.821
+   "level": 0.818,
+   "area": 0.961,
+   "workplace": 0.987,
+   "english": 0.156,
+   "origin": 0.805
   },
   "unknown_share": {
    "contract": 0.143,
-   "level": 0.19,
-   "area": 0.048,
-   "workplace": 0.012,
+   "level": 0.182,
+   "area": 0.039,
+   "workplace": 0.013,
    "english": 0.0,
-   "origin": 0.179
+   "origin": 0.195
   },
   "techs": {
-   "precision": 0.833,
-   "recall": 0.594,
-   "f1": 0.694,
+   "precision": 0.816,
+   "recall": 0.589,
+   "f1": 0.684,
    "exact": 0.286
   }
  },
- "ai_status": "partial (cache:qwen2.5:7b; 0 classificadas agora, 88 do cache, 99 sem resposta); github-models:openai/gpt-4.1-mini: not an API answer: text/plain 'OK\\r\\n'",
+ "ai_status": "partial (cache:qwen2.5:7b; 0 classificadas agora, 81 do cache, 92 sem resposta); github-models:openai/gpt-4.1-mini: not an API answer: text/plain 'OK\\r\\n'",
  "ai_fields": [
   "area",
   "origin"
  ],
  "rules_same": {
-  "n": 84,
+  "n": 77,
   "accuracy": {
-   "contract": 0.964,
+   "contract": 0.961,
    "level": 0.857,
-   "area": 0.714,
-   "workplace": 0.952,
-   "english": 0.869,
+   "area": 0.727,
+   "workplace": 0.961,
+   "english": 0.896,
    "origin": 0.857
   },
   "coverage": {
-   "contract": 0.536,
-   "level": 0.75,
-   "area": 0.702,
-   "workplace": 0.905,
-   "english": 0.464,
-   "origin": 0.976
+   "contract": 0.545,
+   "level": 0.74,
+   "area": 0.688,
+   "workplace": 0.922,
+   "english": 0.442,
+   "origin": 0.974
   },
   "unknown_share": {
-   "contract": 0.464,
-   "level": 0.25,
-   "area": 0.298,
-   "workplace": 0.095,
+   "contract": 0.455,
+   "level": 0.26,
+   "area": 0.312,
+   "workplace": 0.078,
    "english": 0.0,
-   "origin": 0.024
+   "origin": 0.026
   },
   "techs": {
-   "precision": 0.817,
-   "recall": 0.943,
-   "f1": 0.876,
-   "exact": 0.548
+   "precision": 0.81,
+   "recall": 0.94,
+   "f1": 0.87,
+   "exact": 0.545
   }
  }
 }

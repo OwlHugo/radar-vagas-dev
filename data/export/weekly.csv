@@ -136,70 +136,70 @@ week,dimension,value,count
 2026-48,source,hackernews,10
 2026-48,source,remotive,4
 2026-48,source,remoteok,2
-2026-49,total,all,2158
-2026-49,tech,Python,624
-2026-49,tech,AWS,539
-2026-49,tech,SQL,444
-2026-49,tech,Java,422
-2026-49,tech,TypeScript,343
-2026-49,tech,React,318
-2026-49,tech,Kubernetes,307
-2026-49,tech,PostgreSQL,298
-2026-49,tech,Azure,287
-2026-49,tech,JavaScript,265
-2026-49,tech,Docker,258
-2026-49,tech,GCP,218
-2026-49,tech,LLM,213
-2026-49,tech,.NET,205
-2026-49,tech,Node.js,200
-2026-49,tech,Go,190
+2026-49,total,all,2124
+2026-49,tech,Python,599
+2026-49,tech,AWS,511
+2026-49,tech,SQL,430
+2026-49,tech,Java,419
+2026-49,tech,TypeScript,340
+2026-49,tech,React,320
+2026-49,tech,Kubernetes,299
+2026-49,tech,PostgreSQL,295
+2026-49,tech,Azure,280
+2026-49,tech,JavaScript,264
+2026-49,tech,Docker,254
+2026-49,tech,GCP,214
+2026-49,tech,LLM,202
+2026-49,tech,.NET,201
+2026-49,tech,Node.js,197
+2026-49,tech,Go,183
 2026-49,tech,Spring,171
-2026-49,tech,C#,169
-2026-49,tech,Kafka,166
-2026-49,tech,Terraform,160
-2026-49,tech,Angular,156
-2026-49,tech,Linux,131
-2026-49,tech,MySQL,126
-2026-49,tech,SQL Server,120
-2026-49,tech,Spark,100
-2026-49,tech,MongoDB,99
-2026-49,tech,RabbitMQ,96
+2026-49,tech,C#,166
+2026-49,tech,Kafka,161
+2026-49,tech,Angular,159
+2026-49,tech,Terraform,151
+2026-49,tech,Linux,127
+2026-49,tech,MySQL,123
+2026-49,tech,SQL Server,122
+2026-49,tech,MongoDB,100
+2026-49,tech,Spark,96
+2026-49,tech,RabbitMQ,92
+2026-49,tech,Redis,90
 2026-49,tech,Kotlin,89
-2026-49,tech,Redis,88
-2026-49,tech,Oracle,81
-2026-49,tech,Android,76
-2026-49,tech,Databricks,75
-2026-49,tech,React Native,64
-2026-49,tech,iOS,61
-2026-49,tech,Vue.js,61
-2026-49,tech,Playwright,58
-2026-49,tech,PHP,58
-2026-49,tech,C++,56
+2026-49,tech,Oracle,84
+2026-49,tech,Android,75
+2026-49,tech,Databricks,68
+2026-49,tech,Vue.js,63
+2026-49,tech,React Native,63
+2026-49,tech,iOS,62
+2026-49,tech,Playwright,57
 2026-49,tech,GraphQL,56
-2026-49,tech,LangChain,54
-2026-49,tech,Airflow,47
+2026-49,tech,PHP,55
+2026-49,tech,C++,55
+2026-49,tech,LangChain,49
+2026-49,tech,Airflow,48
 2026-49,tech,Elasticsearch,47
 2026-49,tech,Next.js,45
-2026-49,tech,Selenium,45
-2026-49,tech,Rust,44
-2026-49,tech,Ruby,43
+2026-49,tech,Selenium,44
+2026-49,tech,Rust,43
 2026-49,tech,Snowflake,43
-2026-49,tech,Power BI,41
-2026-49,tech,Cypress,40
-2026-49,tech,NestJS,36
-2026-49,tech,PyTorch,36
+2026-49,tech,Ruby,40
+2026-49,tech,Power BI,39
+2026-49,tech,Cypress,38
+2026-49,tech,NestJS,35
 2026-49,tech,Salesforce,34
-2026-49,tech,FastAPI,34
 2026-49,tech,Flutter,33
-2026-49,tech,Django,29
-2026-49,tech,Swift,29
-2026-49,tech,dbt,29
-2026-49,tech,Scala,23
-2026-49,tech,Laravel,21
-2026-49,tech,Rails,21
-2026-49,tech,TensorFlow,21
-2026-49,tech,Flask,16
+2026-49,tech,Swift,32
+2026-49,tech,FastAPI,31
+2026-49,tech,PyTorch,31
+2026-49,tech,dbt,30
+2026-49,tech,Django,26
+2026-49,tech,Laravel,22
+2026-49,tech,Scala,22
+2026-49,tech,Rails,20
+2026-49,tech,TensorFlow,20
 2026-49,tech,Pandas,16
+2026-49,tech,Flask,15
 2026-49,tech,Tailwind,15
 2026-49,tech,Unity,13
 2026-49,tech,Svelte,8
@@ -210,66 +210,67 @@ week,dimension,value,count
 2026-49,tech,Dart,5
 2026-49,tech,SAP ABAP,4
 2026-49,tech,Express,4
-2026-49,area,unknown,433
-2026-49,area,backend,412
-2026-49,area,fullstack,307
-2026-49,area,data,264
-2026-49,area,ai-ml,208
-2026-49,area,devops,185
-2026-49,area,qa,125
-2026-49,area,frontend,92
-2026-49,area,mobile,89
-2026-49,area,security,35
+2026-49,area,unknown,432
+2026-49,area,backend,405
+2026-49,area,fullstack,306
+2026-49,area,data,258
+2026-49,area,ai-ml,189
+2026-49,area,devops,186
+2026-49,area,qa,120
+2026-49,area,frontend,93
+2026-49,area,mobile,91
+2026-49,area,security,36
 2026-49,area,embedded,4
 2026-49,area,games,4
-2026-49,level,senior,947
+2026-49,level,senior,923
 2026-49,level,unknown,463
-2026-49,level,mid,396
-2026-49,level,lead,262
-2026-49,level,junior,77
-2026-49,level,intern,13
-2026-49,workplace,remote,1241
+2026-49,level,mid,392
+2026-49,level,lead,254
+2026-49,level,junior,78
+2026-49,level,intern,14
+2026-49,workplace,remote,1211
 2026-49,workplace,onsite,385
-2026-49,workplace,unknown,270
+2026-49,workplace,unknown,266
 2026-49,workplace,hybrid,262
-2026-49,contract,unknown,1248
-2026-49,contract,clt,612
-2026-49,contract,pj,158
-2026-49,contract,contractor,127
+2026-49,contract,unknown,1211
+2026-49,contract,clt,619
+2026-49,contract,pj,161
+2026-49,contract,contractor,120
 2026-49,contract,internship,13
-2026-49,origin,br,1143
-2026-49,origin,foreign,617
-2026-49,origin,unknown,398
-2026-49,english,unknown,1229
-2026-49,english,yes,920
-2026-49,english,no,9
+2026-49,origin,br,1149
+2026-49,origin,foreign,598
+2026-49,origin,unknown,377
+2026-49,english,unknown,1223
+2026-49,english,yes,891
+2026-49,english,no,10
 2026-49,salary_band,BRL/month 6000-10000,42
-2026-49,salary_band,BRL/month 10000-15000,24
+2026-49,salary_band,BRL/month 10000-15000,23
 2026-49,salary_band,BRL/month 0-3000,18
-2026-49,salary_band,USD/year 160000-200000,17
-2026-49,salary_band,USD/year 30000-60000,15
-2026-49,salary_band,BRL/month 3000-6000,14
-2026-49,salary_band,USD/year 120000-160000,12
+2026-49,salary_band,USD/year 120000-160000,16
+2026-49,salary_band,BRL/month 3000-6000,15
+2026-49,salary_band,USD/year 160000-200000,13
+2026-49,salary_band,USD/year 30000-60000,13
 2026-49,salary_band,USD/year 60000-90000,12
-2026-49,salary_band,USD/year 200000+,7
 2026-49,salary_band,BRL/month 15000-20000,7
+2026-49,salary_band,USD/year 200000+,6
+2026-49,salary_band,USD/year 0-30000,4
 2026-49,salary_band,BRL/month 20000-30000,4
 2026-49,salary_band,BRL/month 30000+,4
 2026-49,salary_band,USD/year 90000-120000,3
-2026-49,salary_band,USD/year 0-30000,3
 2026-49,currency,BRL,113
-2026-49,currency,USD,69
+2026-49,currency,USD,67
+2026-49,currency,EUR,1
 2026-49,currency,MXN,1
-2026-49,source,vagas123,867
-2026-49,source,greenhouse,509
-2026-49,source,himalayas,417
-2026-49,source,geekhunter,235
-2026-49,source,lever,105
-2026-49,source,ashby,87
-2026-49,source,inhire,60
-2026-49,source,recrutei,37
-2026-49,source,github,33
+2026-49,source,vagas123,875
+2026-49,source,greenhouse,505
+2026-49,source,himalayas,383
+2026-49,source,geekhunter,226
+2026-49,source,lever,103
+2026-49,source,ashby,84
+2026-49,source,inhire,59
+2026-49,source,recrutei,35
 2026-49,source,programathor,33
+2026-49,source,github,30
 2026-49,source,hackernews,10
 2026-49,source,remoteok,4
-2026-49,source,remotive,4
+2026-49,source,remotive,3
