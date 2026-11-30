@@ -130,9 +130,8 @@ uv run pytest -q       # HTTP mocked with respx, fixtures recorded from real res
 
 - `.github/workflows/ci.yml`: ruff, mypy and pytest on every push and pull request.
 - `.github/workflows/collect.yml`: every Monday 09:00 UTC (and on demand) runs `collect` and
-  `build-site`, updates the alert issues, commits `data/` as a bot and uploads `site/` as an
-  artifact. GitHub Pages is off
-  while the repository is private.
+  `build-site`, updates the alert issues, commits `data/` as a bot and publishes `site/` on
+  GitHub Pages: https://owlhugo.github.io/radar-vagas-dev/
 
 - The collect is resilient per source: slow hosts get a longer timeout and more retries
   (`radar/net.py`), and a source that fails keeps the jobs it brought earlier in the same

@@ -8,6 +8,8 @@ on:
 permissions:
   contents: write
   issues: write # job alerts: one issue per profile in config/alerts.yaml
+  pages: write
+  id-token: write
   models: read # GitHub Models for the AI layer (retired by GitHub on 2026-07-30; checked each run)
 
 concurrency:
@@ -86,12 +88,18 @@ jobs:
             git commit -m "data: weekly collect $(date -u +%Y-%m-%d)"
             git push
           fi
-      # GitHub Pages stays off while the repo is private: the built page is kept as an artifact.
-      - uses: actions/upload-artifact@v7
-        # The account's artifact storage quota can be full while the repo is private;
-        # the data is already committed above, so a failed upload must not fail the run.
-        continue-on-error: true
+      # Publish the built page on GitHub Pages.
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
-          name: site
           path: site/
-          retention-days: 30
+
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
