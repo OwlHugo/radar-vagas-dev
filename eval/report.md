@@ -1,6 +1,6 @@
 # Acerto da classificação
 
-Gerado em 2026-11-30T00:36:43+00:00 por `uv run radar eval`.
+Gerado em 2026-11-30T01:03:17+00:00 por `uv run radar eval`.
 
 Gabarito: 200 vagas reais em `eval/gold.jsonl`, estratificadas por fonte e rotuladas por um agente de IA lendo vaga a vaga (não por uma pessoa). Encontradas na última coleta: 197; medidas (vaga de dev aberta no Brasil segundo o gabarito): 187.
 

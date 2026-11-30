@@ -1,6 +1,6 @@
 {
- "started_at": "2026-11-30T00:27:32+00:00",
- "finished_at": "2026-11-30T00:36:41+00:00",
+ "started_at": "2026-11-30T00:53:34+00:00",
+ "finished_at": "2026-11-30T01:03:14+00:00",
  "sources": [
   {
    "source": "gupy",
@@ -28,7 +28,7 @@
    "raw": 67,
    "kept": 67,
    "error": null,
-   "seconds": 513.6,
+   "seconds": 533.1,
    "carried": 0,
    "skipped_reason": null
   },
@@ -38,7 +38,7 @@
    "raw": 993,
    "kept": 993,
    "error": null,
-   "seconds": 219.3,
+   "seconds": 219.2,
    "carried": 0,
    "skipped_reason": null
   },
@@ -48,7 +48,7 @@
    "raw": 69,
    "kept": 69,
    "error": null,
-   "seconds": 24.7,
+   "seconds": 24.8,
    "carried": 0,
    "skipped_reason": null
   },
@@ -58,7 +58,7 @@
    "raw": 262,
    "kept": 257,
    "error": null,
-   "seconds": 153.7,
+   "seconds": 154.0,
    "carried": 0,
    "skipped_reason": null
   },
@@ -78,7 +78,7 @@
    "raw": 193,
    "kept": 193,
    "error": null,
-   "seconds": 20.8,
+   "seconds": 15.5,
    "carried": 0,
    "skipped_reason": null
   },
@@ -98,14 +98,14 @@
    "raw": 663,
    "kept": 441,
    "error": null,
-   "seconds": 88.6,
+   "seconds": 61.5,
    "carried": 0,
    "skipped_reason": null
   },
   {
    "source": "remoteok",
    "ok": true,
-   "raw": 5,
+   "raw": 6,
    "kept": 5,
    "error": null,
    "seconds": 0.6,
@@ -128,7 +128,7 @@
    "raw": 10,
    "kept": 10,
    "error": null,
-   "seconds": 1.1,
+   "seconds": 1.4,
    "carried": 0,
    "skipped_reason": null
   },
@@ -138,7 +138,7 @@
    "raw": 41,
    "kept": 37,
    "error": null,
-   "seconds": 1.0,
+   "seconds": 1.4,
    "carried": 0,
    "skipped_reason": null
   },
@@ -164,13 +164,13 @@
   },
   {
    "source": "jooble",
-   "ok": true,
+   "ok": false,
    "raw": 0,
    "kept": 0,
-   "error": null,
-   "seconds": 0.0,
+   "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://br.jooble.org/api/***'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+   "seconds": 1.0,
    "carried": 0,
-   "skipped_reason": "missing env: JOOBLE_KEY"
+   "skipped_reason": null
   }
  ],
  "total_before_dedupe": 2862,
@@ -184,6 +184,6 @@
   "classified": 0,
   "failed": 1738,
   "calls": 0,
-  "seconds": 0.1
+  "seconds": 0.2
  }
 }

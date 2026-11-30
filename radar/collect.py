@@ -38,6 +38,15 @@ ENV_KEYS = (
 SOURCE_TIMEOUT_S = float(os.environ.get("RADAR_SOURCE_TIMEOUT", "900"))
 
 
+def _redact(text: str) -> str:
+    """Error text goes to the public data/ folder: drop any key that sits in it (Jooble puts it in the URL)."""
+    for key in ENV_KEYS:
+        value = os.environ.get(key)
+        if value:
+            text = text.replace(value, "***")
+    return text
+
+
 def load_yaml(path: Path) -> dict[str, Any]:
     if not path.exists():
         return {}
@@ -121,8 +130,8 @@ async def _run_source(name: str, ctx: RunContext, http: Any) -> tuple[SourceResu
         async with asyncio.timeout(SOURCE_TIMEOUT_S):
             raws = await source.fetch()
     except Exception as exc:  # one source failing must not stop the others
-        log.warning("source %s failed: %r", name, exc)
-        reason = f"{type(exc).__name__}: {exc}".strip()[:300]
+        log.warning("source %s failed: %s", name, _redact(repr(exc)))
+        reason = _redact(f"{type(exc).__name__}: {exc}").strip()[:300]
         return SourceResult(
             source=name, ok=False, error=reason, seconds=round(time.monotonic() - started, 1)
         ), []
@@ -257,7 +266,7 @@ async def collect(
         ai_stats = await classify_jobs(unique, raw_for, data_dir / "ai-cache.json")
     except Exception as exc:  # the AI is an extra: never lose a run because of it
         log.warning("AI classification failed: %r", exc)
-        ai_stats = AiStats(status="unavailable", note=f"{type(exc).__name__}: {exc}"[:300])
+        ai_stats = AiStats(status="unavailable", note=_redact(f"{type(exc).__name__}: {exc}")[:300])
 
     finished_at = datetime.now(UTC).isoformat(timespec="seconds")
     order = {n: i for i, n in enumerate(ALL_SOURCES)}
