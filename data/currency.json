@@ -5,67 +5,67 @@
   "source": "Banco Central do Brasil, PTAX (cotação de venda)",
   "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/aplicacao"
  },
- "total_jobs": 1541,
- "with_salary": 161,
+ "total_jobs": 2158,
+ "with_salary": 183,
  "groups": [
   {
    "currency": "BRL",
-   "jobs": 91,
-   "median_monthly": 9000.0,
+   "jobs": 113,
+   "median_monthly": 8000.0,
    "top_techs": [
     [
      "SQL",
-     26
+     30
     ],
     [
      "AWS",
-     24
+     29
     ],
     [
      "Python",
-     20
+     26
     ],
     [
      "Azure",
-     18
-    ],
-    [
-     "Java",
-     17
+     19
     ],
     [
      "JavaScript",
-     16
+     19
+    ],
+    [
+     "Java",
+     18
     ],
     [
      "TypeScript",
-     14
+     17
+    ],
+    [
+     "React",
+     16
+    ],
+    [
+     "Docker",
+     15
     ],
     [
      "Angular",
      14
-    ],
-    [
-     "Docker",
-     14
-    ],
-    [
-     "React",
-     13
     ]
    ],
-   "english_required_pct": 19.8,
-   "p25_monthly": 6450.0,
-   "p75_monthly": 12000.0,
+   "english_required_pct": 20.4,
+   "p25_monthly": 5000.0,
+   "p75_monthly": 11000.0,
    "levels": {
-    "unknown": 30,
-    "senior": 23,
-    "mid": 18,
-    "lead": 9,
-    "junior": 8,
-    "intern": 3
+    "unknown": 34,
+    "senior": 27,
+    "mid": 24,
+    "lead": 13,
+    "junior": 11,
+    "intern": 4
    },
-   "median_monthly_brl": 9000.0
+   "median_monthly_brl": 8000.0
   },
   {
    "currency": "USD",
@@ -74,11 +74,11 @@
    "top_techs": [
     [
      "Python",
-     34
+     35
     ],
     [
      "TypeScript",
-     22
+     23
     ],
     [
      "React",
@@ -94,7 +94,11 @@
     ],
     [
      "JavaScript",
-     12
+     13
+    ],
+    [
+     "Java",
+     11
     ],
     [
      "Kubernetes",
@@ -105,10 +109,6 @@
      11
     ],
     [
-     "Java",
-     10
-    ],
-    [
      "Docker",
      9
     ]
@@ -117,8 +117,8 @@
    "p25_monthly": 4583.33,
    "p75_monthly": 15120.0,
    "levels": {
-    "senior": 29,
-    "mid": 26,
+    "senior": 30,
+    "mid": 25,
     "lead": 9,
     "unknown": 3,
     "junior": 2

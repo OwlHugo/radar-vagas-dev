@@ -1,30 +1,30 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-11-30",
  "license": "docs/dados-abertos.md",
  "files": [
   {
    "name": "jobs.csv",
    "what": "vagas da última coleta (campos do modelo + link, sem texto)",
-   "rows": 1541,
-   "bytes": 413912
+   "rows": 2158,
+   "bytes": 575731
   },
   {
    "name": "jobs.parquet",
    "what": "as mesmas vagas, em Parquet",
-   "rows": 1541,
-   "bytes": 128258
+   "rows": 2158,
+   "bytes": 177140
   },
   {
    "name": "weekly.csv",
    "what": "contagens por semana (tecnologia, área, nível, modelo, contrato, ...)",
-   "rows": 137,
-   "bytes": 3766
+   "rows": 274,
+   "bytes": 7516
   },
   {
    "name": "weekly.parquet",
    "what": "as mesmas contagens, em Parquet",
-   "rows": 137,
-   "bytes": 3297
+   "rows": 274,
+   "bytes": 3863
   }
  ]
 }
