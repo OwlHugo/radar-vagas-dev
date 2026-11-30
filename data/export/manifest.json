@@ -12,7 +12,7 @@
    "name": "jobs.parquet",
    "what": "as mesmas vagas, em Parquet",
    "rows": 2158,
-   "bytes": 177140
+   "bytes": 177131
   },
   {
    "name": "weekly.csv",

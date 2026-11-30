@@ -1,34 +1,34 @@
 # Acerto da classificação
 
-Gerado em 2026-11-30T01:03:17+00:00 por `uv run radar eval`.
+Gerado em 2026-11-30T01:14:28+00:00 por `uv run radar eval`.
 
 Gabarito: 200 vagas reais em `eval/gold.jsonl`, estratificadas por fonte e rotuladas por um agente de IA lendo vaga a vaga (não por uma pessoa). Encontradas na última coleta: 197; medidas (vaga de dev aberta no Brasil segundo o gabarito): 187.
 
-Todas as colunas medem as mesmas vagas: as que têm resposta da IA no cache (`data/ai-eval-cache.json`), 85 vagas. Regras + IA usa o limite padrão: a IA só preenche área, empresa BR/fora quando as regras deixaram "desconhecido".
+Todas as colunas medem as mesmas vagas: as que têm resposta da IA no cache (`data/ai-eval-cache.json`), 84 vagas. Regras + IA usa o limite padrão: a IA só preenche área, empresa BR/fora quando as regras deixaram "desconhecido".
 
 Acerto = respostas certas ÷ todas as vagas medidas (um "desconhecido" conta como erro; no inglês, como "não pedido"). Cobertura = vagas com resposta diferente de "desconhecido".
 
 | campo | regras: acerto | regras: cobertura | regras + IA: acerto | regras + IA: cobertura | só IA: acerto | só IA: cobertura |
 |---|---|---|---|---|---|---|
-| contrato | 96% | 53% | 96% | 53% | 56% | 86% |
-| nível | 86% | 75% | 86% | 75% | 68% | 81% |
-| área | 72% | 71% | 69% | 95% | 62% | 95% |
-| modelo de trabalho | 95% | 89% | 95% | 89% | 86% | 99% |
-| inglês pedido | 87% | 47% | 87% | 47% | 66% | 15% |
-| empresa BR/fora | 86% | 98% | 86% | 99% | 61% | 82% |
+| contrato | 96% | 54% | 96% | 54% | 57% | 86% |
+| nível | 86% | 75% | 86% | 75% | 69% | 81% |
+| área | 71% | 70% | 69% | 95% | 62% | 95% |
+| modelo de trabalho | 95% | 90% | 95% | 90% | 87% | 99% |
+| inglês pedido | 87% | 46% | 87% | 46% | 67% | 16% |
+| empresa BR/fora | 86% | 98% | 86% | 99% | 62% | 82% |
 
 Regras sobre todas as 187 vagas medidas (inclui as sem resposta da IA): contrato 93%, nível 88%, área 73%, modelo de trabalho 96%, inglês pedido 81%, empresa BR/fora 74%.
 
 | campo | regras | regras + IA | só IA |
 |---|---|---|---|
-| tecnologias exigidas (F1) | 88% | 88% | 70% |
+| tecnologias exigidas (F1) | 88% | 88% | 69% |
 
-Tecnologias (regras): precisão 82%, cobertura 94%, lista exata em 54% das vagas.
-Tecnologias (regras + IA): precisão 82%, cobertura 94%, lista exata em 54% das vagas.
+Tecnologias (regras): precisão 82%, cobertura 94%, lista exata em 55% das vagas.
+Tecnologias (regras + IA): precisão 82%, cobertura 94%, lista exata em 55% das vagas.
 
-Parcela respondida como "desconhecido" pelas regras: contrato 47%, nível 25%, área 29%, modelo de trabalho 11%, empresa BR/fora 2%.
+Parcela respondida como "desconhecido" pelas regras: contrato 46%, nível 25%, área 30%, modelo de trabalho 10%, empresa BR/fora 2%.
 
-IA: partial (cache:qwen2.5:7b; 0 classificadas agora, 89 do cache, 98 sem resposta); github-models:openai/gpt-4.1-mini: not an API answer: text/plain 'OK\r\n'.
+IA: partial (cache:qwen2.5:7b; 0 classificadas agora, 88 do cache, 99 sem resposta); github-models:openai/gpt-4.1-mini: not an API answer: text/plain 'OK\r\n'.
 
 Na coleta semanal do GitHub a IA não roda: o GitHub Models respondeu HTTP 200 com texto "OK" em vez de JSON, então lá a classificação é só por regras. Os números de IA acima vêm do cache de respostas do qwen2.5:7b (Ollama local), sem chamar modelo.
 
