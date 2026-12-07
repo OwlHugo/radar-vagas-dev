@@ -274,3 +274,140 @@ week,dimension,value,count
 2026-49,source,hackernews,10
 2026-49,source,remoteok,4
 2026-49,source,remotive,3
+2026-50,total,all,2155
+2026-50,tech,Python,565
+2026-50,tech,AWS,500
+2026-50,tech,Java,420
+2026-50,tech,SQL,416
+2026-50,tech,React,321
+2026-50,tech,TypeScript,311
+2026-50,tech,PostgreSQL,310
+2026-50,tech,Azure,300
+2026-50,tech,Kubernetes,299
+2026-50,tech,Docker,266
+2026-50,tech,JavaScript,248
+2026-50,tech,.NET,211
+2026-50,tech,Node.js,209
+2026-50,tech,GCP,204
+2026-50,tech,LLM,201
+2026-50,tech,C#,191
+2026-50,tech,Spring,187
+2026-50,tech,Go,179
+2026-50,tech,Kafka,174
+2026-50,tech,Angular,172
+2026-50,tech,SQL Server,139
+2026-50,tech,MySQL,139
+2026-50,tech,Terraform,135
+2026-50,tech,Linux,129
+2026-50,tech,MongoDB,121
+2026-50,tech,Redis,112
+2026-50,tech,RabbitMQ,103
+2026-50,tech,Spark,95
+2026-50,tech,Oracle,94
+2026-50,tech,Kotlin,93
+2026-50,tech,Android,74
+2026-50,tech,Databricks,68
+2026-50,tech,Vue.js,66
+2026-50,tech,React Native,66
+2026-50,tech,PHP,57
+2026-50,tech,GraphQL,56
+2026-50,tech,Playwright,51
+2026-50,tech,Elasticsearch,50
+2026-50,tech,C++,50
+2026-50,tech,iOS,49
+2026-50,tech,LangChain,44
+2026-50,tech,Next.js,44
+2026-50,tech,Cypress,44
+2026-50,tech,Selenium,43
+2026-50,tech,Airflow,42
+2026-50,tech,Ruby,38
+2026-50,tech,FastAPI,37
+2026-50,tech,Rust,35
+2026-50,tech,Power BI,34
+2026-50,tech,Django,32
+2026-50,tech,Snowflake,30
+2026-50,tech,dbt,29
+2026-50,tech,Salesforce,29
+2026-50,tech,Laravel,28
+2026-50,tech,NestJS,28
+2026-50,tech,PyTorch,26
+2026-50,tech,Swift,26
+2026-50,tech,Flutter,25
+2026-50,tech,Pandas,24
+2026-50,tech,Rails,24
+2026-50,tech,Scala,20
+2026-50,tech,Flask,19
+2026-50,tech,TensorFlow,19
+2026-50,tech,Tailwind,14
+2026-50,tech,Unity,10
+2026-50,tech,Symfony,7
+2026-50,tech,Svelte,7
+2026-50,tech,Delphi,6
+2026-50,tech,Elixir,6
+2026-50,tech,COBOL,6
+2026-50,tech,Dart,5
+2026-50,tech,SAP ABAP,5
+2026-50,tech,Express,1
+2026-50,area,unknown,442
+2026-50,area,backend,435
+2026-50,area,fullstack,319
+2026-50,area,data,258
+2026-50,area,devops,170
+2026-50,area,ai-ml,169
+2026-50,area,qa,132
+2026-50,area,frontend,99
+2026-50,area,mobile,91
+2026-50,area,security,35
+2026-50,area,embedded,3
+2026-50,area,games,2
+2026-50,level,senior,945
+2026-50,level,unknown,445
+2026-50,level,mid,417
+2026-50,level,lead,242
+2026-50,level,junior,90
+2026-50,level,intern,16
+2026-50,workplace,remote,1221
+2026-50,workplace,onsite,356
+2026-50,workplace,hybrid,298
+2026-50,workplace,unknown,280
+2026-50,contract,unknown,1163
+2026-50,contract,clt,620
+2026-50,contract,contractor,179
+2026-50,contract,pj,178
+2026-50,contract,internship,15
+2026-50,origin,br,1133
+2026-50,origin,unknown,526
+2026-50,origin,foreign,496
+2026-50,english,unknown,1407
+2026-50,english,yes,733
+2026-50,english,no,15
+2026-50,salary_band,BRL/month 6000-10000,37
+2026-50,salary_band,BRL/month 10000-15000,27
+2026-50,salary_band,BRL/month 0-3000,16
+2026-50,salary_band,BRL/month 3000-6000,15
+2026-50,salary_band,BRL/month 15000-20000,8
+2026-50,salary_band,USD/year 200000+,7
+2026-50,salary_band,USD/year 30000-60000,6
+2026-50,salary_band,USD/year 60000-90000,6
+2026-50,salary_band,USD/year 160000-200000,5
+2026-50,salary_band,BRL/month 20000-30000,5
+2026-50,salary_band,USD/year 120000-160000,3
+2026-50,salary_band,USD/year 90000-120000,3
+2026-50,salary_band,USD/year 0-30000,3
+2026-50,salary_band,BRL/month 30000+,2
+2026-50,currency,BRL,110
+2026-50,currency,USD,33
+2026-50,currency,EUR,1
+2026-50,source,vagas123,846
+2026-50,source,greenhouse,506
+2026-50,source,himalayas,418
+2026-50,source,geekhunter,218
+2026-50,source,lever,79
+2026-50,source,ashby,78
+2026-50,source,inhire,53
+2026-50,source,recrutei,45
+2026-50,source,programathor,34
+2026-50,source,github,25
+2026-50,source,hackernews,5
+2026-50,source,remotive,4
+2026-50,source,remoteok,2

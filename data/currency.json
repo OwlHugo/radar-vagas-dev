@@ -1,129 +1,129 @@
 {
  "fx": {
-  "rate": 5.5501,
-  "date": "2026-11-30",
+  "rate": 5.6706,
+  "date": "2026-12-07",
   "source": "Banco Central do Brasil, PTAX (cotação de venda)",
   "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/aplicacao"
  },
- "total_jobs": 2124,
- "with_salary": 182,
+ "total_jobs": 2155,
+ "with_salary": 144,
  "groups": [
   {
    "currency": "BRL",
-   "jobs": 113,
-   "median_monthly": 8000.0,
+   "jobs": 110,
+   "median_monthly": 8625.0,
    "top_techs": [
     [
-     "AWS",
+     "SQL",
      30
     ],
     [
-     "SQL",
-     29
+     "AWS",
+     27
     ],
     [
      "Python",
-     26
-    ],
-    [
-     "Azure",
-     20
+     24
     ],
     [
      "Java",
      19
     ],
     [
-     "JavaScript",
-     19
-    ],
-    [
-     "TypeScript",
-     17
-    ],
-    [
-     "Docker",
-     16
+     "Azure",
+     18
     ],
     [
      "React",
+     17
+    ],
+    [
+     "JavaScript",
      16
     ],
     [
      "Angular",
-     14
-    ]
-   ],
-   "english_required_pct": 20.4,
-   "p25_monthly": 5000.0,
-   "p75_monthly": 11000.0,
-   "levels": {
-    "unknown": 34,
-    "senior": 27,
-    "mid": 23,
-    "lead": 13,
-    "junior": 12,
-    "intern": 4
-   },
-   "median_monthly_brl": 8000.0
-  },
-  {
-   "currency": "USD",
-   "jobs": 67,
-   "median_monthly": 10500.0,
-   "top_techs": [
-    [
-     "Python",
-     34
+     15
     ],
     [
      "TypeScript",
-     25
-    ],
-    [
-     "JavaScript",
-     16
-    ],
-    [
-     "React",
-     16
-    ],
-    [
-     "Java",
-     14
-    ],
-    [
-     "AWS",
-     14
-    ],
-    [
-     "Go",
-     13
-    ],
-    [
-     "Kubernetes",
-     11
-    ],
-    [
-     "PostgreSQL",
-     11
+     15
     ],
     [
      "Docker",
-     10
+     15
     ]
    ],
-   "english_required_pct": 95.5,
-   "p25_monthly": 4620.0,
-   "p75_monthly": 14648.71,
+   "english_required_pct": 19.1,
+   "p25_monthly": 5125.0,
+   "p75_monthly": 11952.5,
    "levels": {
-    "senior": 29,
+    "unknown": 32,
+    "senior": 27,
     "mid": 25,
-    "lead": 9,
-    "unknown": 3,
-    "junior": 1
+    "junior": 13,
+    "lead": 8,
+    "intern": 5
    },
-   "median_monthly_brl": 58276.05
+   "median_monthly_brl": 8625.0
+  },
+  {
+   "currency": "USD",
+   "jobs": 33,
+   "median_monthly": 9166.67,
+   "top_techs": [
+    [
+     "TypeScript",
+     12
+    ],
+    [
+     "JavaScript",
+     10
+    ],
+    [
+     "React",
+     10
+    ],
+    [
+     "Go",
+     8
+    ],
+    [
+     "Python",
+     8
+    ],
+    [
+     "AWS",
+     7
+    ],
+    [
+     "Node.js",
+     7
+    ],
+    [
+     "Java",
+     6
+    ],
+    [
+     "PostgreSQL",
+     4
+    ],
+    [
+     "C++",
+     3
+    ]
+   ],
+   "english_required_pct": 90.9,
+   "p25_monthly": 4200.0,
+   "p75_monthly": 15833.33,
+   "levels": {
+    "senior": 15,
+    "mid": 6,
+    "lead": 6,
+    "junior": 4,
+    "unknown": 2
+   },
+   "median_monthly_brl": 51980.52
   }
  ]
 }

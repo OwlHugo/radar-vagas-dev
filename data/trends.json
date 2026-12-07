@@ -1,243 +1,292 @@
 {
  "weeks": [
   "2026-48",
-  "2026-49"
+  "2026-49",
+  "2026-50"
  ],
  "first_date": "2026-11-29",
  "totals": [
   1541,
-  2124
+  2124,
+  2155
  ],
  "series": {
   "Python": [
    505,
-   599
+   599,
+   565
   ],
   "AWS": [
    454,
-   511
-  ],
-  "SQL": [
-   362,
-   430
+   511,
+   500
   ],
   "Java": [
    326,
-   419
+   419,
+   420
   ],
-  "TypeScript": [
-   281,
-   340
+  "SQL": [
+   362,
+   430,
+   416
   ],
   "React": [
    249,
-   320
+   320,
+   321
   ],
-  "Kubernetes": [
-   266,
-   299
+  "TypeScript": [
+   281,
+   340,
+   311
   ],
   "PostgreSQL": [
    243,
-   295
+   295,
+   310
   ],
   "Azure": [
    241,
-   280
+   280,
+   300
   ],
-  "JavaScript": [
-   208,
-   264
+  "Kubernetes": [
+   266,
+   299,
+   299
   ],
   "Docker": [
    209,
-   254
+   254,
+   266
   ],
-  "GCP": [
-   187,
-   214
-  ],
-  "LLM": [
-   182,
-   202
+  "JavaScript": [
+   208,
+   264,
+   248
   ],
   ".NET": [
    136,
-   201
+   201,
+   211
   ],
   "Node.js": [
    147,
-   197
+   197,
+   209
   ],
-  "Go": [
-   185,
-   183
+  "GCP": [
+   187,
+   214,
+   204
   ],
-  "Spring": [
-   131,
-   171
+  "LLM": [
+   182,
+   202,
+   201
   ],
   "C#": [
    127,
-   166
+   166,
+   191
+  ],
+  "Spring": [
+   131,
+   171,
+   187
+  ],
+  "Go": [
+   185,
+   183,
+   179
   ],
   "Kafka": [
    142,
-   161
+   161,
+   174
   ],
   "Angular": [
    116,
-   159
-  ],
-  "Terraform": [
-   136,
-   151
-  ],
-  "Linux": [
-   117,
-   127
+   159,
+   172
   ],
   "MySQL": [
    106,
-   123
+   123,
+   139
   ],
   "SQL Server": [
    95,
-   122
+   122,
+   139
+  ],
+  "Terraform": [
+   136,
+   151,
+   135
+  ],
+  "Linux": [
+   117,
+   127,
+   129
   ],
   "MongoDB": [
    82,
-   100
-  ],
-  "Spark": [
-   86,
-   96
-  ],
-  "RabbitMQ": [
-   80,
-   92
+   100,
+   121
   ],
   "Redis": [
    77,
-   90
+   90,
+   112
   ],
-  "Kotlin": [
-   78,
-   89
+  "RabbitMQ": [
+   80,
+   92,
+   103
+  ],
+  "Spark": [
+   86,
+   96,
+   95
   ],
   "Oracle": [
    59,
-   84
+   84,
+   94
+  ],
+  "Kotlin": [
+   78,
+   89,
+   93
   ],
   "Android": [
    66,
-   75
+   75,
+   74
   ],
   "Databricks": [
    65,
+   68,
    68
   ],
   "React Native": [
    62,
-   63
+   63,
+   66
   ],
   "Vue.js": [
    52,
-   63
+   63,
+   66
   ],
-  "iOS": [
-   58,
-   62
-  ],
-  "Playwright": [
-   49,
+  "PHP": [
+   52,
+   55,
    57
   ],
   "GraphQL": [
    44,
+   56,
    56
+  ],
+  "Playwright": [
+   49,
+   57,
+   51
   ],
   "C++": [
    53,
-   55
+   55,
+   50
   ],
-  "PHP": [
-   52,
-   55
+  "Elasticsearch": [
+   44,
+   47,
+   50
   ],
-  "LangChain": [
-   49,
+  "iOS": [
+   58,
+   62,
    49
   ]
  },
  "movers": {
-  "from": "2026-48",
-  "to": "2026-49",
+  "from": "2026-49",
+  "to": "2026-50",
   "up": [
    {
-    "tech": ".NET",
-    "prev": 136,
-    "last": 201,
-    "share_pp": 0.64,
-    "change_pct": 47.8
+    "tech": "C#",
+    "prev": 166,
+    "last": 191,
+    "share_pp": 1.05,
+    "change_pct": 15.1
    },
    {
-    "tech": "Flutter",
-    "prev": 19,
-    "last": 33,
-    "share_pp": 0.32,
-    "change_pct": 73.7
+    "tech": "Redis",
+    "prev": 90,
+    "last": 112,
+    "share_pp": 0.96,
+    "change_pct": 24.4
    },
    {
-    "tech": "Oracle",
-    "prev": 59,
-    "last": 84,
-    "share_pp": 0.13,
-    "change_pct": 42.4
+    "tech": "MongoDB",
+    "prev": 100,
+    "last": 121,
+    "share_pp": 0.91,
+    "change_pct": 21.0
    },
    {
-    "tech": "Power BI",
-    "prev": 28,
-    "last": 39,
-    "share_pp": 0.02,
-    "change_pct": 39.3
+    "tech": "Azure",
+    "prev": 280,
+    "last": 300,
+    "share_pp": 0.74,
+    "change_pct": 7.1
+   },
+   {
+    "tech": "SQL Server",
+    "prev": 122,
+    "last": 139,
+    "share_pp": 0.71,
+    "change_pct": 13.9
    }
   ],
   "down": [
    {
-    "tech": "AWS",
-    "prev": 454,
-    "last": 511,
-    "share_pp": -5.4,
-    "change_pct": 12.6
-   },
-   {
     "tech": "Python",
-    "prev": 505,
-    "last": 599,
-    "share_pp": -4.57,
-    "change_pct": 18.6
+    "prev": 599,
+    "last": 565,
+    "share_pp": -1.98,
+    "change_pct": -5.7
    },
    {
-    "tech": "Go",
-    "prev": 185,
-    "last": 183,
-    "share_pp": -3.39,
-    "change_pct": -1.1
+    "tech": "TypeScript",
+    "prev": 340,
+    "last": 311,
+    "share_pp": -1.58,
+    "change_pct": -8.5
    },
    {
     "tech": "SQL",
-    "prev": 362,
-    "last": 430,
-    "share_pp": -3.25,
-    "change_pct": 18.8
+    "prev": 430,
+    "last": 416,
+    "share_pp": -0.94,
+    "change_pct": -3.3
    },
    {
-    "tech": "Kubernetes",
-    "prev": 266,
-    "last": 299,
-    "share_pp": -3.18,
-    "change_pct": 12.4
+    "tech": "JavaScript",
+    "prev": 264,
+    "last": 248,
+    "share_pp": -0.92,
+    "change_pct": -6.1
+   },
+   {
+    "tech": "AWS",
+    "prev": 511,
+    "last": 500,
+    "share_pp": -0.86,
+    "change_pct": -2.2
    }
   ]
  }

@@ -1,295 +1,293 @@
 {
- "week": "2026-49",
- "weeks_known": 2,
- "companies_with_jobs": 699,
+ "week": "2026-50",
+ "weeks_known": 3,
+ "companies_with_jobs": 714,
  "by_open": [
   {
-   "company": "CI&T",
-   "jobs": 88,
-   "origin": "br",
-   "weeks": 2
+   "company": "NTT DATA",
+   "jobs": 76,
+   "origin": "unknown",
+   "weeks": 3
   },
   {
-   "company": "NTT DATA",
-   "jobs": 83,
-   "origin": "unknown",
-   "weeks": 2
+   "company": "CI&T",
+   "jobs": 65,
+   "origin": "br",
+   "weeks": 3
   },
   {
    "company": "BTG Pactual",
-   "jobs": 60,
+   "jobs": 63,
    "origin": "br",
-   "weeks": 2
+   "weeks": 3
   },
   {
    "company": "Canonical",
    "jobs": 53,
    "origin": "foreign",
-   "weeks": 2
+   "weeks": 3
   },
   {
    "company": "Stefanini",
-   "jobs": 42,
+   "jobs": 36,
    "origin": "br",
-   "weeks": 2
+   "weeks": 3
   },
   {
    "company": "Inter",
    "jobs": 34,
    "origin": "br",
+   "weeks": 3
+  },
+  {
+   "company": "VENHA SER #SANGUELARANJA",
+   "jobs": 27,
+   "origin": "br",
    "weeks": 2
   },
   {
    "company": "BRQ",
-   "jobs": 28,
-   "origin": "br",
-   "weeks": 2
-  },
-  {
-   "company": "VENHA SER #SANGUELARANJA",
    "jobs": 24,
    "origin": "br",
-   "weeks": 1
+   "weeks": 3
+  },
+  {
+   "company": "Sezzle",
+   "jobs": 24,
+   "origin": "br",
+   "weeks": 3
   },
   {
    "company": "Alpaca",
-   "jobs": 23,
-   "origin": "foreign",
-   "weeks": 2
-  },
-  {
-   "company": "Truelogic",
    "jobs": 21,
    "origin": "foreign",
-   "weeks": 2
+   "weeks": 3
   },
   {
    "company": "C6 Bank",
    "jobs": 20,
    "origin": "br",
-   "weeks": 2
-  },
-  {
-   "company": "Sezzle",
-   "jobs": 20,
-   "origin": "br",
-   "weeks": 2
+   "weeks": 3
   },
   {
    "company": "iFood",
-   "jobs": 18,
+   "jobs": 19,
    "origin": "br",
-   "weeks": 2
+   "weeks": 3
   },
   {
-   "company": "Nava Tech for Business",
-   "jobs": 18,
-   "origin": "unknown",
-   "weeks": 2
+   "company": "Nubank",
+   "jobs": 19,
+   "origin": "br",
+   "weeks": 3
   },
   {
    "company": "Supabase",
-   "jobs": 18,
+   "jobs": 19,
    "origin": "foreign",
-   "weeks": 2
+   "weeks": 3
   },
   {
    "company": "Dock",
    "jobs": 17,
    "origin": "br",
-   "weeks": 2
-  },
-  {
-   "company": "Nubank",
-   "jobs": 17,
-   "origin": "br",
-   "weeks": 2
-  },
-  {
-   "company": "BEES",
-   "jobs": 16,
-   "origin": "foreign",
-   "weeks": 2
+   "weeks": 3
   },
   {
    "company": "Encora",
-   "jobs": 16,
+   "jobs": 17,
    "origin": "foreign",
-   "weeks": 2
+   "weeks": 3
+  },
+  {
+   "company": "Truelogic",
+   "jobs": 17,
+   "origin": "foreign",
+   "weeks": 3
+  },
+  {
+   "company": "Zallpy Software LTDA",
+   "jobs": 17,
+   "origin": "foreign",
+   "weeks": 1
   },
   {
    "company": "QuintoAndar",
    "jobs": 16,
    "origin": "br",
-   "weeks": 2
+   "weeks": 3
   },
   {
    "company": "Artium Soluções",
    "jobs": 15,
    "origin": "unknown",
-   "weeks": 2
+   "weeks": 3
   },
   {
-   "company": "DB1 Group",
+   "company": "BEES",
    "jobs": 15,
-   "origin": "br",
-   "weeks": 2
+   "origin": "foreign",
+   "weeks": 3
   },
   {
    "company": "Deloitte",
    "jobs": 15,
    "origin": "foreign",
-   "weeks": 2
+   "weeks": 3
   },
   {
-   "company": "ília",
+   "company": "Nava Tech for Business",
    "jobs": 15,
-   "origin": "br",
-   "weeks": 2
+   "origin": "unknown",
+   "weeks": 3
   },
   {
-   "company": "AB InBev",
-   "jobs": 13,
+   "company": "BlueLight Consulting",
+   "jobs": 14,
    "origin": "foreign",
-   "weeks": 2
+   "weeks": 3
+  },
+  {
+   "company": "DB1 Group",
+   "jobs": 14,
+   "origin": "br",
+   "weeks": 3
   }
  ],
  "by_streak": [
   {
-   "company": "CI&T",
-   "weeks": 2,
-   "jobs_now": 88
+   "company": "NTT DATA",
+   "weeks": 3,
+   "jobs_now": 76
   },
   {
-   "company": "NTT DATA",
-   "weeks": 2,
-   "jobs_now": 83
+   "company": "CI&T",
+   "weeks": 3,
+   "jobs_now": 65
   },
   {
    "company": "BTG Pactual",
-   "weeks": 2,
-   "jobs_now": 60
+   "weeks": 3,
+   "jobs_now": 63
   },
   {
    "company": "Canonical",
-   "weeks": 2,
+   "weeks": 3,
    "jobs_now": 53
   },
   {
    "company": "Stefanini",
-   "weeks": 2,
-   "jobs_now": 42
+   "weeks": 3,
+   "jobs_now": 36
   },
   {
    "company": "Inter",
-   "weeks": 2,
+   "weeks": 3,
    "jobs_now": 34
   },
   {
    "company": "BRQ",
-   "weeks": 2,
-   "jobs_now": 28
+   "weeks": 3,
+   "jobs_now": 24
+  },
+  {
+   "company": "Sezzle",
+   "weeks": 3,
+   "jobs_now": 24
   },
   {
    "company": "Alpaca",
-   "weeks": 2,
-   "jobs_now": 23
-  },
-  {
-   "company": "Truelogic",
-   "weeks": 2,
+   "weeks": 3,
    "jobs_now": 21
   },
   {
    "company": "C6 Bank",
-   "weeks": 2,
+   "weeks": 3,
    "jobs_now": 20
-  },
-  {
-   "company": "Sezzle",
-   "weeks": 2,
-   "jobs_now": 20
-  },
-  {
-   "company": "Nava Tech for Business",
-   "weeks": 2,
-   "jobs_now": 18
-  },
-  {
-   "company": "Supabase",
-   "weeks": 2,
-   "jobs_now": 18
-  },
-  {
-   "company": "iFood",
-   "weeks": 2,
-   "jobs_now": 18
-  },
-  {
-   "company": "Dock",
-   "weeks": 2,
-   "jobs_now": 17
   },
   {
    "company": "Nubank",
-   "weeks": 2,
+   "weeks": 3,
+   "jobs_now": 19
+  },
+  {
+   "company": "Supabase",
+   "weeks": 3,
+   "jobs_now": 19
+  },
+  {
+   "company": "iFood",
+   "weeks": 3,
+   "jobs_now": 19
+  },
+  {
+   "company": "Dock",
+   "weeks": 3,
    "jobs_now": 17
   },
   {
-   "company": "BEES",
-   "weeks": 2,
-   "jobs_now": 16
+   "company": "Encora",
+   "weeks": 3,
+   "jobs_now": 17
   },
   {
-   "company": "Encora",
-   "weeks": 2,
-   "jobs_now": 16
+   "company": "Truelogic",
+   "weeks": 3,
+   "jobs_now": 17
   },
   {
    "company": "QuintoAndar",
-   "weeks": 2,
+   "weeks": 3,
    "jobs_now": 16
   },
   {
    "company": "Artium Soluções",
-   "weeks": 2,
+   "weeks": 3,
    "jobs_now": 15
   },
   {
-   "company": "DB1 Group",
-   "weeks": 2,
+   "company": "BEES",
+   "weeks": 3,
    "jobs_now": 15
   },
   {
    "company": "Deloitte",
-   "weeks": 2,
+   "weeks": 3,
    "jobs_now": 15
   },
   {
-   "company": "ília",
-   "weeks": 2,
+   "company": "Nava Tech for Business",
+   "weeks": 3,
    "jobs_now": 15
   },
   {
-   "company": "AB InBev",
-   "weeks": 2,
-   "jobs_now": 13
+   "company": "BlueLight Consulting",
+   "weeks": 3,
+   "jobs_now": 14
   },
   {
-   "company": "Compass UOL",
-   "weeks": 2,
+   "company": "DB1 Group",
+   "weeks": 3,
+   "jobs_now": 14
+  },
+  {
+   "company": "Digisystem",
+   "weeks": 3,
+   "jobs_now": 14
+  },
+  {
+   "company": "DoorDash",
+   "weeks": 3,
    "jobs_now": 13
   }
  ],
  "aggregators_excluded": {
-  "jobgether": 25,
-  "micro1": 7,
+  "jobgether": 22,
+  "Turing": 5,
   "Lemon.io": 4,
-  "Combine Global Recruitment": 2,
   "Micro1": 2,
-  "Turing": 2,
+  "micro1": 1,
   "RARO RECRUTAMENTO EM TI LTDA.": 1,
-  "lemon.io": 1,
-  "turing": 1
+  "lemon.io": 1
  }
 }
