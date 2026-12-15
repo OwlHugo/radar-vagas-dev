@@ -1,129 +1,129 @@
 {
  "fx": {
-  "rate": 5.6706,
-  "date": "2026-12-07",
+  "rate": 5.7686,
+  "date": "2026-12-14",
   "source": "Banco Central do Brasil, PTAX (cotação de venda)",
   "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/aplicacao"
  },
- "total_jobs": 2155,
- "with_salary": 144,
+ "total_jobs": 1980,
+ "with_salary": 117,
  "groups": [
   {
    "currency": "BRL",
-   "jobs": 110,
+   "jobs": 86,
    "median_monthly": 8625.0,
    "top_techs": [
     [
-     "SQL",
-     30
-    ],
-    [
-     "AWS",
+     "Python",
      27
     ],
     [
-     "Python",
-     24
+     "SQL",
+     23
     ],
     [
-     "Java",
-     19
-    ],
-    [
-     "Azure",
-     18
-    ],
-    [
-     "React",
-     17
+     "AWS",
+     20
     ],
     [
      "JavaScript",
-     16
+     18
     ],
     [
-     "Angular",
-     15
+     "Azure",
+     16
     ],
     [
      "TypeScript",
      15
     ],
     [
+     "Java",
+     13
+    ],
+    [
+     "PostgreSQL",
+     13
+    ],
+    [
      "Docker",
-     15
+     13
+    ],
+    [
+     "React",
+     12
     ]
    ],
-   "english_required_pct": 19.1,
+   "english_required_pct": 25.6,
    "p25_monthly": 5125.0,
    "p75_monthly": 11952.5,
    "levels": {
-    "unknown": 32,
-    "senior": 27,
-    "mid": 25,
-    "junior": 13,
-    "lead": 8,
-    "intern": 5
+    "unknown": 29,
+    "mid": 20,
+    "senior": 19,
+    "junior": 11,
+    "intern": 4,
+    "lead": 3
    },
    "median_monthly_brl": 8625.0
   },
   {
    "currency": "USD",
-   "jobs": 33,
-   "median_monthly": 9166.67,
+   "jobs": 31,
+   "median_monthly": 6500.0,
    "top_techs": [
     [
-     "TypeScript",
-     12
+     "Python",
+     13
     ],
     [
-     "JavaScript",
-     10
+     "TypeScript",
+     11
     ],
     [
      "React",
-     10
+     11
     ],
     [
-     "Go",
-     8
-    ],
-    [
-     "Python",
-     8
+     "JavaScript",
+     9
     ],
     [
      "AWS",
-     7
-    ],
-    [
-     "Node.js",
-     7
+     9
     ],
     [
      "Java",
-     6
+     7
     ],
     [
      "PostgreSQL",
-     4
+     6
     ],
     [
-     "C++",
-     3
+     "Node.js",
+     5
+    ],
+    [
+     "Go",
+     5
+    ],
+    [
+     "Azure",
+     4
     ]
    ],
-   "english_required_pct": 90.9,
-   "p25_monthly": 4200.0,
-   "p75_monthly": 15833.33,
+   "english_required_pct": 90.3,
+   "p25_monthly": 3079.17,
+   "p75_monthly": 12287.46,
    "levels": {
     "senior": 15,
-    "mid": 6,
-    "lead": 6,
-    "junior": 4,
-    "unknown": 2
+    "mid": 10,
+    "lead": 3,
+    "unknown": 2,
+    "junior": 1
    },
-   "median_monthly_brl": 51980.52
+   "median_monthly_brl": 37495.9
   }
  ]
 }
